@@ -5,6 +5,7 @@ import { decodeCsv, parseCourseFile, parseOverrides, parsePlkCourses, type PlkCo
 import { matchPlace, nameSimilarity, normalizeName, type KakaoPlace } from '../scripts/lib/match';
 import { mergeCourse, normalizeHomepage, toPublicCourse, validateCourses } from '../scripts/lib/merge';
 import { applyPlkList, parsePlkList } from '../scripts/lib/plk';
+import { applyHoles, parseHoles } from '../scripts/lib/holes';
 import type { GolfCourse } from '../lib/types';
 import { clusterPlaces, findExisting, isNationalCourse, nameVariants, tmToWgs84, toMasterRow } from '../scripts/lib/national';
 import { cleanAddress, cleanLotAddress } from '../scripts/lib/address';
@@ -334,6 +335,16 @@ test('PLK list: matched by code, exact name, then normalized name; unlisted cour
   assert.throws(() => parsePlkList('골프장명,PLK\n가,Y'), /골프장코드/);
   assert.throws(() => parsePlkList('골프장코드,골프장명,PLK\nA-1,가,제휴'), /2행.*Y 또는 N/);
   assert.throws(() => applyPlkList(courses, parsePlkList('골프장코드,골프장명,PLK\nA-1,가나CC,Y\nA-1,가나CC,N')), /서로 다릅니다/);
+});
+
+test('hole list: matched by code only; blanks and unlisted courses keep their value', () => {
+  const course = (id: string, holes: number | null): GolfCourse => ({ id, name: id, address: '경기 여주시', lat: 37.3, lng: 127.6, holes, phone: '', homepage: '', plkPartner: false });
+  const courses = [course('A-1', null), course('A-2', 36), course('A-3', 18), course('A-4', 9)];
+  const result = applyHoles(courses, parseHoles('\uFEFF골프장코드,골프장명,홀수,출처\r\nA-1,가,27,정부\r\nA-2,나,45,회사\r\nA-3,다,,\r\nZ-9,없는곳,18,정부\r\n'));
+  assert.deepEqual(courses.map((item) => item.holes), [27, 45, 18, 9]);
+  assert.deepEqual([result.listed, result.changed, result.filled, result.unmatched.map((row) => row.code)], [4, 2, 4, ['Z-9']]);
+  assert.throws(() => parseHoles('골프장코드,골프장명,홀수\nA-1,가,18홀'), /2행.*양의 정수/);
+  assert.throws(() => parseHoles('골프장코드,골프장명,홀수\nA-1,가,18\nA-1,가,27'), /두 번/);
 });
 
 test('published files carry only the PLK flag, never the internal partner type or disclosure status', () => {

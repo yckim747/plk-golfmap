@@ -10,6 +10,7 @@ import { KakaoLocalClient } from './lib/kakao';
 import { distanceKm, isGolfCourse, matchPlace, nameSimilarity, normalizeName, type KakaoPlace } from './lib/match';
 import { mergeCourse, toPublicCourse, validateCourses, type BuildCourse } from './lib/merge';
 import { applyPlkList, describePlkResult, parsePlkList, PLK_LIST_FILE } from './lib/plk';
+import { applyHoles, describeHolesResult, HOLES_FILE, parseHoles } from './lib/holes';
 import type { ReviewData, ReviewItem } from '../lib/review';
 
 const root = process.cwd();
@@ -31,7 +32,7 @@ function pickByName(name: string, places: KakaoPlace[]): KakaoPlace | null {
 function findInputFile(): string {
   if (process.argv[2]) return path.resolve(root, process.argv[2]);
   const candidates = existsSync(sourceDir) ? readdirSync(sourceDir)
-    .filter((file) => file.toLowerCase().endsWith('.csv') && !file.includes('template') && file !== 'overrides.csv' && file !== path.basename(PLK_LIST_FILE))
+    .filter((file) => file.toLowerCase().endsWith('.csv') && !file.includes('template') && file !== 'overrides.csv' && file !== path.basename(PLK_LIST_FILE) && file !== path.basename(HOLES_FILE))
     .map((file) => path.join(sourceDir, file))
     .sort((a, b) => statSync(b).mtimeMs - statSync(a).mtimeMs) : [];
   if (!candidates.length) throw new Error('data/source/에 골프장 CSV가 없습니다. 운영팀 골프장 마스터 CSV를 그대로 넣거나 템플릿(plk-golf-courses.template.csv) 형식으로 작성하세요.');
@@ -126,6 +127,9 @@ async function main() {
   // PLK 이용 가능 여부: 목록 파일이 있으면 그 값만 쓴다(없으면 마스터의 제휴·이용협약).
   const plkFile = path.join(root, PLK_LIST_FILE);
   const plkResult = existsSync(plkFile) ? applyPlkList(courses, parsePlkList(decodeCsv(readFileSync(plkFile)))) : null;
+  // 홀 수: 목록 파일에 있는 곳은 그 값을 쓴다(마스터에는 대부분 비어 있음).
+  const holesFile = path.join(root, HOLES_FILE);
+  const holesResult = existsSync(holesFile) ? applyHoles(courses, parseHoles(decodeCsv(readFileSync(holesFile)))) : null;
 
   mkdirSync(path.dirname(reportFile), { recursive: true });
   writeFileSync(reportFile, toCsv(report, ['plk_code', 'name', 'address', 'status', 'match_status', 'score', 'place_id', 'place_name', 'place_address', 'candidates', 'note']));
@@ -154,7 +158,7 @@ async function main() {
   const reasons: Record<string, number> = { ...skippedCounts };
   for (const row of skipped) reasons[row.reason] = (reasons[row.reason] ?? 0) + 1;
   console.log(`
-완료: ${path.relative(root, outputFile)} (${courses.length}곳, PLK 이용 가능 ${courses.filter((course) => course.plkPartner).length}곳)${plkResult ? `\n  ${describePlkResult(plkResult)}` : `\n  ${PLK_LIST_FILE} 없음: 마스터의 제휴·이용협약을 PLK로 표시`}
+완료: ${path.relative(root, outputFile)} (${courses.length}곳, PLK 이용 가능 ${courses.filter((course) => course.plkPartner).length}곳)${plkResult ? `\n  ${describePlkResult(plkResult)}` : `\n  ${PLK_LIST_FILE} 없음: 마스터의 제휴·이용협약을 PLK로 표시`}${holesResult ? `\n  ${describeHolesResult(holesResult, courses.length)}` : ''}
   카카오 장소 확정 ${counts.confirmed ?? 0} / 보정 적용 ${counts.override ?? 0} / 원본 좌표만 ${counts.source_coords ?? 0} / 주소 좌표 대체 ${counts.address_fallback ?? 0} / 좌표 없음·보정 제외 ${(counts.excluded ?? 0) + (counts.no_coords ?? 0)}
   원본에서 제외: ${Object.entries(reasons).map(([reason, count]) => `${reason} ${count}`).join(', ') || '없음'}
   카카오 API 호출 ${kakao.apiCalls}건 (나머지는 캐시)

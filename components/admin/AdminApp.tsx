@@ -6,6 +6,7 @@ import { regionOf } from '@/lib/region';
 import { REVIEW_LABELS, type ReviewData, type ReviewItem, type ReviewType } from '@/lib/review';
 import type { GolfCourse } from '@/lib/types';
 import { markerKind } from '../GolfCourseMarker';
+import BrandTitle from '../BrandTitle';
 import AdminLocationMap from './AdminLocationMap';
 import { checkAccess, deployStatus, loadCorrections, saveCorrections, type GitHubConfig } from './github';
 import { coursesCsv, downloadText, reviewCsv, today } from './files';
@@ -201,7 +202,7 @@ export default function AdminApp() {
   return <main className="admin-shell">
     {/* 상단: 저장 상태 · 파일 · 저장 */}
     <header className="admin-header">
-      <div className="admin-title"><span className="logo-mark" aria-hidden="true">P</span><div><h1>골프장 데이터 관리</h1><p>{access ? `${access.fullName} 연결됨` : 'GitHub 미연결 · 파일로 받아 전달 가능'}{deploy && <> · <a href={deploy.url} target="_blank" rel="noopener noreferrer">{deploy.state}</a></>}</p></div></div>
+      <div className="admin-title"><BrandTitle/><div><h1>골프장 데이터 관리</h1><p>{access ? `${access.fullName} 연결됨` : 'GitHub 미연결 · 파일로 받아 전달 가능'}{deploy && <> · <a href={deploy.url} target="_blank" rel="noopener noreferrer">{deploy.state}</a></>}</p></div></div>
       <div className="admin-actions">
         <span className={`change-count${changeCount ? ' on' : ''}`}>{changeCount ? `저장 안 한 변경 ${changeCount}건` : '변경 없음'}</span>
         <details className="admin-menu"><summary><Download size={15}/>파일 받기</summary><div>

@@ -32,7 +32,7 @@ plk-golfmap 프로젝트(골프장 지도)에서 정리한 데이터를 PLK 제�
 | name | string | 골프장 이름 |
 | address | string | 도로명 주소(없으면 지번) |
 | lat, lng | number | 위도·경도 (WGS84, 카카오맵·구글맵 좌표와 같음) |
-| holes | number \\| null | 홀 수. 대부분 비어 있음 (${count((c) => c.holes != null)}곳만 있음) |
+| holes | number \\| null | 홀 수. 확인하지 못한 곳은 null (${count((c) => c.holes != null)}곳 있음) |
 | phone | string | 대표 전화. 없으면 "" (${count((c) => !c.phone)}곳) |
 | homepage | string | 홈페이지 URL. 없으면 "" |
 | kakaoPlaceUrl | string | 카카오맵 장소 페이지. 없으면 "" (${count((c) => !c.kakaoPlaceUrl)}곳) |

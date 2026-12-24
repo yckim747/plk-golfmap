@@ -50,7 +50,7 @@ function addAuditSheet(book: ExcelJS.Workbook, courses: GolfCourse[], meta: Map<
 
 export async function writeNationalWorkbook(file: string, courses: GolfCourse[], meta: Map<string, CourseMeta>, masterColumns: string[], counts: { reviewNeeded: number; excludedByOverride: number }, audit: AuditInput) {
   const book = new ExcelJS.Workbook();
-  book.creator = 'PLK Golf Map';
+  book.creator = 'PLKmini 골프장맵';
   book.created = new Date();
 
   const all = book.addWorksheet('전체');

@@ -9,6 +9,7 @@
     "test": "tsx --test tests/*.test.ts",
     "data:build": "tsx scripts/build-golf-data.ts",
     "data:plk": "tsx scripts/apply-plk.ts",
+    "data:holes": "tsx scripts/apply-holes.ts",
     "build:web": "next build",
     "preview:web": "tsx scripts/preview-web.ts",
     "data:fetch": "tsx scripts/fetch-national.ts",

@@ -132,8 +132,8 @@ export default function GolfMapApp() {
     window.history.replaceState(null, '', `${window.location.pathname}${viewSearch}`);
   }, [viewSearch]);
   const shareUrl = (search: string) => `${window.location.origin}${window.location.pathname}${search}`;
-  const shareView = async () => { const message = await shareLink(shareUrl(buildViewSearch({ q: query, region, plk: kind === 'plk', sort, view, fav: false, course: null })), 'PLK 골프장 지도'); if (message) setNotice(message); };
-  const shareCourse = async (course: GolfCourse) => { const message = await shareLink(shareUrl(buildViewSearch({ course: course.id })), `${course.name} | PLK 골프장 지도`); if (message) setNotice(message); };
+  const shareView = async () => { const message = await shareLink(shareUrl(buildViewSearch({ q: query, region, plk: kind === 'plk', sort, view, fav: false, course: null })), 'PLKmini 골프장맵'); if (message) setNotice(message); };
+  const shareCourse = async (course: GolfCourse) => { const message = await shareLink(shareUrl(buildViewSearch({ course: course.id })), `${course.name} | PLKmini 골프장맵`); if (message) setNotice(message); };
   const onToggleFavorite = (course: GolfCourse) => setNotice(toggleFavorite(course.id) ? `${course.name}을(를) 관심 골프장에 추가했어요.` : '관심 골프장에서 뺐어요.');
 
   const partners = useMemo(() => courses.filter((course) => course.plkPartner).length, [courses]);
@@ -142,7 +142,7 @@ export default function GolfMapApp() {
   const reset = () => { setQuery(''); setKind('all'); setRegion('all'); setFavOnly(false); };
   const hasFilter = !!query || kind !== 'all' || region !== 'all' || favOnly;
   return <main className="map-shell">
-    <AppHeader map>{!loading && !error && <><span className="stat-pill"><b>{courses.length}</b> 골프장<i/><b className="brand-text">{partners}</b> PLK 이용 가능</span><button className="icon-button" onClick={shareView} aria-label="지금 보는 조건으로 링크 공유" title="링크 공유"><Share2 size={17}/></button></>}</AppHeader>
+    <AppHeader map>{!loading && !error && <><span className="stat-pill"><b>{courses.length}</b> 골프장<i/><b className="brand-text">{partners}</b> PLK 이용 가능</span><button className="icon-button" onClick={shareView} aria-label="지금 보는 조건으로 링크 공유" title="링크 공유"><Share2 size={20}/></button></>}</AppHeader>
     <div className="workspace" data-view={view}>
       <aside className="panel">
         <div className="panel-top">
@@ -168,11 +168,11 @@ export default function GolfMapApp() {
                   <span className="course-summary"><strong>{course.name}</strong><small>{km !== undefined && <b className="distance">{formatDistance(km)}</b>}{regionOf(course.address)} · {course.address}</small></span>
                   {course.plkPartner ? <span className="tag partner">PLK</span> : <ChevronRight size={16} className="chevron"/>}
                 </button>
-                <button className={`fav-toggle${favorite ? ' active' : ''}`} aria-pressed={favorite} aria-label={favorite ? `${course.name} 관심 해제` : `${course.name} 관심 골프장에 추가`} onClick={() => onToggleFavorite(course)}><Star size={16}/></button>
+                <button className={`fav-toggle${favorite ? ' active' : ''}`} aria-pressed={favorite} aria-label={favorite ? `${course.name} 관심 해제` : `${course.name} 관심 골프장에 추가`} onClick={() => onToggleFavorite(course)}><Star size={20}/></button>
               </div>; })}
           {!loading && !error && <div className="kind-guide">
             <p><i className="dot partner"/><b>PLK</b> PLK로 이용할 수 있는 골프장</p>
-            <small>정보 출처: PLK · 카카오맵 · 공공데이터포털(전국 골프장 인허가)</small>
+            <small>정보 출처: PLK · 카카오맵 · 공공데이터포털(전국 골프장 인허가·현황)</small>
           </div>}
         </section>
       </aside>

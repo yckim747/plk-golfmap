@@ -10,9 +10,9 @@ export default function GolfCourseSheet({ course, onClose, distance, favorite, o
   return <dialog ref={dialog} className="course-dialog" aria-labelledby="course-title" onCancel={onClose} onClick={(event) => { if (event.target === event.currentTarget) onClose(); }}><div className="sheet-content">{course && <>
     <div className="sheet-handle"/>
     <div className="sheet-top"><div className="tags">{course.plkPartner && <span className="tag partner">PLK 이용 가능</span>}</div><div className="sheet-tools">
-      <button className={`icon-button fav-toggle${favorite ? ' active' : ''}`} onClick={() => onToggleFavorite(course)} aria-pressed={favorite} aria-label={favorite ? '관심 해제' : '관심 골프장에 추가'} title="관심 골프장"><Star size={18}/></button>
-      <button className="icon-button" onClick={() => onShare(course)} aria-label="이 골프장 링크 공유" title="링크 공유"><Share2 size={17}/></button>
-      <button className="icon-button" onClick={onClose} aria-label="골프장 상세 닫기"><X size={18}/></button>
+      <button className={`icon-button fav-toggle${favorite ? ' active' : ''}`} onClick={() => onToggleFavorite(course)} aria-pressed={favorite} aria-label={favorite ? '관심 해제' : '관심 골프장에 추가'} title="관심 골프장"><Star size={20}/></button>
+      <button className="icon-button" onClick={() => onShare(course)} aria-label="이 골프장 링크 공유" title="링크 공유"><Share2 size={20}/></button>
+      <button className="icon-button" onClick={onClose} aria-label="골프장 상세 닫기"><X size={22}/></button>
     </div></div>
     <h2 id="course-title">{course.name}</h2>
     <p className="sheet-address"><MapPin size={15}/><span>{course.address}{distance !== undefined && <b className="distance"> · 내 위치에서 {formatDistance(distance)}</b>}</span></p>
@@ -25,6 +25,6 @@ export default function GolfCourseSheet({ course, onClose, distance, favorite, o
       {course.kakaoPlaceUrl ? <a href={course.kakaoPlaceUrl} target="_blank" rel="noopener noreferrer"><Map size={18}/><span>카카오맵 <ArrowUpRight size={12}/></span></a> : <span aria-disabled="true"><Map size={18}/><span>카카오맵 없음</span></span>}
     </div>
     {course.phone && <p className="sheet-phone">{course.phone}</p>}
-    <p className="sheet-note">정보 출처: PLK · 카카오맵. 운영 정보는 골프장에 확인해 주세요.</p>
+    <p className="sheet-note">정보 출처: PLK · 카카오맵 · 공공데이터포털. 운영 정보는 골프장에 확인해 주세요.</p>
   </>}</div></dialog>;
 }

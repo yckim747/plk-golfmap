@@ -18,7 +18,7 @@ export function loadSdk(key: string): Promise<void> {
   return sdkPromise;
 }
 // 클러스터: 개수에 따라 3단계 크기의 브랜드 그린 원
-const clusterStyle = (size: number, font: number) => ({ width: `${size}px`, height: `${size}px`, lineHeight: `${size}px`, borderRadius: '50%', background: 'rgba(7,148,85,.92)', color: '#fff', textAlign: 'center', fontWeight: '700', fontSize: `${font}px`, fontFamily: 'Pretendard Variable, Pretendard, sans-serif', boxShadow: '0 0 0 6px rgba(16,178,108,.22), 0 4px 12px rgba(11,18,32,.25)' });
+const clusterStyle = (size: number, font: number) => ({ width: `${size}px`, height: `${size}px`, lineHeight: `${size}px`, borderRadius: '50%', background: 'rgba(4,89,158,.92)', color: '#fff', textAlign: 'center', fontWeight: '700', fontSize: `${font}px`, fontFamily: 'Pretendard Variable, Pretendard, sans-serif', boxShadow: '0 0 0 6px rgba(106,170,228,.35), 0 4px 12px rgba(11,18,32,.25)' });
 const CLUSTER_STYLES = [clusterStyle(36, 13), clusterStyle(46, 14), clusterStyle(58, 16)];
 const CLUSTER_MIN_LEVEL = 10;
 // 이름표: 클러스터가 풀리는 수준(레벨 9 이하)부터 표시
@@ -168,7 +168,7 @@ export default function KakaoMap({ courses, selected, onSelect, myLocation, loca
     content.className = 'my-location';
     content.title = '내 위치';
     const overlay = new kakao.maps.CustomOverlay({ position, content, zIndex: 6 });
-    const circle = new kakao.maps.Circle({ center: position, radius: Math.min(myLocation.accuracy, 3000), strokeWeight: 1, strokeColor: '#2f7cf6', strokeOpacity: 0.45, fillColor: '#2f7cf6', fillOpacity: 0.1 });
+    const circle = new kakao.maps.Circle({ center: position, radius: Math.min(myLocation.accuracy, 3000), strokeWeight: 1, strokeColor: '#4475F6', strokeOpacity: 0.45, fillColor: '#4475F6', fillOpacity: 0.1 });
     overlay.setMap(map.current); circle.setMap(map.current);
     me.current = { overlay, circle };
     map.current.setLevel(myLocation.accuracy > 2000 ? 9 : 8);
@@ -180,8 +180,8 @@ export default function KakaoMap({ courses, selected, onSelect, myLocation, loca
   useEffect(() => {
     if (status !== 'ready' || !map.current || !measuring) return;
     const current = map.current;
-    const line = new kakao.maps.Polyline({ path: [], strokeWeight: 3, strokeColor: '#079455', strokeOpacity: 0.95, strokeStyle: 'solid' });
-    const preview = new kakao.maps.Polyline({ path: [], strokeWeight: 3, strokeColor: '#079455', strokeOpacity: 0.7, strokeStyle: 'shortdash' });
+    const line = new kakao.maps.Polyline({ path: [], strokeWeight: 3, strokeColor: '#04599E', strokeOpacity: 0.95, strokeStyle: 'solid' });
+    const preview = new kakao.maps.Polyline({ path: [], strokeWeight: 3, strokeColor: '#04599E', strokeOpacity: 0.7, strokeStyle: 'shortdash' });
     const dots: kakao.maps.CustomOverlay[] = [];
     const labelElement = document.createElement('div');
     labelElement.className = 'measure-label';
