@@ -70,7 +70,9 @@ export default function KakaoMap({ courses, selected, onSelect, myLocation, loca
     if (!map.current || !courses.length) return;
     const bounds = new kakao.maps.LatLngBounds();
     courses.forEach((course) => bounds.extend(new kakao.maps.LatLng(course.lat, course.lng)));
-    map.current.setBounds(bounds, 40, 40, 40, 40);
+    // 모바일은 아래 '목록 보기' 버튼에 제주가 가리지 않게 아래 여백을 더 둔다.
+    if (window.matchMedia('(max-width:899px)').matches) map.current.setBounds(bounds, 32, 24, 88, 24);
+    else map.current.setBounds(bounds, 40, 40, 40, 40);
   }, [courses]);
   useEffect(() => {
     if (status !== 'ready' || !map.current || !clusterer.current) return;

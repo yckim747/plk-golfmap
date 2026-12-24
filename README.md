@@ -70,7 +70,7 @@ npm run typecheck
 
 ## 웹 배포 (PLK 사이트 하위 경로, Apache)
 
-게시판 공지·배너에서 `https://www.PLK도메인/golfmap/`으로 연결합니다. 이 주소의 첫 화면은 바로 골프장 지도이고, ← 버튼은 PLK 메인 사이트로 이동합니다.
+게시판 공지·배너에서 `https://www.PLK도메인/golfmap/`으로 연결합니다. 이 주소의 첫 화면은 바로 골프장 지도이고, ← 버튼은 숨겨져 있습니다(`NEXT_PUBLIC_BACK_URL`을 지정하면 그 주소로 가는 버튼이 나타남).
 
 1. `.env.production` 확인 (웹 빌드에서만 적용, `npm run dev`에는 영향 없음):
    ```dotenv
@@ -101,7 +101,7 @@ PLK 도메인에 올리기 전, `main` 브랜치에 push하면 `.github/workflow
 
 1. GitHub에 **Public** 저장소 `golfmap` 생성 → 로컬에서 `git remote add origin ...` 후 `git push -u origin main`.
 2. 저장소 **Settings → Pages → Source: GitHub Actions**.
-3. **Settings → Secrets and variables → Actions → Variables**에 `KAKAO_JS_KEY`(카카오 JavaScript 키) 추가. 선택: `BACK_URL`(← 버튼 이동 주소).
+3. **Settings → Secrets and variables → Actions → Variables**에 `KAKAO_JS_KEY`(카카오 JavaScript 키) 추가. 선택: `BACK_URL`(지정하면 ← 버튼이 나타나고 그 주소로 이동).
 4. Kakao Developers → JavaScript SDK 도메인에 `https://<계정>.github.io` 추가.
 5. Actions 탭에서 배포 완료 확인 후 접속. 데이터 갱신은 `npm run data:build` → `data/golf-courses.json` 커밋·push.
 
