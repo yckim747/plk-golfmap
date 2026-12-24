@@ -1,9 +1,12 @@
 import type { GolfCourse } from '../../lib/types';
-import type { OverrideRow, PlkCourseRow } from './csv';
+import type { OverrideRow, PartnerType, PlkCourseRow } from './csv';
 import { distanceKm, type KakaoPlace, type MatchResult } from './match';
 
 export type ReportStatus = 'confirmed' | 'override' | 'source_coords' | 'address_fallback' | 'excluded' | 'no_coords';
-export interface MergeResult { course: GolfCourse | null; status: ReportStatus; place: KakaoPlace | null; note: string }
+// 빌드 중에만 쓰는 마스터 구분. 결과 파일에는 PLK 이용 가능 여부(plkPartner)만 남긴다(toPublicCourse).
+export interface BuildCourse extends GolfCourse { partnerType?: PartnerType; status?: '협의중' }
+export function toPublicCourse({ partnerType: _type, status: _status, ...course }: BuildCourse): GolfCourse { return course; }
+export interface MergeResult { course: BuildCourse | null; status: ReportStatus; place: KakaoPlace | null; note: string }
 
 export function normalizeHomepage(value: string): string {
   if (!value) return '';
@@ -38,7 +41,7 @@ export function mergeCourse(row: PlkCourseRow, override: OverrideRow | undefined
   if (status === 'source_coords') notes.push('카카오 장소 미확정: 원본 좌표 사용 (전화·카카오맵 링크 없음)');
   const homepage = normalizeHomepage(row.homepage);
   if (row.homepage && !homepage) notes.push(`홈페이지 형식 오류: ${row.homepage}`);
-  const course: GolfCourse = {
+  const course: BuildCourse = {
     id: row.plkCode,
     name: row.name,
     address: row.address,

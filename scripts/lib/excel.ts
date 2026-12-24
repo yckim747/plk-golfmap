@@ -6,8 +6,9 @@ import { toMasterRow } from './national';
 import { distanceKm } from '../../lib/geo';
 
 export interface CourseMeta { source: 'PLK 마스터' | '공공데이터' | '카카오'; licenseNo: string; businessStatus: string; note: string }
-const KIND = (course: GolfCourse) => course.status ?? course.partnerType ?? '일반';
-const FILL: Record<string, string> = { 제휴: 'FFE7F8EF', 이용협약: 'FFEEEEFE', 협의중: 'FFF2F4F7' };
+const PLK_KINDS = ['PLK', '그 외'] as const;
+const KIND = (course: GolfCourse) => course.plkPartner ? 'PLK' : '그 외';
+const FILL: Record<string, string> = { PLK: 'FFE7F8EF' };
 const ASSOCIATION_COUNT = 527; // 한국골프장경영협회, 2026.1.1 기준 운영 중
 
 function styleHeader(sheet: ExcelJS.Worksheet) {
@@ -72,13 +73,13 @@ export async function writeNationalWorkbook(file: string, courses: GolfCourse[],
 
   const auditCounts = addAuditSheet(book, courses, meta, audit);
   const summary = book.addWorksheet('요약');
-  summary.columns = [{ header: '권역', width: 12 }, ...['제휴', '이용협약', '일반', '협의중', '합계'].map((header) => ({ header, width: 10 }))];
+  summary.columns = [{ header: '권역', width: 12 }, ...[...PLK_KINDS, '합계'].map((header) => ({ header, width: 10 }))];
   for (const region of [...REGIONS, '기타'] as const) {
     const inRegion = courses.filter((course) => regionOf(course.address) === region);
     if (!inRegion.length) continue;
-    summary.addRow([region, ...['제휴', '이용협약', '일반', '협의중'].map((kind) => inRegion.filter((course) => KIND(course) === kind).length), inRegion.length]);
+    summary.addRow([region, ...PLK_KINDS.map((kind) => inRegion.filter((course) => KIND(course) === kind).length), inRegion.length]);
   }
-  summary.addRow(['합계', ...['제휴', '이용협약', '일반', '협의중'].map((kind) => courses.filter((course) => KIND(course) === kind).length), courses.length]).font = { bold: true };
+  summary.addRow(['합계', ...PLK_KINDS.map((kind) => courses.filter((course) => KIND(course) === kind).length), courses.length]).font = { bold: true };
   summary.addRow([]);
   const bySource = (source: string) => courses.filter((course) => (meta.get(course.id)?.source ?? 'PLK 마스터') === source).length;
   for (const [label, value] of [

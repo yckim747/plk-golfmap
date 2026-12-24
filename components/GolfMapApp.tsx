@@ -56,8 +56,8 @@ export default function GolfMapApp() {
   // 검색 문장 해석: "강원도 제휴 골프장" → 권역·구분 조건 + 남은 검색어. 입력 중에도 바로 결과에 반영한다.
   const parsed = useMemo(() => parseSearchQuery(query), [query]);
   const effectiveRegion = region !== 'all' ? region : parsed.region ?? 'all';
-  const effectiveKind: PartnerFilter = kind !== 'all' ? kind : parsed.kind ?? 'all';
-  // 검색어·권역·관심을 먼저 적용하고, 제휴 구분 버튼의 숫자는 그 결과 기준으로 보여준다. 검색어는 단어마다 이름·주소에 있어야 한다.
+  const effectiveKind: PartnerFilter = kind === 'plk' || parsed.plk ? 'plk' : 'all';
+  // 검색어·권역·관심을 먼저 적용하고, 전체·PLK 버튼의 숫자는 그 결과 기준으로 보여준다. 검색어는 단어마다 이름·주소에 있어야 한다.
   const base = useMemo(() => {
     const keywords = parsed.keywords.map((keyword) => keyword.replace(/\s+/g, ''));
     return courses.filter((course) => {
@@ -67,22 +67,19 @@ export default function GolfMapApp() {
       return keywords.every((keyword) => text.includes(keyword));
     });
   }, [courses, parsed, effectiveRegion, favOnly, favorites]);
-  // 필터 값 → 지도 핀 종류(markerKind)와 같은 기준으로 판정한다.
-  const KIND_OF = { 제휴: 'partner', 이용협약: 'agreement', 일반: 'regular', 협의중: 'pending' } as const;
-  const matchesKind = (course: GolfCourse, value: PartnerFilter) => value === 'all' || markerKind(course) === KIND_OF[value];
-  const counts = useMemo(() => Object.fromEntries((['all', '제휴', '이용협약', '일반', '협의중'] as const).map((value) => [value, base.filter((course) => matchesKind(course, value)).length])) as Record<PartnerFilter, number>, [base]);
+  const counts = useMemo<Record<PartnerFilter, number>>(() => ({ all: base.length, plk: base.filter((course) => course.plkPartner).length }), [base]);
   // 지도에는 정렬·영역과 무관한 필터 결과를 넘긴다(목록 조작으로 지도가 다시 맞춰지지 않게).
-  const filtered = useMemo(() => base.filter((course) => matchesKind(course, effectiveKind)), [base, effectiveKind]);
+  const filtered = useMemo(() => effectiveKind === 'plk' ? base.filter((course) => course.plkPartner) : base, [base, effectiveKind]);
   // 내 위치를 알면 각 골프장까지의 거리를 계산한다.
   const distances = useMemo(() => myLocation ? new Map(courses.map((course) => [course.id, distanceKm(myLocation, course)])) : null, [courses, myLocation]);
-  // 목록: 지도에 보이는 영역만(켜져 있을 때) → 가까운 순 또는 기본순(운영 중 → 협의중)
+  // 목록: 지도에 보이는 영역만(켜져 있을 때) → 가까운 순 또는 기본순(이름순)
   // 지도가 가려진 상태(모바일 목록 보기)에서 계산된 영역은 크기가 0이라 쓰지 않는다.
   const usableBounds = bounds && bounds.north - bounds.south > 1e-5 ? bounds : null;
   const areaActive = areaOnly && !!usableBounds;
   const inArea = useMemo(() => areaActive ? filtered.filter((course) => inBounds(course, usableBounds!)) : filtered, [filtered, areaActive, usableBounds]);
   const listed = useMemo(() => sort === 'distance' && distances
     ? [...inArea].sort((a, b) => distances.get(a.id)! - distances.get(b.id)!)
-    : [...inArea].sort((a, b) => Number(a.status === '협의중') - Number(b.status === '협의중')), [inArea, sort, distances]);
+    : inArea, [inArea, sort, distances]);
 
   // 내 위치 확인(HTTPS 또는 localhost에서만 동작). 찾으면 목록을 가까운 순으로 바꾼다.
   const locate = useCallback(() => {
@@ -101,26 +98,26 @@ export default function GolfMapApp() {
     }, { enableHighAccuracy: true, timeout: 10000, maximumAge: 60000 });
   }, [locating]);
   const sortByDistance = () => { if (myLocation) setSort('distance'); else locate(); };
-  // 검색 확정(검색 키·음성 인식 완료): 해석한 권역·구분을 필터 버튼으로 옮기고, "가까운"이면 가까운 순으로 바꾼다.
+  // 검색 확정(검색 키·음성 인식 완료): 해석한 권역·PLK 조건을 필터 버튼으로 옮기고, "가까운"이면 가까운 순으로 바꾼다.
   const applySearch = (text: string) => {
     const result = parseSearchQuery(text);
     if (result.region) setRegion(result.region);
-    if (result.kind) setKind(result.kind);
+    if (result.plk) setKind('plk');
     setQuery(result.keywords.join(' '));
     if (result.nearby) sortByDistance();
     const summary = describeParsed(result);
-    if (result.region || result.kind || result.nearby) setNotice(`${summary} 조건으로 찾았어요.`);
+    if (result.region || result.plk || result.nearby) setNotice(`${summary} 조건으로 찾았어요.`);
   };
   const voice = useSpeechSearch({ onInterim: setQuery, onFinal: applySearch, onError: setNotice });
 
-  // 공유 링크: 처음 열 때 주소의 조건(?region=강원&kind=제휴, ?course=ID 등)을 적용하고, 이후 조건이 바뀌면 주소도 맞춘다.
+  // 공유 링크: 처음 열 때 주소의 조건(?region=강원&plk=1, ?course=ID 등)을 적용하고, 이후 조건이 바뀌면 주소도 맞춘다.
   useEffect(() => {
     if (urlReady.current || loading || error) return;
     urlReady.current = true;
     const params = readViewParams(window.location.search);
     if (params.q) setQuery(params.q);
     if (params.region) setRegion(params.region);
-    if (params.kind) setKind(params.kind);
+    if (params.plk) setKind('plk');
     if (params.view) setView(params.view);
     if (params.fav) setFavOnly(true);
     if (params.sort === 'distance') locate();
@@ -129,13 +126,13 @@ export default function GolfMapApp() {
       if (course) setSelected(course); else setNotice('공유된 골프장을 찾지 못했어요. 정보가 바뀌었을 수 있어요.');
     }
   }, [loading, error, courses, locate]);
-  const viewSearch = buildViewSearch({ q: query, region, kind: kind === 'all' ? 'all' : kind, sort, course: selected?.id ?? null, view, fav: favOnly });
+  const viewSearch = buildViewSearch({ q: query, region, plk: kind === 'plk', sort, course: selected?.id ?? null, view, fav: favOnly });
   useEffect(() => {
     if (!urlReady.current) return;
     window.history.replaceState(null, '', `${window.location.pathname}${viewSearch}`);
   }, [viewSearch]);
   const shareUrl = (search: string) => `${window.location.origin}${window.location.pathname}${search}`;
-  const shareView = async () => { const message = await shareLink(shareUrl(buildViewSearch({ q: query, region, kind, sort, view, fav: false, course: null })), 'PLK 골프장 지도'); if (message) setNotice(message); };
+  const shareView = async () => { const message = await shareLink(shareUrl(buildViewSearch({ q: query, region, plk: kind === 'plk', sort, view, fav: false, course: null })), 'PLK 골프장 지도'); if (message) setNotice(message); };
   const shareCourse = async (course: GolfCourse) => { const message = await shareLink(shareUrl(buildViewSearch({ course: course.id })), `${course.name} | PLK 골프장 지도`); if (message) setNotice(message); };
   const onToggleFavorite = (course: GolfCourse) => setNotice(toggleFavorite(course.id) ? `${course.name}을(를) 관심 골프장에 추가했어요.` : '관심 골프장에서 뺐어요.');
 
@@ -145,11 +142,11 @@ export default function GolfMapApp() {
   const reset = () => { setQuery(''); setKind('all'); setRegion('all'); setFavOnly(false); };
   const hasFilter = !!query || kind !== 'all' || region !== 'all' || favOnly;
   return <main className="map-shell">
-    <AppHeader map>{!loading && !error && <><span className="stat-pill"><b>{courses.length}</b> 골프장<i/><b className="brand-text">{partners}</b> PLK 파트너</span><button className="icon-button" onClick={shareView} aria-label="지금 보는 조건으로 링크 공유" title="링크 공유"><Share2 size={17}/></button></>}</AppHeader>
+    <AppHeader map>{!loading && !error && <><span className="stat-pill"><b>{courses.length}</b> 골프장<i/><b className="brand-text">{partners}</b> PLK 이용 가능</span><button className="icon-button" onClick={shareView} aria-label="지금 보는 조건으로 링크 공유" title="링크 공유"><Share2 size={17}/></button></>}</AppHeader>
     <div className="workspace" data-view={view}>
       <aside className="panel">
         <div className="panel-top">
-          <div className="panel-title"><h1>전국 골프장 지도</h1><p>대한민국 모든 골프장과 PLK 제휴 현황을 한눈에 찾아보세요.</p></div>
+          <div className="panel-title"><h1>전국 골프장 지도</h1><p>국내 골프장을 지도에서 한눈에 찾아보세요.</p></div>
           <GolfCourseSearch value={query} onChange={setQuery} onSubmit={applySearch} inputRef={searchInput} voice={voice}/>
           <GolfCourseFilter kind={effectiveKind} onKind={setKind} counts={loading ? null : counts} region={effectiveRegion} onRegion={setRegion} favorite={{ active: favOnly, count: favorites.size, onToggle: () => setFavOnly((value) => !value) }}/>
         </div>
@@ -169,15 +166,12 @@ export default function GolfMapApp() {
                 <button className={`course-card ${type}${selected?.id === course.id ? ' selected' : ''}`} onClick={() => select(course)}>
                   <span className={`course-icon ${type}`}><FlagTriangleRight size={18} strokeWidth={2.2}/></span>
                   <span className="course-summary"><strong>{course.name}</strong><small>{km !== undefined && <b className="distance">{formatDistance(km)}</b>}{regionOf(course.address)} · {course.address}</small></span>
-                  {course.status || course.partnerType ? <span className={`tag ${type}`}>{course.status ?? course.partnerType}</span> : <ChevronRight size={16} className="chevron"/>}
+                  {course.plkPartner ? <span className="tag partner">PLK</span> : <ChevronRight size={16} className="chevron"/>}
                 </button>
                 <button className={`fav-toggle${favorite ? ' active' : ''}`} aria-pressed={favorite} aria-label={favorite ? `${course.name} 관심 해제` : `${course.name} 관심 골프장에 추가`} onClick={() => onToggleFavorite(course)}><Star size={16}/></button>
               </div>; })}
           {!loading && !error && <div className="kind-guide">
-            <p><i className="dot partner"/><b>제휴</b> PLK 제휴 골프장</p>
-            <p><i className="dot agreement"/><b>이용협약</b> PLK 이용협약 골프장</p>
-            <p><i className="dot regular"/><b>일반</b> PLK 제휴가 없는 골프장</p>
-            <p><i className="dot pending"/><b>협의중</b> PLK 제휴 정보가 없거나 공개되지 않은 골프장</p>
+            <p><i className="dot partner"/><b>PLK</b> PLK로 이용할 수 있는 골프장</p>
             <small>정보 출처: PLK · 카카오맵 · 공공데이터포털(전국 골프장 인허가)</small>
           </div>}
         </section>

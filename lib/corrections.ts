@@ -2,7 +2,6 @@
 // 원본 데이터를 다시 만들어도(npm run data:build) 운영팀이 고친 내용은 그대로 남는다.
 import type { GolfCourse } from './types';
 
-export type CourseKind = '제휴' | '이용협약' | '일반' | '협의중';
 export interface CourseEdit {
   exclude?: boolean; // 지도에서 제외
   lat?: number;
@@ -12,7 +11,7 @@ export interface CourseEdit {
   phone?: string;
   homepage?: string;
   holes?: number | null;
-  kind?: CourseKind;
+  plk?: boolean; // PLK 이용 가능 여부
   partnerNote?: string;
   memo?: string; // 운영 메모(지도에는 표시 안 함)
   updatedAt?: string;
@@ -26,30 +25,16 @@ export interface Corrections {
 }
 export const EMPTY_CORRECTIONS: Corrections = { updatedAt: '', courses: {}, added: {}, reviews: {} };
 
-export function kindOf(course: GolfCourse): CourseKind {
-  if (course.status === '협의중') return '협의중';
-  return course.plkPartner ? course.partnerType ?? '제휴' : '일반';
-}
-
-function applyKind(course: GolfCourse, kind: CourseKind): GolfCourse {
-  const next: GolfCourse = { ...course, plkPartner: kind === '제휴' || kind === '이용협약' };
-  delete next.partnerType;
-  delete next.status;
-  if (kind === '제휴' || kind === '이용협약') next.partnerType = kind;
-  if (kind === '협의중') next.status = '협의중';
-  return next;
-}
-
 export function applyEdit(course: GolfCourse, edit: CourseEdit | undefined): GolfCourse {
   if (!edit) return course;
-  let next: GolfCourse = { ...course };
+  const next: GolfCourse = { ...course };
   if (typeof edit.lat === 'number' && typeof edit.lng === 'number') { next.lat = edit.lat; next.lng = edit.lng; }
   if (edit.name !== undefined) next.name = edit.name;
   if (edit.address !== undefined) next.address = edit.address;
   if (edit.phone !== undefined) next.phone = edit.phone;
   if (edit.homepage !== undefined) next.homepage = edit.homepage;
   if (edit.holes !== undefined) next.holes = edit.holes;
-  if (edit.kind) next = applyKind(next, edit.kind);
+  if (edit.plk !== undefined) next.plkPartner = edit.plk;
   if (edit.partnerNote !== undefined) { if (edit.partnerNote) next.partnerNote = edit.partnerNote; else delete next.partnerNote; }
   return next;
 }

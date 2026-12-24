@@ -8,8 +8,8 @@ import { writeNationalWorkbook, type CourseMeta } from './lib/excel';
 import { bestNameSimilarity, findExisting, GOLF_HINT, nearestWithin, type ClusteredPlace, type ExistingCourse, type NationalCandidate } from './lib/national';
 import { KakaoLocalClient } from './lib/kakao';
 import { distanceKm, isGolfCourse, matchPlace, nameSimilarity, normalizeName, type KakaoPlace } from './lib/match';
-import { mergeCourse, validateCourses } from './lib/merge';
-import type { GolfCourse } from '../lib/types';
+import { mergeCourse, toPublicCourse, validateCourses, type BuildCourse } from './lib/merge';
+import { applyPlkList, describePlkResult, parsePlkList, PLK_LIST_FILE } from './lib/plk';
 import type { ReviewData, ReviewItem } from '../lib/review';
 
 const root = process.cwd();
@@ -31,7 +31,7 @@ function pickByName(name: string, places: KakaoPlace[]): KakaoPlace | null {
 function findInputFile(): string {
   if (process.argv[2]) return path.resolve(root, process.argv[2]);
   const candidates = existsSync(sourceDir) ? readdirSync(sourceDir)
-    .filter((file) => file.toLowerCase().endsWith('.csv') && !file.includes('template') && file !== 'overrides.csv')
+    .filter((file) => file.toLowerCase().endsWith('.csv') && !file.includes('template') && file !== 'overrides.csv' && file !== path.basename(PLK_LIST_FILE))
     .map((file) => path.join(sourceDir, file))
     .sort((a, b) => statSync(b).mtimeMs - statSync(a).mtimeMs) : [];
   if (!candidates.length) throw new Error('data/source/에 골프장 CSV가 없습니다. 운영팀 골프장 마스터 CSV를 그대로 넣거나 템플릿(plk-golf-courses.template.csv) 형식으로 작성하세요.');
@@ -49,7 +49,7 @@ async function main() {
   console.log(`입력: ${path.relative(root, inputFile)} (${format === 'operations' ? '운영팀 골프장 마스터' : '템플릿'} 형식, 대상 ${rows.length}곳, 제외 ${skipped.length}행)`);
   const overrides = existsSync(overridesFile) ? parseOverrides(decodeCsv(readFileSync(overridesFile))) : new Map();
   const kakao = new KakaoLocalClient(apiKey, cacheFile);
-  const courses: GolfCourse[] = [];
+  const courses: BuildCourse[] = [];
   const report: Record<string, string | number>[] = skipped.map((row) => ({ plk_code: row.plkCode, name: row.name, address: row.address, status: 'skipped', note: row.reason }));
   const counts: Record<string, number> = {};
   const skippedCounts: Record<string, number> = {};
@@ -123,20 +123,21 @@ async function main() {
   const merged: MergedRecord[] = [];
   const national = supplementNational(courses, overrides, report, meta, blocked, coordSources, duplicates, merged);
 
+  // PLK 이용 가능 여부: 목록 파일이 있으면 그 값만 쓴다(없으면 마스터의 제휴·이용협약).
+  const plkFile = path.join(root, PLK_LIST_FILE);
+  const plkResult = existsSync(plkFile) ? applyPlkList(courses, parsePlkList(decodeCsv(readFileSync(plkFile)))) : null;
+
   mkdirSync(path.dirname(reportFile), { recursive: true });
   writeFileSync(reportFile, toCsv(report, ['plk_code', 'name', 'address', 'status', 'match_status', 'score', 'place_id', 'place_name', 'place_address', 'candidates', 'note']));
   const errors = validateCourses(courses);
   if (errors.length) throw new Error(`검증 실패로 ${path.relative(root, outputFile)}을 갱신하지 않았습니다:\n- ${errors.join('\n- ')}`);
-  writeFileSync(outputFile, JSON.stringify(courses, null, 2) + '\n');
+  writeFileSync(outputFile, JSON.stringify(courses.map(toPublicCourse), null, 2) + '\n');
   const masterColumns = format === 'operations' ? decodeCsv(readFileSync(inputFile)).split(/\r?\n/, 1)[0].split(',').map((column) => column.trim()) : [...OPERATIONS_COLUMNS];
   const workbookFile = path.join(root, `data/reports/전국골프장_${new Date().toISOString().slice(2, 10).replaceAll('-', '')}.xlsx`);
   const unlocatedPublic = existsSync(path.join(sourceDir, 'public-golf.json')) ? JSON.parse(readFileSync(path.join(sourceDir, 'public-golf.json'), 'utf8')).unlocated ?? [] : [];
   await writeNationalWorkbook(workbookFile, courses, meta, masterColumns, national, { coordSources, masterPoints, unlocatedPublic, duplicates });
-  // 관리 화면(/admin)의 검수 목록. 지도에서 빠진 골프장은 다시 넣을 수 있도록 골프장 정보를 함께 저장한다.
+  // 관리 화면(/admin)의 검수 목록(사이트와 함께 공개되므로 마스터의 제휴 구분·공개형태는 넣지 않는다). 지도에서 빠진 골프장은 다시 넣을 수 있도록 골프장 정보를 함께 저장한다.
   const reviewItems: ReviewItem[] = [];
-  // 마스터 공개형태 '불가': 지도에는 협의중으로 표시. 노출하면 안 되는 곳은 관리 화면에서 '지도에서 제외'한다.
-  const undisclosedIds = new Set(rows.filter((row) => row.undisclosed).map((row) => row.plkCode));
-  for (const course of courses.filter((item) => undisclosedIds.has(item.id))) reviewItems.push({ key: `undisclosed:${course.id}`, type: 'undisclosed', courseId: course.id, title: course.name, detail: '운영팀 마스터 공개형태 "불가" → 협의중으로 표시 중(PLK 제휴 정보는 숨김). 노출하면 안 되면 "지도에서 제외"하세요.' });
   for (const course of courses) {
     const master = masterPoints.get(course.id);
     const moved = master ? distanceKm(master, course) : 0;
@@ -145,16 +146,15 @@ async function main() {
     const nearby = meta.get(course.id)?.note.match(/3km 안 기존 골프장: [^/]+/)?.[0];
     if (nearby && meta.get(course.id)?.source !== 'PLK 마스터') reviewItems.push({ key: `nearby:${course.id}`, type: 'nearby', courseId: course.id, title: course.name, detail: `${meta.get(course.id)?.source} 신규 · ${nearby.trim()}` });
   }
-  for (const record of merged) reviewItems.push({ key: `merged:${record.candidate.id}`, type: 'merged', courseId: record.keptId, title: record.candidate.name, detail: `${record.keptName}과 같은 골프장으로 통합 (${record.km.toFixed(1)}km)`, candidate: record.candidate });
-  for (const record of duplicates) reviewItems.push({ key: `duplicate:${record.removedId}`, type: 'duplicate', courseId: record.keptId, title: record.removedName, detail: `${record.keptName}과 같은 자리 ${(record.km * 1000).toFixed(0)}m → ${record.action}`, candidate: record.removedCourse });
-  for (const [index, item] of (unlocatedPublic as { name: string; address: string; status: string }[]).entries()) reviewItems.push({ key: `unlocated:${item.name}:${index}`, type: 'unlocated', title: item.name, detail: `${item.address} · 영업상태 ${item.status} · 위치를 지정하면 지도에 추가할 수 있음`, candidate: { id: `KR-UNLOCATED-${index + 1}`, name: item.name, address: item.address, lat: 0, lng: 0, holes: null, phone: '', homepage: '', plkPartner: false, status: '협의중' } });
+  for (const record of merged) reviewItems.push({ key: `merged:${record.candidate.id}`, type: 'merged', courseId: record.keptId, title: record.candidate.name, detail: `${record.keptName}과 같은 골프장으로 통합 (${record.km.toFixed(1)}km)`, candidate: toPublicCourse(record.candidate) });
+  for (const record of duplicates) reviewItems.push({ key: `duplicate:${record.removedId}`, type: 'duplicate', courseId: record.keptId, title: record.removedName, detail: `${record.keptName}과 같은 자리 ${(record.km * 1000).toFixed(0)}m → 중복으로 정리`, candidate: toPublicCourse(record.removedCourse) });
+  for (const [index, item] of (unlocatedPublic as { name: string; address: string; status: string }[]).entries()) reviewItems.push({ key: `unlocated:${item.name}:${index}`, type: 'unlocated', title: item.name, detail: `${item.address} · 영업상태 ${item.status} · 위치를 지정하면 지도에 추가할 수 있음`, candidate: { id: `KR-UNLOCATED-${index + 1}`, name: item.name, address: item.address, lat: 0, lng: 0, holes: null, phone: '', homepage: '', plkPartner: false } });
   writeFileSync(path.join(root, 'data/review.json'), JSON.stringify({ generatedAt: new Date().toISOString(), items: reviewItems } satisfies ReviewData, null, 1) + '\n');
 
   const reasons: Record<string, number> = { ...skippedCounts };
   for (const row of skipped) reasons[row.reason] = (reasons[row.reason] ?? 0) + 1;
-  const partnerCount = (type: string) => courses.filter((course) => course.partnerType === type).length;
   console.log(`
-완료: ${path.relative(root, outputFile)} (${courses.length}곳, 제휴 ${partnerCount('제휴')}곳, 이용협약 ${partnerCount('이용협약')}곳, 협의중 ${courses.filter((course) => course.status === '협의중').length}곳)
+완료: ${path.relative(root, outputFile)} (${courses.length}곳, PLK 이용 가능 ${courses.filter((course) => course.plkPartner).length}곳)${plkResult ? `\n  ${describePlkResult(plkResult)}` : `\n  ${PLK_LIST_FILE} 없음: 마스터의 제휴·이용협약을 PLK로 표시`}
   카카오 장소 확정 ${counts.confirmed ?? 0} / 보정 적용 ${counts.override ?? 0} / 원본 좌표만 ${counts.source_coords ?? 0} / 주소 좌표 대체 ${counts.address_fallback ?? 0} / 좌표 없음·보정 제외 ${(counts.excluded ?? 0) + (counts.no_coords ?? 0)}
   원본에서 제외: ${Object.entries(reasons).map(([reason, count]) => `${reason} ${count}`).join(', ') || '없음'}
   카카오 API 호출 ${kakao.apiCalls}건 (나머지는 캐시)
@@ -165,8 +165,8 @@ async function main() {
 
 // 전국 골프장 보완: 공공데이터(인허가) → 카카오 순으로, 지금 목록에 없는 골프장을 '협의중'으로 추가한다.
 // data/source/public-golf.json, kakao-golf.json은 `npm run data:fetch`가 만든다(없으면 건너뜀).
-interface MergedRecord { candidate: GolfCourse; keptId: string; keptName: string; km: number }
-function supplementNational(courses: GolfCourse[], overrides: Map<string, OverrideRow>, report: Record<string, string | number>[], meta: Map<string, CourseMeta>, blocked: SkippedRow[], coordSources: Map<string, string>, duplicates: DuplicateRecord[], merged: MergedRecord[]) {
+interface MergedRecord { candidate: BuildCourse; keptId: string; keptName: string; km: number }
+function supplementNational(courses: BuildCourse[], overrides: Map<string, OverrideRow>, report: Record<string, string | number>[], meta: Map<string, CourseMeta>, blocked: SkippedRow[], coordSources: Map<string, string>, duplicates: DuplicateRecord[], merged: MergedRecord[]) {
   const load = <T,>(file: string, key: string): T[] => { const full = path.join(sourceDir, file); return existsSync(full) ? JSON.parse(readFileSync(full, 'utf8'))[key] : []; };
   const publicItems = load<NationalCandidate>('public-golf.json', 'items');
   const kakaoPlaces = load<ClusteredPlace>('kakao-golf.json', 'places');
@@ -238,7 +238,7 @@ function supplementNational(courses: GolfCourse[], overrides: Map<string, Overri
     if (near) stats.reviewNeeded += 1;
     // 표시 이름에서는 법인 표기만 뗀다("(주)밀양컨트리클럽" → "밀양컨트리클럽").
     const displayName = candidate.name.replace(/\((주|재|사|유)\)|㈜|주식회사/g, ' ').replace(/\s+/g, ' ').trim() || candidate.name;
-    const course: GolfCourse = { id, name: displayName, address: candidate.address, lat: candidate.lat, lng: candidate.lng, holes: null, phone: candidate.phone, homepage: '', plkPartner: false, status: '협의중' };
+    const course: BuildCourse = { id, name: displayName, address: candidate.address, lat: candidate.lat, lng: candidate.lng, holes: null, phone: candidate.phone, homepage: '', plkPartner: false, status: '협의중' };
     if (candidate.placeUrl) course.kakaoPlaceUrl = candidate.placeUrl;
     courses.push(course);
     existing.push({ id, name: candidate.name, lat: candidate.lat, lng: candidate.lng, placeIds: [...candidate.placeIds] });
@@ -257,8 +257,8 @@ main().catch((error: Error) => { console.error(`\n오류: ${error.message}`); pr
 // - 협의중이면 지도에서 빼고 남는 골프장 비고에 다른 명칭을 남긴다(예: 글로렌스CC ↔ 글렌로스골프클럽).
 // - 운영 중인 마스터 골프장이고 옆이 전국 수집 추가분이면, 마스터 쪽이 카카오 정보를 넘겨받고 추가분을 뺀다(예: 클럽디 보은).
 // - 둘 다 운영 중인 마스터 골프장이면 같은 단지의 다른 코스일 수 있어 그대로 둔다(예: 라비에벨 듄스/올드).
-export interface DuplicateRecord { removedId: string; removedName: string; keptId: string; keptName: string; km: number; action: string; removedCourse: GolfCourse }
-function removeSameSpotDuplicates(courses: GolfCourse[], meta: Map<string, CourseMeta>, report: Record<string, string | number>[], coordSources: Map<string, string>, duplicates: DuplicateRecord[]): number {
+export interface DuplicateRecord { removedId: string; removedName: string; keptId: string; keptName: string; km: number; action: string; removedCourse: BuildCourse }
+function removeSameSpotDuplicates(courses: BuildCourse[], meta: Map<string, CourseMeta>, report: Record<string, string | number>[], coordSources: Map<string, string>, duplicates: DuplicateRecord[]): number {
   const removed = new Set<string>();
   const note = (id: string, text: string) => { const info = meta.get(id); if (info) info.note = [info.note, text].filter(Boolean).join(' / '); };
   for (const course of courses.filter((item) => !item.kakaoPlaceUrl)) {

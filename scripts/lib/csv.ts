@@ -16,7 +16,7 @@ export interface PlkCourseRow {
   lat: number | null;
   lng: number | null;
   status?: '협의중' | null;
-  undisclosed?: boolean; // 운영팀 마스터 공개형태 '불가' → 협의중으로 표시(제휴 정보 숨김)
+  undisclosed?: boolean; // 운영팀 마스터 공개형태 '불가'
 }
 
 export interface SkippedRow { plkCode: string; name: string; address: string; reason: string; lat?: number; lng?: number }
@@ -86,7 +86,7 @@ function koreanPoint(latText: string, lngText: string): { lat: number; lng: numb
   return latText && lngText && lat >= 33 && lat <= 39 && lng >= 124 && lng <= 132 ? { lat, lng } : null;
 }
 
-// 사용여부 N은 제외하지 않고 '협의중'으로 표시한다(지도에서 흐리게 노출).
+// 사용여부 N은 제외하지 않는다(지도에는 PLK 표시 없이 나온다).
 function exclusionReason(row: Record<string, string>, name: string): string {
   if (!name || /^\d+$/.test(name)) return '입력 오류(골프장명 없음)';
   // 골프장이 아닌 등록(예: PLK 라운지)
@@ -113,8 +113,8 @@ export function parseOperationsCourses(text: string): { rows: PlkCourseRow[]; sk
     if (reason) { const at = koreanPoint(row['위도'], row['경도']); skipped.push({ plkCode: code, name, address, reason, lat: at?.lat, lng: at?.lng }); continue; }
     const holes = Number(row['홀수']);
     const point = koreanPoint(row['위도'], row['경도']);
-    // 컨셉: 대한민국 모든 골프장을 표시하고 일반·제휴·이용협약·협의중으로 구분한다.
-    // 협의중 = PLK 제휴 정보가 없거나 노출할 수 없는 골프장: 사용여부 N, 공개형태 '불가', 제휴구분 '휴장'.
+    // 마스터 구분은 중복 정리와 기본값에만 쓴다. 지도에는 PLK 이용 가능 여부만 나온다(scripts/lib/plk.ts).
+    // 협의중 = PLK로 이용할 수 없는 행: 사용여부 N, 공개형태 '불가', 제휴구분 '휴장'.
     const undisclosed = row['골프장공개형태'] === '불가';
     const status = row['사용여부'] === 'Y' && !undisclosed && row['제휴구분'] !== '휴장' ? null : '협의중' as const;
     const partnerType = status ? null : (['제휴', '이용협약'] as const).find((type) => type === row['제휴구분']) ?? null;

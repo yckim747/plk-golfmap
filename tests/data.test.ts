@@ -3,12 +3,13 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { decodeCsv, parseCourseFile, parseOverrides, parsePlkCourses, type PlkCourseRow } from '../scripts/lib/csv';
 import { matchPlace, nameSimilarity, normalizeName, type KakaoPlace } from '../scripts/lib/match';
-import { mergeCourse, normalizeHomepage, validateCourses } from '../scripts/lib/merge';
+import { mergeCourse, normalizeHomepage, toPublicCourse, validateCourses } from '../scripts/lib/merge';
+import { applyPlkList, parsePlkList } from '../scripts/lib/plk';
 import type { GolfCourse } from '../lib/types';
 import { clusterPlaces, findExisting, isNationalCourse, nameVariants, tmToWgs84, toMasterRow } from '../scripts/lib/national';
 import { cleanAddress, cleanLotAddress } from '../scripts/lib/address';
 import { describeParsed, parseSearchQuery } from '../lib/searchQuery';
-import { applyCorrections, kindOf, validateEdit } from '../lib/corrections';
+import { applyCorrections, validateEdit } from '../lib/corrections';
 import { buildViewSearch, readViewParams } from '../lib/share';
 
 const HEADER = 'plk_code,name,address,phone,homepage,holes,partner,partner_note';
@@ -55,7 +56,7 @@ test('operations master CSV is detected and mapped as-is', () => {
   assert.equal(parseCourseFile(`${HEADER}\nP1,A,주소,,,,Y,`).format, 'template');
 });
 
-test('operations master: overseas, non-course and blank rows are skipped; unused, closed and undisclosed rows become 협의중 without partner info', () => {
+test('operations master: overseas, non-course and blank rows are skipped; unused, closed and undisclosed rows are kept without partner info', () => {
   const { rows, skipped } = parseCourseFile(ops(
     'A-1,미사용CC,KR,한강이남,경기 여주시,,,,,0,제휴,N,100% 오픈,0',
     'A-2,휴장CC,KR,한강이남,경기 여주시,,,,,0,휴장,Y,100% 오픈,0',
@@ -282,40 +283,60 @@ test('national: public licensing names and addresses are normalized for matching
 });
 
 // ── 검색 문장 해석(음성·직접 입력) ──────────────────────────────
-test('search query: region, partner type, nearby and filler words are understood', () => {
-  assert.deepEqual(parseSearchQuery('강원도 제휴 골프장 찾아줘'), { keywords: [], region: '강원', kind: '제휴', nearby: false });
-  assert.deepEqual(parseSearchQuery('가까운 골프장 보여줘'), { keywords: [], region: null, kind: null, nearby: true });
-  assert.deepEqual(parseSearchQuery('내 주변 이용협약 골프장'), { keywords: [], region: null, kind: '이용협약', nearby: true });
-  assert.deepEqual(parseSearchQuery('용인에 있는 골프장'), { keywords: ['용인'], region: null, kind: null, nearby: false });
-  assert.deepEqual(parseSearchQuery('제주도의 협의중 골프장'), { keywords: [], region: '제주', kind: '협의중', nearby: false });
-  assert.deepEqual(parseSearchQuery('남서울'), { keywords: ['남서울'], region: null, kind: null, nearby: false });
-  assert.deepEqual(parseSearchQuery('경상남도 레이크힐스'), { keywords: ['레이크힐스'], region: '경상', kind: null, nearby: false });
-  assert.equal(describeParsed(parseSearchQuery('충청 제휴 골프장 근처')), '충청 · 제휴 · 가까운 순');
+test('search query: region, PLK, nearby and filler words are understood', () => {
+  assert.deepEqual(parseSearchQuery('강원도 PLK 골프장 찾아줘'), { keywords: [], region: '강원', plk: true, nearby: false });
+  assert.deepEqual(parseSearchQuery('피엘케이의 골프장'), { keywords: [], region: null, plk: true, nearby: false });
+  assert.deepEqual(parseSearchQuery('가까운 골프장 보여줘'), { keywords: [], region: null, plk: false, nearby: true });
+  assert.deepEqual(parseSearchQuery('내 주변 제휴 골프장'), { keywords: [], region: null, plk: true, nearby: true });
+  assert.deepEqual(parseSearchQuery('용인에 있는 골프장'), { keywords: ['용인'], region: null, plk: false, nearby: false });
+  assert.deepEqual(parseSearchQuery('남서울'), { keywords: ['남서울'], region: null, plk: false, nearby: false });
+  assert.deepEqual(parseSearchQuery('경상남도 레이크힐스'), { keywords: ['레이크힐스'], region: '경상', plk: false, nearby: false });
+  assert.equal(describeParsed(parseSearchQuery('충청 PLK 골프장 근처')), '충청 · PLK · 가까운 순');
 });
 
 // ── 운영팀 수정(corrections) · 공유 링크 ─────────────────────────
-test('corrections: edits, partner kind changes, exclusions and re-added courses are applied at build time', () => {
+test('corrections: edits, PLK changes, exclusions and re-added courses are applied at build time', () => {
   const base: GolfCourse[] = [
     { id: 'A', name: '가CC', address: '경기 용인시', lat: 37.1, lng: 127.1, holes: null, phone: '', homepage: '', plkPartner: false },
-    { id: 'B', name: '나CC', address: '강원 춘천시', lat: 37.8, lng: 127.7, holes: 18, phone: '033', homepage: '', plkPartner: true, partnerType: '제휴' },
-    { id: 'C', name: '다CC', address: '제주 서귀포시', lat: 33.3, lng: 126.5, holes: null, phone: '', homepage: '', plkPartner: false, status: '협의중' },
+    { id: 'B', name: '나CC', address: '강원 춘천시', lat: 37.8, lng: 127.7, holes: 18, phone: '033', homepage: '', plkPartner: true },
+    { id: 'C', name: '다CC', address: '제주 서귀포시', lat: 33.3, lng: 126.5, holes: null, phone: '', homepage: '', plkPartner: false },
   ];
   const result = applyCorrections(base, {
     updatedAt: '', reviews: {},
-    courses: { A: { kind: '이용협약', partnerNote: '그린피 10% 할인', holes: 27, lat: 37.2, lng: 127.2 }, B: { kind: '일반' }, C: { exclude: true } },
-    added: { D: { id: 'D', name: '라CC', address: '충남 천안시', lat: 36.8, lng: 127.1, holes: null, phone: '', homepage: '', plkPartner: false, status: '협의중' } },
+    courses: { A: { plk: true, partnerNote: '그린피 10% 할인', holes: 27, lat: 37.2, lng: 127.2 }, B: { plk: false }, C: { exclude: true } },
+    added: { D: { id: 'D', name: '라CC', address: '충남 천안시', lat: 36.8, lng: 127.1, holes: null, phone: '', homepage: '', plkPartner: false } },
   });
   assert.deepEqual(result.map((course) => course.id), ['A', 'B', 'D']);
-  assert.deepEqual([result[0].partnerType, result[0].plkPartner, result[0].partnerNote, result[0].holes, result[0].lat], ['이용협약', true, '그린피 10% 할인', 27, 37.2]);
-  assert.deepEqual([result[1].plkPartner, result[1].partnerType], [false, undefined]);
-  assert.equal(kindOf(result[2]), '협의중');
+  assert.deepEqual([result[0].plkPartner, result[0].partnerNote, result[0].holes, result[0].lat], [true, '그린피 10% 할인', 27, 37.2]);
+  assert.equal(result[1].plkPartner, false);
+  assert.equal(result[2].plkPartner, false);
   assert.deepEqual(validateEdit({ lat: 10, lng: 127 }), ['좌표가 대한민국 범위를 벗어났습니다.']);
   assert.deepEqual(validateEdit({ homepage: 'www.x.com', holes: 0 }).length, 2);
 });
 
 test('share links: view conditions round-trip through the URL', () => {
-  const search = buildViewSearch({ q: '용인', region: '강원', kind: '제휴', sort: 'distance', course: 'A-104', view: 'list', fav: true });
-  assert.deepEqual(readViewParams(search), { q: '용인', region: '강원', kind: '제휴', sort: 'distance', course: 'A-104', view: 'list', fav: true });
-  assert.equal(buildViewSearch({ q: '', region: 'all', kind: 'all', sort: 'default', course: null, view: 'map', fav: false }), '');
+  const search = buildViewSearch({ q: '용인', region: '강원', plk: true, sort: 'distance', course: 'A-104', view: 'list', fav: true });
+  assert.deepEqual(readViewParams(search), { q: '용인', region: '강원', plk: true, sort: 'distance', course: 'A-104', view: 'list', fav: true });
+  assert.equal(buildViewSearch({ q: '', region: 'all', plk: false, sort: 'default', course: null, view: 'map', fav: false }), '');
   assert.deepEqual(readViewParams('?region=없는권역&kind=아무거나'), {});
+  // 예전에 공유한 링크도 PLK 필터로 열린다.
+  assert.deepEqual(readViewParams('?kind=제휴'), { plk: true });
+  assert.deepEqual(readViewParams('?kind=이용협약'), { plk: true });
+});
+
+// ── PLK 이용 가능 목록 ─────────────────────────────────────────
+test('PLK list: matched by code, exact name, then normalized name; unlisted courses are cleared and ambiguous names are reported', () => {
+  const course = (id: string, name: string, plkPartner = false): GolfCourse => ({ id, name, address: '경기 여주시', lat: 37.3, lng: 127.6, holes: null, phone: '', homepage: '', plkPartner });
+  const courses = [course('A-1', '가나CC'), course('A-2', '다라 컨트리클럽'), course('A-3', '마바CC', true), course('N-1', '뉴스프링 컨트리클럽'), course('N-2', '뉴스프링Ⅱ 컨트리클럽'), course('A-4', '사아CC', true)];
+  const result = applyPlkList(courses, parsePlkList('﻿골프장코드,골프장명,PLK,비고\r\nA-1,이름이 달라도 코드 우선,Y,\r\n,다라CC,y,\r\n,뉴스프링Ⅱ컨트리클럽,Y,\r\n,뉴스프링CC,Y,\r\nA-4,사아CC,N,\r\n'));
+  assert.deepEqual(courses.filter((item) => item.plkPartner).map((item) => item.id), ['A-1', 'A-2', 'N-2']);
+  assert.deepEqual([result.listed, result.matched, result.plkCount, result.unmatched.map((row) => row.name)], [5, 4, 3, ['뉴스프링CC']]);
+  assert.throws(() => parsePlkList('골프장명,PLK\n가,Y'), /골프장코드/);
+  assert.throws(() => parsePlkList('골프장코드,골프장명,PLK\nA-1,가,제휴'), /2행.*Y 또는 N/);
+  assert.throws(() => applyPlkList(courses, parsePlkList('골프장코드,골프장명,PLK\nA-1,가나CC,Y\nA-1,가나CC,N')), /서로 다릅니다/);
+});
+
+test('published files carry only the PLK flag, never the internal partner type or disclosure status', () => {
+  assert.deepEqual(Object.keys(toPublicCourse({ id: 'A', name: '가', address: '나', lat: 37, lng: 127, holes: null, phone: '', homepage: '', plkPartner: true, partnerType: '제휴', status: '협의중' })), ['id', 'name', 'address', 'lat', 'lng', 'holes', 'phone', 'homepage', 'plkPartner']);
+  for (const file of ['data/golf-courses.json', 'data/review.json']) assert.doesNotMatch(readFileSync(file, 'utf8'), /partnerType|"status"|undisclosed|이용협약|협의중|공개형태/, file);
 });

@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import './globals.css';
 const title = 'PLK 골프장 지도';
-const description = '전국 골프장과 PLK 제휴 골프장을 지도에서 찾아보세요.';
+const description = '국내 골프장을 지도에서 한눈에 찾아보세요. PLK 이용 가능 골프장도 표시합니다.';
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL;
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
 export const metadata: Metadata = {

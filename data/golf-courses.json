@@ -9,7 +9,6 @@
     "phone": "031-880-3600",
     "homepage": "http://www.360cc.co.kr/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8515922"
   },
   {
@@ -22,7 +21,6 @@
     "phone": "055-340-9000",
     "homepage": "https://www.4wellcc.com/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1118670876"
   },
   {
@@ -35,7 +33,6 @@
     "phone": "1577-8871",
     "homepage": "https://www.88countryclub.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/16426118"
   },
   {
@@ -48,7 +45,6 @@
     "phone": "031-640-8114",
     "homepage": "https://www.h1club.co.kr/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/2038715571"
   },
   {
@@ -61,7 +57,6 @@
     "phone": "031-883-7000",
     "homepage": "https://www.yeojuclassic.co.kr/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8004855"
   },
   {
@@ -74,7 +69,6 @@
     "phone": "055-337-0091",
     "homepage": "http://www.gayacc.com/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/27302337"
   },
   {
@@ -99,7 +93,6 @@
     "phone": "043-882-1600",
     "homepage": "http://www.gamgokcc.com/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1408711400"
   },
   {
@@ -124,7 +117,6 @@
     "phone": "054-778-9000",
     "homepage": "https://gj.kangdongcnl.com/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/17180318"
   },
   {
@@ -137,7 +129,6 @@
     "phone": "052-280-8800",
     "homepage": "",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1462966493"
   },
   {
@@ -150,7 +141,6 @@
     "phone": "055-639-2223",
     "homepage": "https://www.geojeview.co.kr/me",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/27134403"
   },
   {
@@ -163,7 +153,6 @@
     "phone": "054-740-7114",
     "homepage": "http://sillacc.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/26955544"
   },
   {
@@ -175,7 +164,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false
+    "plkPartner": true
   },
   {
     "id": "X-95108d",
@@ -186,7 +175,7 @@
     "holes": null,
     "phone": "054-950-5000",
     "homepage": "https://www.ophelgc.com/_Goryeong",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/1393007174"
   },
   {
@@ -199,7 +188,6 @@
     "phone": "055-670-8000",
     "homepage": "https://www.nobelcc.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25047985"
   },
   {
@@ -212,7 +200,6 @@
     "phone": "031-960-7700",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/13100652"
   },
   {
@@ -225,7 +212,6 @@
     "phone": "063-560-7744",
     "homepage": "https://www.gochangcc.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/10166107"
   },
   {
@@ -238,7 +224,6 @@
     "phone": "031-760-3555",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25046691"
   },
   {
@@ -251,7 +236,6 @@
     "phone": "055-372-0050",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/854685861"
   },
   {
@@ -264,7 +248,6 @@
     "phone": "061-339-3000",
     "homepage": "http://www.goldlake.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/2124246745"
   },
   {
@@ -277,7 +260,6 @@
     "phone": "031-286-8111",
     "homepage": "http://www.gakorea.com/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25041991"
   },
   {
@@ -289,7 +271,7 @@
     "holes": null,
     "phone": "041-671-8000",
     "homepage": "https://www.goldenbay.kr/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/11358583"
   },
   {
@@ -302,7 +284,6 @@
     "phone": "054-777-9000",
     "homepage": "https://www.golfzoncounty.com/golfclub/main?golfclubSeq=1",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8074219"
   },
   {
@@ -315,7 +296,6 @@
     "phone": "055-589-8888",
     "homepage": "",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1094120603"
   },
   {
@@ -328,7 +308,6 @@
     "phone": "054-473-8161",
     "homepage": "https://www.golfzoncounty.com/golfclub/main?golfclubSeq=50",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1197188455"
   },
   {
@@ -341,7 +320,6 @@
     "phone": "052-240-0100",
     "homepage": "https://www.golfzoncounty.com/golfclub/main?golfclubSeq=61",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/333191618"
   },
   {
@@ -354,7 +332,6 @@
     "phone": "063-630-3004",
     "homepage": "https://www.golfzoncounty.com/golfclub/main?golfclubSeq=55",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25049322"
   },
   {
@@ -367,7 +344,6 @@
     "phone": "063-320-3200",
     "homepage": "https://www.golfzoncounty.com/golfclub/main?golfclubSeq=54",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25070575"
   },
   {
@@ -380,7 +356,6 @@
     "phone": "055-851-5001",
     "homepage": "",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1705971974"
   },
   {
@@ -393,7 +368,6 @@
     "phone": "063-560-2000",
     "homepage": "https://www.golfzoncounty.com/golfclub/main?golfclubSeq=5",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8372709"
   },
   {
@@ -406,7 +380,6 @@
     "phone": "061-729-8888",
     "homepage": "https://www.golfzoncounty.com/golfclub/main?golfclubSeq=57",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1986185942"
   },
   {
@@ -419,7 +392,6 @@
     "phone": "031-8056-0700",
     "homepage": "",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/13491546"
   },
   {
@@ -432,7 +404,6 @@
     "phone": "031-670-0500",
     "homepage": "http://www.golfzoncounty.com/a",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25450170"
   },
   {
@@ -445,7 +416,6 @@
     "phone": "061-460-6000",
     "homepage": "https://www.golfzoncounty.com/golfclub/main?golfclubSeq=59",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1713891097"
   },
   {
@@ -457,7 +427,7 @@
     "holes": 36,
     "phone": "064-747-5100",
     "homepage": "https://www.golfzoncounty.com/golfclub/main?golfclubSeq=3",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/25047147"
   },
   {
@@ -470,7 +440,6 @@
     "phone": "031-288-0900",
     "homepage": "",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/630629360"
   },
   {
@@ -483,7 +452,6 @@
     "phone": "055-379-9000",
     "homepage": "https://www.golfzoncounty.com/golfclub/main?golfclubSeq=70",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/12490693"
   },
   {
@@ -496,7 +464,6 @@
     "phone": "043-531-3000",
     "homepage": "https://www.golfzoncounty.com/golfclub/main?golfclubSeq=4",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/2087982406"
   },
   {
@@ -509,7 +476,6 @@
     "phone": "054-339-8000",
     "homepage": "https://www.golfzoncounty.com/golfclub/main?golfclubSeq=58",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/26616920"
   },
   {
@@ -522,7 +488,6 @@
     "phone": "043-539-5000",
     "homepage": "https://www.golfzoncounty.com/golfclub/main?golfclubSeq=52",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25623299"
   },
   {
@@ -534,7 +499,7 @@
     "holes": 18,
     "phone": "054-473-6200",
     "homepage": "",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/7951485"
   },
   {
@@ -547,7 +512,6 @@
     "phone": "032-830-8888",
     "homepage": "https://www.golfzoncounty.com/gcounty/info/main?cc_code=64",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/556122728"
   },
   {
@@ -560,7 +524,6 @@
     "phone": "041-558-9900",
     "homepage": "https://www.golfzoncounty.com/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1442088829"
   },
   {
@@ -573,7 +536,6 @@
     "phone": "031-8046-7000",
     "homepage": "http://www.golfclubq.com/",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/737864917"
   },
   {
@@ -586,7 +548,6 @@
     "phone": "061-339-7100",
     "homepage": "http://www.kjcc.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8194226"
   },
   {
@@ -599,7 +560,6 @@
     "phone": "054-470-6800",
     "homepage": "",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/17152144"
   },
   {
@@ -612,7 +572,6 @@
     "phone": "063-472-3355",
     "homepage": "https://www.gunsancc.net/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/21551194"
   },
   {
@@ -625,7 +584,6 @@
     "phone": "054-380-8000",
     "homepage": "",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25772494"
   },
   {
@@ -637,7 +595,7 @@
     "holes": null,
     "phone": "043-212-7111",
     "homepage": "https://www.grandgolf.co.kr/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/25036563"
   },
   {
@@ -650,7 +608,6 @@
     "phone": "054-370-3000",
     "homepage": "",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8670798"
   },
   {
@@ -663,7 +620,6 @@
     "phone": "064-720-7000",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/688344622"
   },
   {
@@ -676,7 +632,6 @@
     "phone": "031-799-8500",
     "homepage": "https://www.shinangolf.com/",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8205133"
   },
   {
@@ -700,7 +655,7 @@
     "holes": null,
     "phone": "031-880-6000",
     "homepage": "https://www.kccgolf.co.kr/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/12457489"
   },
   {
@@ -713,7 +668,6 @@
     "phone": "042-250-6565",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/14719515"
   },
   {
@@ -750,7 +704,6 @@
     "phone": "063-547-8300",
     "homepage": "http://www.spahillscc.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/7961135"
   },
   {
@@ -763,7 +716,6 @@
     "phone": "054-429-0700",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25810122"
   },
   {
@@ -776,7 +728,6 @@
     "phone": "054-420-0200",
     "homepage": "",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/2053544929"
   },
   {
@@ -789,7 +740,6 @@
     "phone": "031-987-9992",
     "homepage": "https://www.gimpocc.co.kr/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/26107707"
   },
   {
@@ -802,7 +752,6 @@
     "phone": "055-340-1400",
     "homepage": "https://www.sangnokresort.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/24963899"
   },
   {
@@ -815,7 +764,6 @@
     "phone": "031-280-4100",
     "homepage": "http://www.namboocc.co.kr/",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8228528"
   },
   {
@@ -828,7 +776,6 @@
     "phone": "031-709-6000",
     "homepage": "http://www.nscc.co.kr/",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25045488"
   },
   {
@@ -841,7 +788,6 @@
     "phone": "054-850-2800",
     "homepage": "",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/21359572"
   },
   {
@@ -878,7 +824,6 @@
     "phone": "063-630-1300",
     "homepage": "http://www.sangnokresort.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/17091531"
   },
   {
@@ -891,7 +836,6 @@
     "phone": "031-769-0333",
     "homepage": "http://www.namchoncc.co.kr/",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8208862"
   },
   {
@@ -904,7 +848,6 @@
     "phone": "033-269-3000",
     "homepage": "http://www.namchuncheon.co.kr/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/11896780"
   },
   {
@@ -929,7 +872,6 @@
     "phone": "063-570-7777",
     "homepage": "https://www.naejangsancc.com/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/492064361"
   },
   {
@@ -941,7 +883,7 @@
     "holes": null,
     "phone": "031-950-6900",
     "homepage": "http://www.npcc.co.kr/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/17652951"
   },
   {
@@ -954,7 +896,6 @@
     "phone": "031-760-8000",
     "homepage": "http://www.newseoulgolf.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/21308108"
   },
   {
@@ -966,7 +907,7 @@
     "holes": null,
     "phone": "031-630-7500",
     "homepage": "https://www.newspringvillecc.co.kr/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/10270089"
   },
   {
@@ -978,7 +919,7 @@
     "holes": null,
     "phone": "054-450-2800",
     "homepage": "https://sangju.newspring.co.kr/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/25051002"
   },
   {
@@ -991,7 +932,6 @@
     "phone": "02-353-0091",
     "homepage": "http://www.newkoreacc.co.kr/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/11024640"
   },
   {
@@ -1004,7 +944,6 @@
     "phone": "061-430-9999",
     "homepage": "http://www.beachegolf.com/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1485425855"
   },
   {
@@ -1017,7 +956,6 @@
     "phone": "055-392-0700",
     "homepage": "https://www.diamondcc.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/20203151"
   },
   {
@@ -1030,7 +968,6 @@
     "phone": "061-380-7500",
     "homepage": "http://www.reinacc.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/11716668"
   },
   {
@@ -1043,7 +980,6 @@
     "phone": "053-854-0002",
     "homepage": "https://www.daegucc.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/10261081"
   },
   {
@@ -1091,7 +1027,7 @@
     "holes": 18,
     "phone": "064-702-2999",
     "homepage": "https://thesiena.co.kr/content/cc",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/1758640947"
   },
   {
@@ -1127,7 +1063,7 @@
     "holes": null,
     "phone": "031-762-6588",
     "homepage": "https://thesiena.co.kr/content/seoulcc",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/744590633"
   },
   {
@@ -1140,7 +1076,6 @@
     "phone": "031-730-8600",
     "homepage": "http://www.thecrosbygc.co.kr/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1222542813"
   },
   {
@@ -1153,7 +1088,6 @@
     "phone": "064-766-7100",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/14534279"
   },
   {
@@ -1166,7 +1100,6 @@
     "phone": "032-884-1004",
     "homepage": "https://www.theheavenresort.com/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8426999"
   },
   {
@@ -1178,7 +1111,7 @@
     "holes": null,
     "phone": "041-542-4411",
     "homepage": "http://www.dogocc.co.kr/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/12834098"
   },
   {
@@ -1202,7 +1135,7 @@
     "holes": null,
     "phone": "051-580-0300",
     "homepage": "https://www.benestgolf.com/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/7841156"
   },
   {
@@ -1215,7 +1148,6 @@
     "phone": "055-388-1315",
     "homepage": "http://www.dongpusancc.co.kr/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/16975978"
   },
   {
@@ -1228,7 +1160,6 @@
     "phone": "063-432-5000",
     "homepage": "http://www.summitcc.co.kr/",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/19990866"
   },
   {
@@ -1241,7 +1172,6 @@
     "phone": "043-722-0707",
     "homepage": "http://www.dongchongc.co.kr/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/20349801"
   },
   {
@@ -1254,7 +1184,6 @@
     "phone": "055-520-8000",
     "homepage": "https://www.hillmaru.com/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8710120"
   },
   {
@@ -1267,7 +1196,6 @@
     "phone": "055-736-3000",
     "homepage": "https://www.debeach.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/12830489"
   },
   {
@@ -1280,7 +1208,6 @@
     "phone": "1588-0377",
     "homepage": "https://theoceanresort.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/13585025"
   },
   {
@@ -1293,7 +1220,6 @@
     "phone": "043-262-5000",
     "homepage": "https://www.adtgv.co.kr/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1056854965"
   },
   {
@@ -1305,8 +1231,7 @@
     "holes": null,
     "phone": "",
     "homepage": "https://www.lavieestbellegolfnresort.com/",
-    "plkPartner": true,
-    "partnerType": "이용협약"
+    "plkPartner": true
   },
   {
     "id": "C-209",
@@ -1317,7 +1242,7 @@
     "holes": null,
     "phone": "033-245-7000",
     "homepage": "https://www.lavieestbellegolfnresort.com/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/12108104"
   },
   {
@@ -1330,7 +1255,6 @@
     "phone": "031-538-0600",
     "homepage": "https://www.lassagc.com/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1016562664"
   },
   {
@@ -1342,7 +1266,7 @@
     "holes": 27,
     "phone": "064-795-8000",
     "homepage": "http://www.raon.co.kr/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/12836313"
   },
   {
@@ -1355,7 +1279,6 @@
     "phone": "064-729-7777",
     "homepage": "http://www.lareine.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25042337"
   },
   {
@@ -1368,7 +1291,6 @@
     "phone": "031-539-5938",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/24268122"
   },
   {
@@ -1380,7 +1302,7 @@
     "holes": null,
     "phone": "044-279-3300",
     "homepage": "http://www.sjraycastle.com/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/1181354622"
   },
   {
@@ -1393,7 +1315,6 @@
     "phone": "1533-3888",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1488301869"
   },
   {
@@ -1406,7 +1327,6 @@
     "phone": "031-334-2111",
     "homepage": "http://www.lakesidecc.co.kr/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/9769457"
   },
   {
@@ -1419,7 +1339,6 @@
     "phone": "031-820-1500",
     "homepage": "http://www.lakewood.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/10355128"
   },
   {
@@ -1444,7 +1363,6 @@
     "phone": "031-880-8700",
     "homepage": "http://www.rexfield.com/",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/16684340"
   },
   {
@@ -1457,7 +1375,6 @@
     "phone": "033-269-8888",
     "homepage": "http://www.lordhills.co.kr/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/21119732"
   },
   {
@@ -1470,7 +1387,6 @@
     "phone": "041-670-0300",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1601978096"
   },
   {
@@ -1483,7 +1399,6 @@
     "phone": "043-853-8000",
     "homepage": "https://www.alldaygolf.co.kr/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/11833357"
   },
   {
@@ -1496,7 +1411,6 @@
     "phone": "031-799-6000",
     "homepage": "https://www.logebiengc.com/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/2101533565"
   },
   {
@@ -1509,7 +1423,6 @@
     "phone": "041-939-1700",
     "homepage": "https://www.lotteskyhill.com/club/club-intro/club-intro-buyeo",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25070426"
   },
   {
@@ -1522,7 +1435,6 @@
     "phone": "064-731-2000",
     "homepage": "http://www.skyhill.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/24120253"
   },
   {
@@ -1534,8 +1446,7 @@
     "holes": 27,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
   },
   {
     "id": "A-108",
@@ -1546,7 +1457,7 @@
     "holes": null,
     "phone": "031-882-0052",
     "homepage": "https://www.route52cc.com/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/1036477762"
   },
   {
@@ -1559,7 +1470,6 @@
     "phone": "061-362-2500",
     "homepage": "https://www.lehonnetecc.com/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1494059210"
   },
   {
@@ -1571,7 +1481,7 @@
     "holes": null,
     "phone": "031-8047-8000",
     "homepage": "http://www.shinancc.co.kr/rivi",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/7855617"
   },
   {
@@ -1584,7 +1494,6 @@
     "phone": "031-580-9000",
     "homepage": "https://www.leenleecc.co.kr/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/18037815"
   },
   {
@@ -1608,7 +1517,7 @@
     "holes": null,
     "phone": "031-8046-1000",
     "homepage": "http://www.maestrocc.co.kr/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/25070282"
   },
   {
@@ -1621,7 +1530,6 @@
     "phone": "054-740-0678",
     "homepage": "",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/23479702"
   },
   {
@@ -1634,7 +1542,6 @@
     "phone": "033-650-0000",
     "homepage": "https://maplebeach.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25043175"
   },
   {
@@ -1671,7 +1578,6 @@
     "phone": "061-379-1000",
     "homepage": "http://www.mudeungsancc.com/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/7883425"
   },
   {
@@ -1684,7 +1590,6 @@
     "phone": "061-450-9000",
     "homepage": "http://www.muangc.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/7876988"
   },
   {
@@ -1697,7 +1602,6 @@
     "phone": "061-452-3100",
     "homepage": "http://www.muancleanvalley.com/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/20962553"
   },
   {
@@ -1710,7 +1614,6 @@
     "phone": "063-322-9000",
     "homepage": "https://www.mdysresort.com/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/17151907"
   },
   {
@@ -1723,7 +1626,6 @@
     "phone": "054-550-5000",
     "homepage": "https://www.mgle.co.kr/",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8189122"
   },
   {
@@ -1736,7 +1638,6 @@
     "phone": "055-353-5513",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/2030317262"
   },
   {
@@ -1749,7 +1650,6 @@
     "phone": "055-359-8500",
     "homepage": "",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1484267798"
   },
   {
@@ -1762,7 +1662,6 @@
     "phone": "055-350-3000",
     "homepage": "https://www.leaderscc.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25070283"
   },
   {
@@ -1774,7 +1673,7 @@
     "holes": null,
     "phone": "031-352-5061",
     "homepage": "http://baliosgc.com/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/7888743"
   },
   {
@@ -1787,7 +1686,6 @@
     "phone": "061-392-2300",
     "homepage": "http://www.woori-cc.co.kr/",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/9894123"
   },
   {
@@ -1800,7 +1698,6 @@
     "phone": "041-830-0700",
     "homepage": "http://www.baekjecc.com/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/867761408"
   },
   {
@@ -1813,7 +1710,6 @@
     "phone": "1522-3111",
     "homepage": "http://www.yongpyong.co.kr/",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/10391593"
   },
   {
@@ -1826,7 +1722,6 @@
     "phone": "031-582-5999",
     "homepage": "http://www.venuegcc.com/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/880877714"
   },
   {
@@ -1839,7 +1734,6 @@
     "phone": "061-320-6000",
     "homepage": "https://www.verthillcc.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/2027232344"
   },
   {
@@ -1851,7 +1745,7 @@
     "holes": null,
     "phone": "1899-0115",
     "homepage": "https://www.bearcreek.co.kr/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/25131332"
   },
   {
@@ -1863,7 +1757,7 @@
     "holes": null,
     "phone": "031-539-5742",
     "homepage": "https://www.bearcreek.co.kr/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/10380824"
   },
   {
@@ -1876,7 +1770,6 @@
     "phone": "063-861-8000",
     "homepage": "https://www.bearportcc.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1766563894"
   },
   {
@@ -1889,7 +1782,6 @@
     "phone": "051-930-0000",
     "homepage": "http://www.bayside.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/12426646"
   },
   {
@@ -1902,7 +1794,6 @@
     "phone": "1551-2745",
     "homepage": "https://www.bella45.com/",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1769002908"
   },
   {
@@ -1915,7 +1806,6 @@
     "phone": "033-340-9000",
     "homepage": "http://www.bellastonecc.com/",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/12964090"
   },
   {
@@ -1928,7 +1818,6 @@
     "phone": "052-255-1000",
     "homepage": "http://www.boracc.com/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8374474"
   },
   {
@@ -1940,7 +1829,7 @@
     "holes": 18,
     "phone": "054-745-1680",
     "homepage": "http://golf.gtc.co.kr/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/20487071"
   },
   {
@@ -1953,7 +1842,6 @@
     "phone": "061-804-1000",
     "homepage": "https://www.bosungcc.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8325678"
   },
   {
@@ -1966,7 +1854,6 @@
     "phone": "055-521-0707",
     "homepage": "http://www.bkcc.co.kr/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8615722"
   },
   {
@@ -1979,7 +1866,6 @@
     "phone": "051-509-0707",
     "homepage": "http://www.bscc.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/7908422"
   },
   {
@@ -1992,7 +1878,6 @@
     "phone": "033-540-5301",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/7903780"
   },
   {
@@ -2005,7 +1890,6 @@
     "phone": "031-643-2000",
     "homepage": "https://www.blackstoneresort.com/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/20152390"
   },
   {
@@ -2017,7 +1901,7 @@
     "holes": 27,
     "phone": "064-795-2121",
     "homepage": "http://www.blackstoneresort.com/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/26424969"
   },
   {
@@ -2029,8 +1913,7 @@
     "holes": 27,
     "phone": "",
     "homepage": "http://bluemountaincc.com/",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
   },
   {
     "id": "SJ Blueone",
@@ -2042,7 +1925,6 @@
     "phone": "1899-1888",
     "homepage": "http://sj.blueone.com/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/17174415"
   },
   {
@@ -2055,7 +1937,6 @@
     "phone": "1899-1888",
     "homepage": "https://yi.blueone.com/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/19392775"
   },
   {
@@ -2068,7 +1949,6 @@
     "phone": "031-880-0700",
     "homepage": "https://www.blueheron.co.kr/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8405831"
   },
   {
@@ -2081,7 +1961,6 @@
     "phone": "031-636-3577",
     "homepage": "https://www.bavista.co.kr/",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/21489824"
   },
   {
@@ -2105,7 +1984,7 @@
     "holes": null,
     "phone": "033-439-5120",
     "homepage": "https://www.beaconhills.co.kr/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/23641219"
   },
   {
@@ -2118,7 +1997,6 @@
     "phone": "031-883-0111",
     "homepage": "http://www.victoriagc.co.kr/",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/115398166"
   },
   {
@@ -2130,8 +2008,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
   },
   {
     "id": "A-311",
@@ -2143,7 +2020,6 @@
     "phone": "031-630-7000",
     "homepage": "http://www.sscc.co.kr/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25070457"
   },
   {
@@ -2156,7 +2032,6 @@
     "phone": "1644-0280",
     "homepage": "http://www.southcape.co.kr/",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/19975143"
   },
   {
@@ -2168,7 +2043,7 @@
     "holes": 36,
     "phone": "064-787-8888",
     "homepage": "http://www.cypress.co.kr/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/25070254"
   },
   {
@@ -2204,7 +2079,7 @@
     "holes": null,
     "phone": "064-787-8700",
     "homepage": "https://www.shinevilleparkcc.com/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/7945573"
   },
   {
@@ -2217,7 +2092,6 @@
     "phone": "031-538-0506",
     "homepage": "https://www.shambhalacc.co.kr/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/933423661"
   },
   {
@@ -2229,7 +2103,7 @@
     "holes": 36,
     "phone": "055-831-7007",
     "homepage": "",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/9941492"
   },
   {
@@ -2242,7 +2116,6 @@
     "phone": "064-766-7777",
     "homepage": "http://wooridulresort.com/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/763287928"
   },
   {
@@ -2255,7 +2128,6 @@
     "phone": "054-773-7000",
     "homepage": "https://www.seorabolgc.com/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/27581504"
   },
   {
@@ -2267,7 +2139,7 @@
     "holes": null,
     "phone": "041-689-7700",
     "homepage": "https://www.seosansoo.com/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/12656940"
   },
   {
@@ -2279,7 +2151,7 @@
     "holes": null,
     "phone": "031-943-0040",
     "homepage": "https://www.seoseoul.co.kr/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/8366517"
   },
   {
@@ -2303,7 +2175,7 @@
     "holes": null,
     "phone": "031-940-9400",
     "homepage": "http://www.seowongolf.co.kr/?n",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/18479336"
   },
   {
@@ -2316,7 +2188,6 @@
     "phone": "063-560-7000",
     "homepage": "http://www.hillcc.com/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/19305960"
   },
   {
@@ -2329,7 +2200,6 @@
     "phone": "033-638-5362",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1973195772"
   },
   {
@@ -2342,7 +2212,6 @@
     "phone": "033-670-7700",
     "homepage": "https://www.seolhaeone.com/",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/816955367"
   },
   {
@@ -2355,7 +2224,6 @@
     "phone": "1588-7676",
     "homepage": "https://hdcgolf.com/seongmunan/course",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1746904545"
   },
   {
@@ -2368,7 +2236,6 @@
     "phone": "033-261-6556",
     "homepage": "https://www.onetheclub.com/paganica/main",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1178422415"
   },
   {
@@ -2381,7 +2248,6 @@
     "phone": "043-277-5000",
     "homepage": "https://www.serenitycc.co.kr/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/10614847"
   },
   {
@@ -2394,7 +2260,6 @@
     "phone": "054-979-1000",
     "homepage": "",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/18193020"
   },
   {
@@ -2407,7 +2272,6 @@
     "phone": "033-439-1000",
     "homepage": "https://www.sagewood.co.kr/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1422321901"
   },
   {
@@ -2419,7 +2283,7 @@
     "holes": null,
     "phone": "044-862-4004",
     "homepage": "http://www.sejongemerson.co.kr/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/21310210"
   },
   {
@@ -2444,7 +2308,6 @@
     "phone": "031-670-8800",
     "homepage": "https://www.sehyeoncc.com/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/679995474"
   },
   {
@@ -2457,7 +2320,6 @@
     "phone": "033-733-2114",
     "homepage": "http://www.century21cc.co.kr/",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/12860546"
   },
   {
@@ -2470,7 +2332,6 @@
     "phone": "043-849-7000",
     "homepage": "http://www.centeriumcc.com/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/17183711"
   },
   {
@@ -2482,7 +2343,7 @@
     "holes": null,
     "phone": "1644-0063",
     "homepage": "http://www.sonofelicecc.com/sn",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/1063400958"
   },
   {
@@ -2494,7 +2355,7 @@
     "holes": null,
     "phone": "1644-0063",
     "homepage": "http://www.sonofelicecc.com/sn",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/1040589826"
   },
   {
@@ -2506,7 +2367,7 @@
     "holes": null,
     "phone": "1644-0063",
     "homepage": "http://www.sonofelicecc.com/sn",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/1067109775"
   },
   {
@@ -2518,7 +2379,7 @@
     "holes": null,
     "phone": "031-887-8100",
     "homepage": "http://www.sophiagreen.co.kr/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/7962915"
   },
   {
@@ -2531,7 +2392,6 @@
     "phone": "043-540-8000",
     "homepage": "http://www.songnisancc.co.kr/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1880598737"
   },
   {
@@ -2543,7 +2403,7 @@
     "holes": null,
     "phone": "041-670-8888",
     "homepage": "http://sollago.co.kr/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/27320215"
   },
   {
@@ -2556,7 +2416,6 @@
     "phone": "061-530-9500",
     "homepage": "https://www.solaseadocc.com/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1983815940"
   },
   {
@@ -2569,7 +2428,6 @@
     "phone": "031-880-7000",
     "homepage": "https://www.solmoro.com/index.",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/7960570"
   },
   {
@@ -2582,7 +2440,6 @@
     "phone": "031-400-0000",
     "homepage": "https://www.saitbay.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/17600171"
   },
   {
@@ -2594,7 +2451,7 @@
     "holes": null,
     "phone": "031-871-9410",
     "homepage": "http://www.songchoo.co.kr/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/8393492"
   },
   {
@@ -2619,7 +2476,6 @@
     "phone": "061-816-5500",
     "homepage": "http://www.scbooyoungcc.co.kr/index.asp",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/17747774"
   },
   {
@@ -2632,7 +2488,6 @@
     "phone": "061-720-0000",
     "homepage": "http://www.suncheoncc.co.kr/",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8177456"
   },
   {
@@ -2645,7 +2500,6 @@
     "phone": "031-930-1600",
     "homepage": "http://kugolf.co.kr/",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/14739884"
   },
   {
@@ -2658,7 +2512,6 @@
     "phone": "031-880-8800",
     "homepage": "http://www.skyvalley.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/10533273"
   },
   {
@@ -2670,8 +2523,7 @@
     "holes": null,
     "phone": "043-724-9000",
     "homepage": "http://www.starcc.net/",
-    "plkPartner": false,
-    "status": "협의중",
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/1927600923"
   },
   {
@@ -2684,7 +2536,6 @@
     "phone": "051-722-7000",
     "homepage": "https://www.stonegatecc.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1480365364"
   },
   {
@@ -2696,7 +2547,7 @@
     "holes": null,
     "phone": "041-670-7000",
     "homepage": "http://stonebeach-cc.com/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/1357847052"
   },
   {
@@ -2709,7 +2560,6 @@
     "phone": "064-800-8000",
     "homepage": "https://www.springdale.co.kr/h",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/13057106"
   },
   {
@@ -2722,7 +2572,6 @@
     "phone": "033-254-7900",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25070450"
   },
   {
@@ -2735,7 +2584,6 @@
     "phone": "031-969-2000",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/10534177"
   },
   {
@@ -2748,7 +2596,6 @@
     "phone": "043-857-5001",
     "homepage": "http://www.cygnuscc.com/",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25070228"
   },
   {
@@ -2773,7 +2620,6 @@
     "phone": "031-333-1800",
     "homepage": "http://www.swcc.co.kr/",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/7978427"
   },
   {
@@ -2786,7 +2632,6 @@
     "phone": "063-835-2521",
     "homepage": "https://santehill.co.kr/pagesi",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1805766816"
   },
   {
@@ -2799,7 +2644,6 @@
     "phone": "031-329-0900",
     "homepage": "https://www.sunningpoint.com/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/18153261"
   },
   {
@@ -2823,7 +2667,7 @@
     "holes": null,
     "phone": "1877-8448",
     "homepage": "https://ananti.kr/ko/namhae",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/1453614311"
   },
   {
@@ -2835,7 +2679,7 @@
     "holes": null,
     "phone": "064-786-3800",
     "homepage": "https://ananti.kr/ko/jeju",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/1188532666"
   },
   {
@@ -2860,7 +2704,6 @@
     "phone": "055-930-7777",
     "homepage": "https://www.adelscott.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/10593450"
   },
   {
@@ -2873,7 +2716,6 @@
     "phone": "031-530-9100",
     "homepage": "http://www.adoniscc.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8123914"
   },
   {
@@ -2886,7 +2728,6 @@
     "phone": "041-536-8000",
     "homepage": "http://www.arumdaunresort.com/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1469957"
   },
   {
@@ -2899,7 +2740,6 @@
     "phone": "041-741-0100",
     "homepage": "http://www.aristacc.co.kr/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/2145532611"
   },
   {
@@ -2912,7 +2752,6 @@
     "phone": "031-887-5678",
     "homepage": "http://www.ariji.co.kr/",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/7990803"
   },
   {
@@ -2925,7 +2764,6 @@
     "phone": "031-488-8000",
     "homepage": "https://www.asecovalley.com/in",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25723258"
   },
   {
@@ -2950,7 +2788,6 @@
     "phone": "051-720-6000",
     "homepage": "http://www.asiadcc.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/560000972"
   },
   {
@@ -2963,7 +2800,6 @@
     "phone": "061-470-7700",
     "homepage": "http://www.acrogolf.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/9915992"
   },
   {
@@ -2976,7 +2812,6 @@
     "phone": "1577-9727",
     "homepage": "http://www.golfsamsung.com/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/7991270"
   },
   {
@@ -3001,7 +2836,6 @@
     "phone": "031-460-3301",
     "homepage": "https://www.benestgolf.com/",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1612561598"
   },
   {
@@ -3014,7 +2848,6 @@
     "phone": "033-339-0000",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/18193117"
   },
   {
@@ -3026,8 +2859,7 @@
     "holes": null,
     "phone": "",
     "homepage": "https://www.onetheclub.com/alpensiacc/main",
-    "plkPartner": true,
-    "partnerType": "이용협약"
+    "plkPartner": true
   },
   {
     "id": "X-8feff7",
@@ -3039,7 +2871,6 @@
     "phone": "033-340-8000",
     "homepage": "http://www.cwgc.kr/",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1971105967"
   },
   {
@@ -3052,7 +2883,6 @@
     "phone": "055-389-7000",
     "homepage": "http://www.dongwonroyalcc.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/679550616"
   },
   {
@@ -3064,8 +2894,7 @@
     "holes": null,
     "phone": "",
     "homepage": "https://www.yangsancc.co.kr/",
-    "plkPartner": true,
-    "partnerType": "이용협약"
+    "plkPartner": true
   },
   {
     "id": "A-415",
@@ -3077,7 +2906,6 @@
     "phone": "031-592-6060",
     "homepage": "http://www.yangjucc.co.kr/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/12857261"
   },
   {
@@ -3090,7 +2918,6 @@
     "phone": "031-329-9500",
     "homepage": "http://www.pineresort.com/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8007244"
   },
   {
@@ -3103,7 +2930,6 @@
     "phone": "031-772-3000",
     "homepage": "http://www.tpcgolf.co.kr/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/10578330"
   },
   {
@@ -3116,7 +2942,6 @@
     "phone": "062-605-3000",
     "homepage": "https://www.eodeungsancc.com/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/19701706"
   },
   {
@@ -3129,7 +2954,6 @@
     "phone": "1588-7207",
     "homepage": "https://www.edenblue.co.kr/",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8497384"
   },
   {
@@ -3141,7 +2965,7 @@
     "holes": null,
     "phone": "041-750-0114",
     "homepage": "https://www.edinburgh.co.kr/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/18251522"
   },
   {
@@ -3154,7 +2978,6 @@
     "phone": "064-795-5000",
     "homepage": "http://www.everis.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/26071060"
   },
   {
@@ -3167,7 +2990,6 @@
     "phone": "055-371-3500",
     "homepage": "http://www.aonecc.co.kr/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8004090"
   },
   {
@@ -3180,7 +3002,6 @@
     "phone": "064-802-8000",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/18193311"
   },
   {
@@ -3192,7 +3013,7 @@
     "holes": 36,
     "phone": "064-798-7000",
     "homepage": "https://www.elysian.co.kr/about-jeju/golf",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/25070202"
   },
   {
@@ -3217,7 +3038,6 @@
     "phone": "054-830-3300",
     "homepage": "",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/456843907"
   },
   {
@@ -3230,7 +3050,6 @@
     "phone": "061-660-1000",
     "homepage": "https://www.sagewood.co.kr/yeosu",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25052527"
   },
   {
@@ -3243,7 +3062,6 @@
     "phone": "061-808-8000",
     "homepage": "",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25070227"
   },
   {
@@ -3256,7 +3074,6 @@
     "phone": "1833-8800",
     "homepage": "https://www.onetheclub.com/shilla/main",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8412181"
   },
   {
@@ -3268,7 +3085,7 @@
     "holes": null,
     "phone": "032-257-8000",
     "homepage": "https://www.verthillccyj.com/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/1080935210"
   },
   {
@@ -3281,7 +3098,6 @@
     "phone": "054-333-2100",
     "homepage": "",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1543190509"
   },
   {
@@ -3293,7 +3109,7 @@
     "holes": null,
     "phone": "041-943-8777",
     "homepage": "https://www.yemizicc.co.kr/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/1270270652"
   },
   {
@@ -3306,7 +3122,6 @@
     "phone": "033-260-1900",
     "homepage": "https://www.ownersgc.co.kr/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/13317996"
   },
   {
@@ -3318,7 +3133,7 @@
     "holes": null,
     "phone": "032-745-3000",
     "homepage": "http://www.orangedunesyj.com/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/1562320704"
   },
   {
@@ -3331,7 +3146,6 @@
     "phone": "033-810-8800",
     "homepage": "https://www.auroragolfnresort.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1685793314"
   },
   {
@@ -3344,7 +3158,6 @@
     "phone": "052-939-2000",
     "homepage": "https://orvis.club/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/915813397"
   },
   {
@@ -3357,7 +3170,6 @@
     "phone": "054-730-9000",
     "homepage": "https://www.oceanbeachcc.com/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1209462632"
   },
   {
@@ -3370,7 +3182,6 @@
     "phone": "054-330-9000",
     "homepage": "https://www.oceanhills.com/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/9710672"
   },
   {
@@ -3383,7 +3194,6 @@
     "phone": "054-373-5600",
     "homepage": "",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8516495"
   },
   {
@@ -3396,7 +3206,6 @@
     "phone": "054-230-2000",
     "homepage": "",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/7963060"
   },
   {
@@ -3409,7 +3218,6 @@
     "phone": "1588-7676",
     "homepage": "https://hdcgolf.com/oakvalley/course",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/169258613"
   },
   {
@@ -3422,7 +3230,6 @@
     "phone": "1588-7676",
     "homepage": "https://hdcgolf.com/oakhills/course",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25070192"
   },
   {
@@ -3435,7 +3242,6 @@
     "phone": "033-580-7000",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/27303104"
   },
   {
@@ -3448,7 +3254,6 @@
     "phone": "033-340-7700",
     "homepage": "https://alldaygolf.co.kr/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/11782575"
   },
   {
@@ -3461,7 +3266,6 @@
     "phone": "043-851-5500",
     "homepage": "https://www.alldaygolf.co.kr/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/228423269"
   },
   {
@@ -3474,7 +3278,6 @@
     "phone": "055-551-0096",
     "homepage": "https://www.ywcc.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/10489718"
   },
   {
@@ -3487,7 +3290,6 @@
     "phone": "031-332-3323",
     "homepage": "http://www.yongincc.com/",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/12854979"
   },
   {
@@ -3500,7 +3302,6 @@
     "phone": "1522-3111",
     "homepage": "http://www.yongpyong.co.kr/",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/442895857"
   },
   {
@@ -3512,7 +3313,7 @@
     "holes": null,
     "phone": "041-559-6630",
     "homepage": "http://whcc.kolon.co.kr/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/9301014"
   },
   {
@@ -3525,7 +3326,6 @@
     "phone": "052-225-0707",
     "homepage": "http://www.ulsancc.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8034159"
   },
   {
@@ -3537,7 +3337,7 @@
     "holes": null,
     "phone": "1588-7676",
     "homepage": "https://ipark-golf.com/wolsongri/course",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/2103781267"
   },
   {
@@ -3550,7 +3350,6 @@
     "phone": "061-350-2000",
     "homepage": "https://www.westoceancc.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/607977330"
   },
   {
@@ -3562,8 +3361,7 @@
     "holes": 18,
     "phone": "",
     "homepage": "https://www.tyleisure.co.kr/",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
   },
   {
     "id": "C-102",
@@ -3575,7 +3373,6 @@
     "phone": "1544-8833",
     "homepage": "https://www.wellihillipark.com/golf",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/14979830"
   },
   {
@@ -3588,7 +3385,6 @@
     "phone": "031-645-1800",
     "homepage": "https://www.wellingtoncc.co.kr/",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25772476"
   },
   {
@@ -3600,7 +3396,7 @@
     "holes": null,
     "phone": "031-678-9000",
     "homepage": "https://www.winchestgc.co.kr/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/8473754"
   },
   {
@@ -3613,7 +3409,6 @@
     "phone": "032-933-9330",
     "homepage": "http://www.uniisland.com/",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1535445292"
   },
   {
@@ -3625,7 +3420,7 @@
     "holes": null,
     "phone": "042-822-7103",
     "homepage": "http://www.yscc.co.kr/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/8034699"
   },
   {
@@ -3638,7 +3433,6 @@
     "phone": "031-335-8255",
     "homepage": "http://www.ehscc.co.kr/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8042677"
   },
   {
@@ -3651,7 +3445,6 @@
     "phone": "055-570-7000",
     "homepage": "https://www.rieoncc.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/221678040"
   },
   {
@@ -3676,7 +3469,6 @@
     "phone": "054-253-0070",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25772526"
   },
   {
@@ -3689,7 +3481,6 @@
     "phone": "031-760-3800",
     "homepage": "http://www.eastvalley.co.kr/",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8042010"
   },
   {
@@ -3702,7 +3493,6 @@
     "phone": "054-775-1700",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/9414050"
   },
   {
@@ -3715,7 +3505,6 @@
     "phone": "031-639-0077",
     "homepage": "http://silkvalleygc.co.kr/",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/19730102"
   },
   {
@@ -3728,7 +3517,6 @@
     "phone": "031-640-0123",
     "homepage": "https://www.midasgolf.co.kr/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/531508039"
   },
   {
@@ -3741,7 +3529,6 @@
     "phone": "031-886-8100",
     "homepage": "https://www.ipocc.com/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/12457631"
   },
   {
@@ -3765,7 +3552,7 @@
     "holes": null,
     "phone": "032-562-6666",
     "homepage": "http://incheoncc.com/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/10751835"
   },
   {
@@ -3778,7 +3565,6 @@
     "phone": "032-584-3111",
     "homepage": "https://www.incheongrand.cc/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/21312005"
   },
   {
@@ -3790,7 +3576,7 @@
     "holes": null,
     "phone": "031-539-5900",
     "homepage": "http://www.ildonglakes.co.kr/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/8556752"
   },
   {
@@ -3803,7 +3589,6 @@
     "phone": "043-740-0000",
     "homepage": "https://illitegolfnresort.co.kr/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/367294935"
   },
   {
@@ -3815,7 +3600,7 @@
     "holes": null,
     "phone": "043-880-3500",
     "homepage": "https://www.elevencc.co.kr/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/1439829278"
   },
   {
@@ -3828,7 +3613,6 @@
     "phone": "043-881-5307",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25044055"
   },
   {
@@ -3841,7 +3625,6 @@
     "phone": "043-853-5555",
     "homepage": "https://www.alldaygolf.co.kr/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8500520"
   },
   {
@@ -3854,7 +3637,6 @@
     "phone": "031-839-1500",
     "homepage": "http://www.jayurocc.com/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/26350496"
   },
   {
@@ -3866,7 +3648,7 @@
     "holes": null,
     "phone": "031-887-7700",
     "homepage": "https://www.jayucc.co.kr/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/8539802"
   },
   {
@@ -3879,7 +3661,6 @@
     "phone": "061-399-6000",
     "homepage": "http://purunsolgc.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/10021757"
   },
   {
@@ -3892,7 +3673,6 @@
     "phone": "063-350-1000",
     "homepage": "https://www.jangsugolf.com/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/10731912"
   },
   {
@@ -3917,7 +3697,6 @@
     "phone": "063-643-6000",
     "homepage": "https://www.jeonjucc.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/698740416"
   },
   {
@@ -3930,7 +3709,6 @@
     "phone": "061-860-9000",
     "homepage": "https://www.jnjgolfresort.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25070411"
   },
   {
@@ -3943,7 +3721,6 @@
     "phone": "055-338-8300",
     "homepage": "https://www.jeongsancc.co.kr/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8060635"
   },
   {
@@ -3956,7 +3733,6 @@
     "phone": "033-260-8000",
     "homepage": "https://www.jadepalacegc.com/",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/21344541"
   },
   {
@@ -3968,7 +3744,7 @@
     "holes": null,
     "phone": "031-400-2500",
     "homepage": "https://www.jaeil-cc.co.kr/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/8069192"
   },
   {
@@ -3992,7 +3768,7 @@
     "holes": 27,
     "phone": "064-784-4811",
     "homepage": "http://www.jejucrowncc.co.kr/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/8121447"
   },
   {
@@ -4005,7 +3781,6 @@
     "phone": "064-702-8400",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25772514"
   },
   {
@@ -4018,7 +3793,6 @@
     "phone": "064-766-5500",
     "homepage": "https://www.booyoungcc.co.kr/",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/15437263"
   },
   {
@@ -4031,7 +3805,6 @@
     "phone": "1588-7208",
     "homepage": "http://www.ardenhillresort.com/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/26105596"
   },
   {
@@ -4044,7 +3817,6 @@
     "phone": "064-766-6220",
     "homepage": "https://www.haevichi.com/ccjej",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/11309834"
   },
   {
@@ -4057,7 +3829,6 @@
     "phone": "043-880-1000",
     "homepage": "http://www.zensfield.com/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/17157210"
   },
   {
@@ -4070,7 +3841,6 @@
     "phone": "061-370-9000",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8067248"
   },
   {
@@ -4083,7 +3853,6 @@
     "phone": "064-735-7200",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/22018448"
   },
   {
@@ -4107,8 +3876,7 @@
     "holes": null,
     "phone": "031-330-1412",
     "homepage": "http://www.jisangolf.com/",
-    "plkPartner": false,
-    "status": "협의중",
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/17151845"
   },
   {
@@ -4121,7 +3889,6 @@
     "phone": "043-880-8000",
     "homepage": "https://www.chinyangvalley.co.kr/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8593120"
   },
   {
@@ -4133,7 +3900,7 @@
     "holes": 18,
     "phone": "055-758-0400",
     "homepage": "",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/8087808"
   },
   {
@@ -4146,7 +3913,6 @@
     "phone": "055-548-9999",
     "homepage": "https://www.jhnpcc.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1882610989"
   },
   {
@@ -4158,7 +3924,7 @@
     "holes": 18,
     "phone": "055-288-4112",
     "homepage": "http://www.changwoncountryclub/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/25070455"
   },
   {
@@ -4171,7 +3937,6 @@
     "phone": "031-330-8200",
     "homepage": "http://www.cheoincc.co.kr/",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25542740"
   },
   {
@@ -4183,7 +3948,7 @@
     "holes": null,
     "phone": "043-536-1001",
     "homepage": "http://www.crcc.co.kr/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/8091942"
   },
   {
@@ -4196,7 +3961,6 @@
     "phone": "041-560-9100",
     "homepage": "https://www.sangnokresort.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8089904"
   },
   {
@@ -4209,7 +3973,6 @@
     "phone": "032-560-2000",
     "homepage": "https://www.bearsbestcheongnagc.com/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/27389031"
   },
   {
@@ -4221,8 +3984,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
   },
   {
     "id": "A-106",
@@ -4234,7 +3996,6 @@
     "phone": "031-589-9000",
     "homepage": "https://www.midasgolf.co.kr/CP",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/576978653"
   },
   {
@@ -4246,7 +4007,7 @@
     "holes": null,
     "phone": "033-260-1114",
     "homepage": "https://www.ladena.co.kr/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/25070292"
   },
   {
@@ -4259,7 +4020,6 @@
     "phone": "054-330-0600",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1484414614"
   },
   {
@@ -4272,7 +4032,6 @@
     "phone": "033-430-0000",
     "homepage": "http://www.cascadia.kr/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/2070035749"
   },
   {
@@ -4296,8 +4055,7 @@
     "holes": null,
     "phone": "054-380-0900",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중",
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/757997198"
   },
   {
@@ -4310,7 +4068,6 @@
     "phone": "02-480-5622",
     "homepage": "http://www.castlexseoul.com/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8111858"
   },
   {
@@ -4323,7 +4080,6 @@
     "phone": "064-793-6688",
     "homepage": "http://www.castlexjj.com/index",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25070448"
   },
   {
@@ -4348,7 +4104,6 @@
     "phone": "031-334-7111",
     "homepage": "https://www.gakorea.com/korea/index.asp",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8105207"
   },
   {
@@ -4360,7 +4115,7 @@
     "holes": null,
     "phone": "1899-6200",
     "homepage": "https://coveswing.com/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/1407421179"
   },
   {
@@ -4372,7 +4127,7 @@
     "holes": null,
     "phone": "043-870-1000",
     "homepage": "https://www.koscacc.kr/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/17468391"
   },
   {
@@ -4397,7 +4152,6 @@
     "phone": "031-589-5000",
     "homepage": "https://www.crystalvalley.co.kr/",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/10815328"
   },
   {
@@ -4409,8 +4163,7 @@
     "holes": 18,
     "phone": "",
     "homepage": "http://www.crystalcounty.co.kr/",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
   },
   {
     "id": "A-205",
@@ -4422,7 +4175,6 @@
     "phone": "1599-0072",
     "homepage": "https://onetheclub.com/club72/main",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25070550"
   },
   {
@@ -4435,7 +4187,6 @@
     "phone": "1599-0072",
     "homepage": "https://www.onetheclub.com/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/626246883"
   },
   {
@@ -4448,7 +4199,6 @@
     "phone": "033-250-5000",
     "homepage": "https://www.playersgc.com/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/26952881"
   },
   {
@@ -4460,7 +4210,7 @@
     "holes": null,
     "phone": "043-540-8888",
     "homepage": "",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/1133013211"
   },
   {
@@ -4473,7 +4223,6 @@
     "phone": "055-945-2222",
     "homepage": "https://www.clubd.com/geochang/index.do",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1596917570"
   },
   {
@@ -4498,7 +4247,6 @@
     "phone": "043-870-4100",
     "homepage": "https://www.kingsdale.co.kr/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/17103179"
   },
   {
@@ -4511,7 +4259,6 @@
     "phone": "043-640-9000",
     "homepage": "https://kingsrockcc.com/Defaul",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1836452265"
   },
   {
@@ -4523,7 +4270,7 @@
     "holes": 27,
     "phone": "064-793-0707",
     "homepage": "http://tameuscc.co.kr/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/25070444"
   },
   {
@@ -4548,7 +4295,6 @@
     "phone": "1877-6001",
     "homepage": "https://www.taekwangcc.co.kr/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25070441"
   },
   {
@@ -4573,7 +4319,6 @@
     "phone": "063-532-7200",
     "homepage": "https://www.taeincc.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1221117425"
   },
   {
@@ -4585,7 +4330,7 @@
     "holes": 18,
     "phone": "064-793-1000",
     "homepage": "http://www.teddyvalley.com/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/27455156"
   },
   {
@@ -4598,7 +4343,6 @@
     "phone": "055-370-1300",
     "homepage": "http://www.tongdocc.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25070425"
   },
   {
@@ -4611,7 +4355,6 @@
     "phone": "055-640-5000",
     "homepage": "https://www.dongwonresort.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1493127856"
   },
   {
@@ -4624,7 +4367,6 @@
     "phone": "031-887-7900",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25772471"
   },
   {
@@ -4660,7 +4402,7 @@
     "holes": 36,
     "phone": "054-971-9900",
     "homepage": "https://www.palmyhillscc.co.kr/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/8572021"
   },
   {
@@ -4685,7 +4427,6 @@
     "phone": "033-573-0874",
     "homepage": "http://www.tyleisure.co.kr/mobile_pinevalley.asp",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/9523495"
   },
   {
@@ -4697,7 +4438,7 @@
     "holes": null,
     "phone": "041-350-0000",
     "homepage": "https://www.pinestonecc.com/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/10890285"
   },
   {
@@ -4710,7 +4451,6 @@
     "phone": "031-672-0071",
     "homepage": "https://www.tyleisure.co.kr/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8135074"
   },
   {
@@ -4723,7 +4463,6 @@
     "phone": "061-750-9000",
     "homepage": "http://www.bosungleisure.com/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/84783369"
   },
   {
@@ -4736,7 +4475,6 @@
     "phone": "031-959-9999",
     "homepage": "https://www.onetheclub.com/paju/main",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25070559"
   },
   {
@@ -4748,7 +4486,7 @@
     "holes": null,
     "phone": "033-744-4000",
     "homepage": "http://parkvalley.co.kr/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/17153807"
   },
   {
@@ -4760,7 +4498,7 @@
     "holes": 18,
     "phone": "053-982-8080",
     "homepage": "https://www.palgong-cc.co.kr/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/8119527"
   },
   {
@@ -4773,7 +4511,6 @@
     "phone": "031-887-7000",
     "homepage": "http://www.ferrumclub.com/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25772483"
   },
   {
@@ -4786,7 +4523,6 @@
     "phone": "1577-0755",
     "homepage": "https://phoenixhnr.co.kr/",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25021677"
   },
   {
@@ -4799,7 +4535,6 @@
     "phone": "061-740-8000",
     "homepage": "https://www.fourizon.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25070529"
   },
   {
@@ -4824,7 +4559,6 @@
     "phone": "063-720-7777",
     "homepage": "https://www.fourseven.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1484343292"
   },
   {
@@ -4837,7 +4571,6 @@
     "phone": "031-612-6000",
     "homepage": "http://as.4wellcc.com/",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1007570287"
   },
   {
@@ -4850,7 +4583,6 @@
     "phone": "031-850-3000",
     "homepage": "https://www.purunsol.co.kr/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/2129728011"
   },
   {
@@ -4863,7 +4595,6 @@
     "phone": "031-538-7000",
     "homepage": "https://www.fortunehills.co.kr/",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/10023479"
   },
   {
@@ -4887,7 +4618,7 @@
     "holes": null,
     "phone": "041-851-6300",
     "homepage": "http://www.princessgc.co.kr/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/25070316"
   },
   {
@@ -4900,7 +4631,6 @@
     "phone": "041-353-3000",
     "homepage": "http://www.flamingocc.co.kr/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1404551021"
   },
   {
@@ -4912,7 +4642,7 @@
     "holes": null,
     "phone": "033-630-5511",
     "homepage": "http://www.plazacc.co.kr/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/7939479"
   },
   {
@@ -4925,7 +4655,6 @@
     "phone": "064-727-9000",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/26040171"
   },
   {
@@ -4938,7 +4667,6 @@
     "phone": "031-323-3311",
     "homepage": "http://www.plazacc.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/27303300"
   },
   {
@@ -4951,7 +4679,6 @@
     "phone": "064-792-8000",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/12501790"
   },
   {
@@ -4976,7 +4703,6 @@
     "phone": "1588-7789",
     "homepage": "http://www.high1.com/",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8583874"
   },
   {
@@ -4989,7 +4715,6 @@
     "phone": "031-528-7001",
     "homepage": "http://www.kwangneungcc.co.kr/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8184907"
   },
   {
@@ -5002,7 +4727,6 @@
     "phone": "1666-1619",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/528053732"
   },
   {
@@ -5015,7 +4739,6 @@
     "phone": "031-336-8350",
     "homepage": "http://www.hanlimgolf.co.kr/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1812042126"
   },
   {
@@ -5028,7 +4751,6 @@
     "phone": "054-650-7000",
     "homepage": "",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25046258"
   },
   {
@@ -5041,7 +4763,6 @@
     "phone": "031-284-3831",
     "homepage": "https://www.hansung-cc.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/16532471"
   },
   {
@@ -5053,7 +4774,7 @@
     "holes": null,
     "phone": "031-930-9100",
     "homepage": "http://www.hanyangcc.com/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/26600527"
   },
   {
@@ -5066,7 +4787,6 @@
     "phone": "031-379-8111",
     "homepage": "https://www.hanwoncc.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/17110811"
   },
   {
@@ -5079,7 +4799,6 @@
     "phone": "033-452-5700",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/16625859"
   },
   {
@@ -5092,7 +4811,6 @@
     "phone": "061-320-7800",
     "homepage": "http://www.hpelichecc.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/721386920"
   },
   {
@@ -5105,7 +4823,6 @@
     "phone": "061-530-7700",
     "homepage": "https://www.pinebeachcc.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/24170505"
   },
   {
@@ -5118,7 +4835,6 @@
     "phone": "053-819-6100",
     "homepage": "https://www.interburgocc.com/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1902188886"
   },
   {
@@ -5155,7 +4871,6 @@
     "phone": "051-726-8000",
     "homepage": "http://www.haeundaecc.com/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8617158"
   },
   {
@@ -5168,7 +4883,6 @@
     "phone": "051-726-0707",
     "homepage": "http://www.haeundaebeachcc.com/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/23699473"
   },
   {
@@ -5181,7 +4895,6 @@
     "phone": "061-330-5000",
     "homepage": "https://www.happinesscc.com/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/21510303"
   },
   {
@@ -5206,7 +4919,6 @@
     "phone": "031-371-0100",
     "homepage": "https://www.sangnokresort.co.kr/main.do?skskType=hc",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/12435001"
   },
   {
@@ -5219,7 +4931,6 @@
     "phone": "061-373-5511",
     "homepage": "http://www.elichecc.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/27320176"
   },
   {
@@ -5232,7 +4943,6 @@
     "phone": "061-373-9955",
     "homepage": "http://www.hwasuncc.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/10996579"
   },
   {
@@ -5244,7 +4954,7 @@
     "holes": null,
     "phone": "070-8121-0100",
     "homepage": "http://www.whistlingrockcc.com/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/14731408"
   },
   {
@@ -5256,7 +4966,7 @@
     "holes": null,
     "phone": "043-539-7900",
     "homepage": "https://www.hiddenvalley.co.kr/",
-    "plkPartner": false,
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/21286333"
   },
   {
@@ -5280,7 +4990,6 @@
     "phone": "033-439-3300",
     "homepage": "https://www.hilldeloci.co.kr/",
     "plkPartner": true,
-    "partnerType": "제휴",
     "kakaoPlaceUrl": "https://place.map.kakao.com/13315215"
   },
   {
@@ -5293,7 +5002,6 @@
     "phone": "1899-5800",
     "homepage": "https://pocheon.hillmaru.com/",
     "plkPartner": true,
-    "partnerType": "이용협약",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1641460654"
   },
   {
@@ -5305,8 +5013,7 @@
     "holes": null,
     "phone": "054-915-1000",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중",
+    "plkPartner": true,
     "kakaoPlaceUrl": "https://place.map.kakao.com/1694214165"
   },
   {
@@ -5319,7 +5026,6 @@
     "phone": "054-920-1111",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1025017360"
   },
   {
@@ -5331,8 +5037,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
   },
   {
     "id": "KR-6430000-302012024000002",
@@ -5344,7 +5049,6 @@
     "phone": "043-750-4000",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/751199763"
   },
   {
@@ -5357,7 +5061,6 @@
     "phone": "041-856-7100",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25772502"
   },
   {
@@ -5370,7 +5073,6 @@
     "phone": "1800-9399",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25771017"
   },
   {
@@ -5382,8 +5084,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
   },
   {
     "id": "KR-6470000-302012022000003",
@@ -5395,7 +5096,6 @@
     "phone": "054-380-9200",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1021996500"
   },
   {
@@ -5408,7 +5108,6 @@
     "phone": "054-970-3700",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/753509897"
   },
   {
@@ -5420,8 +5119,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
   },
   {
     "id": "KR-6470000-302012021000001",
@@ -5433,7 +5131,6 @@
     "phone": "054-970-9700",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1221252939"
   },
   {
@@ -5445,8 +5142,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
   },
   {
     "id": "KR-6440000-302012020000002",
@@ -5457,8 +5153,7 @@
     "holes": null,
     "phone": "041-934-0100",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
   },
   {
     "id": "KR-5845000-CDFH2302012019000001",
@@ -5469,8 +5164,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
   },
   {
     "id": "KR-6470000-302012019000005",
@@ -5481,8 +5175,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
   },
   {
     "id": "KR-5570000-CDFH2302012019000001",
@@ -5494,7 +5187,6 @@
     "phone": "1566-0162",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1965155405"
   },
   {
@@ -5506,8 +5198,7 @@
     "holes": null,
     "phone": "054-950-5300",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
   },
   {
     "id": "KR-6540000-302012018000003",
@@ -5519,7 +5210,6 @@
     "phone": "063-547-1553",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/17112641"
   },
   {
@@ -5532,7 +5222,6 @@
     "phone": "061-382-7200",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/850061315"
   },
   {
@@ -5545,7 +5234,6 @@
     "phone": "043-841-6000",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1128341865"
   },
   {
@@ -5558,7 +5246,6 @@
     "phone": "055-350-3300",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/27288686"
   },
   {
@@ -5571,7 +5258,6 @@
     "phone": "033-732-8800",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/847909772"
   },
   {
@@ -5583,8 +5269,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
   },
   {
     "id": "KR-6470000-302012016000003",
@@ -5596,7 +5281,6 @@
     "phone": "1644-8053",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/973735618"
   },
   {
@@ -5609,7 +5293,6 @@
     "phone": "063-548-3650",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/27300538"
   },
   {
@@ -5622,7 +5305,6 @@
     "phone": "061-322-0000",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/10719846"
   },
   {
@@ -5635,7 +5317,6 @@
     "phone": "061-852-2200",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/19087297"
   },
   {
@@ -5648,7 +5329,6 @@
     "phone": "054-955-7575",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/27339611"
   },
   {
@@ -5660,8 +5340,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
   },
   {
     "id": "KR-6530000-302012014000006",
@@ -5673,7 +5352,6 @@
     "phone": "033-378-7514",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/26953431"
   },
   {
@@ -5686,7 +5364,6 @@
     "phone": "054-3336-7200",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25070367"
   },
   {
@@ -5699,7 +5376,6 @@
     "phone": "054-821-9191",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1803760542"
   },
   {
@@ -5711,8 +5387,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
   },
   {
     "id": "KR-6480000-302012012000001",
@@ -5724,7 +5399,6 @@
     "phone": "055-958-3300",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/17598332"
   },
   {
@@ -5737,7 +5411,6 @@
     "phone": "031-887-5300",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/18203517"
   },
   {
@@ -5750,7 +5423,6 @@
     "phone": "",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/18203649"
   },
   {
@@ -5763,7 +5435,6 @@
     "phone": "041-350-0900",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/13050902"
   },
   {
@@ -5775,8 +5446,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
   },
   {
     "id": "KR-6480000-302012011000004",
@@ -5787,8 +5457,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
   },
   {
     "id": "KR-6130000-302012011000006",
@@ -5800,7 +5469,6 @@
     "phone": "061-337-5700",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8253265"
   },
   {
@@ -5813,7 +5481,6 @@
     "phone": "061-817-0707",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25772506"
   },
   {
@@ -5826,7 +5493,6 @@
     "phone": "041-939-3700",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1707298397"
   },
   {
@@ -5838,8 +5504,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
   },
   {
     "id": "KR-6540000-302012010000004",
@@ -5851,7 +5516,6 @@
     "phone": "063-263-3555",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1316098919"
   },
   {
@@ -5864,7 +5528,6 @@
     "phone": "063-546-0281",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/10570543"
   },
   {
@@ -5877,7 +5540,6 @@
     "phone": "054-843-0000",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1817446760"
   },
   {
@@ -5890,7 +5552,6 @@
     "phone": "041-736-2580",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/11984379"
   },
   {
@@ -5903,7 +5564,6 @@
     "phone": "061-363-9700",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8016960"
   },
   {
@@ -5916,7 +5576,6 @@
     "phone": "1666-0072",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/7983453"
   },
   {
@@ -5929,7 +5588,6 @@
     "phone": "033-769-8280",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25772536"
   },
   {
@@ -5942,7 +5600,6 @@
     "phone": "062-672-7400",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/18215605"
   },
   {
@@ -5955,7 +5612,6 @@
     "phone": "031-529-6060",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/21324356"
   },
   {
@@ -5968,7 +5624,6 @@
     "phone": "032-833-0500",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25070237"
   },
   {
@@ -5981,7 +5636,6 @@
     "phone": "043-210-1900",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/12411550"
   },
   {
@@ -5994,7 +5648,6 @@
     "phone": "054-380-0000",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/9837446"
   },
   {
@@ -6007,7 +5660,6 @@
     "phone": "031-950-7700",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/13140502"
   },
   {
@@ -6020,7 +5672,6 @@
     "phone": "054-760-0700",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/9889021"
   },
   {
@@ -6033,7 +5684,6 @@
     "phone": "031-831-0900",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/7856068"
   },
   {
@@ -6046,7 +5696,6 @@
     "phone": "051-712-3900",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1650963235"
   },
   {
@@ -6059,7 +5708,6 @@
     "phone": "031-645-6100",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/10302684"
   },
   {
@@ -6072,7 +5720,6 @@
     "phone": "051-941-7791",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/11218347"
   },
   {
@@ -6084,8 +5731,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
   },
   {
     "id": "KR-5530000-CDFH2302012008000001",
@@ -6097,7 +5743,6 @@
     "phone": "031-369-8921",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25070560"
   },
   {
@@ -6110,7 +5755,6 @@
     "phone": "064-754-5678",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25036497"
   },
   {
@@ -6123,7 +5767,6 @@
     "phone": "054-956-7575",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/678868000"
   },
   {
@@ -6136,7 +5779,6 @@
     "phone": "031-8071-0808",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25772546"
   },
   {
@@ -6149,7 +5791,6 @@
     "phone": "054-740-0800",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8466965"
   },
   {
@@ -6162,7 +5803,6 @@
     "phone": "054-746-7900",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8104189"
   },
   {
@@ -6175,7 +5815,6 @@
     "phone": "043-229-1000",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25070339"
   },
   {
@@ -6187,8 +5826,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
   },
   {
     "id": "KR-6470000-302012008000032",
@@ -6200,7 +5838,6 @@
     "phone": "054-777-3333",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/7947659"
   },
   {
@@ -6213,7 +5850,6 @@
     "phone": "033-344-5308",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8975270"
   },
   {
@@ -6226,7 +5862,6 @@
     "phone": "033-633-0003",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/7848954"
   },
   {
@@ -6238,8 +5873,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
   },
   {
     "id": "KR-6300000-302012006000001",
@@ -6251,7 +5885,6 @@
     "phone": "042-865-3000",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25679220"
   },
   {
@@ -6263,8 +5896,7 @@
     "holes": null,
     "phone": "063-652-4828",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
   },
   {
     "id": "KR-5530000-CDFH2302011996000001",
@@ -6276,7 +5908,6 @@
     "phone": "031-352-7150",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/9778512"
   },
   {
@@ -6289,7 +5920,6 @@
     "phone": "02-359-0123",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1888587060"
   },
   {
@@ -6302,7 +5932,6 @@
     "phone": "031-962-0101",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/7826755"
   },
   {
@@ -6315,7 +5944,6 @@
     "phone": "063-652-0009",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25772512"
   },
   {
@@ -6328,7 +5956,6 @@
     "phone": "062-616-5870",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1985588162"
   },
   {
@@ -6341,7 +5968,6 @@
     "phone": "055-940-7979",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/207859089"
   },
   {
@@ -6354,7 +5980,6 @@
     "phone": "033-570-5000",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1046050715"
   },
   {
@@ -6367,7 +5992,6 @@
     "phone": "",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/14884732"
   },
   {
@@ -6380,7 +6004,6 @@
     "phone": "",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1761257963"
   },
   {
@@ -6393,7 +6016,6 @@
     "phone": "031-210-8100",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/27103354"
   },
   {
@@ -6406,7 +6028,6 @@
     "phone": "",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8103361"
   },
   {
@@ -6419,7 +6040,6 @@
     "phone": "055-884-4003",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/937931411"
   },
   {
@@ -6432,7 +6052,6 @@
     "phone": "054-781-0000",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/879072287"
   },
   {
@@ -6445,7 +6064,6 @@
     "phone": "",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/2022751419"
   },
   {
@@ -6458,7 +6076,6 @@
     "phone": "031-355-4400",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/26103198"
   },
   {
@@ -6471,7 +6088,6 @@
     "phone": "054-434-0022",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/9736632"
   },
   {
@@ -6484,7 +6100,6 @@
     "phone": "032-933-1010",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1209524682"
   },
   {
@@ -6497,7 +6112,6 @@
     "phone": "031-949-0300",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/17217119"
   },
   {
@@ -6510,7 +6124,6 @@
     "phone": "",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1254812838"
   },
   {
@@ -6523,7 +6136,6 @@
     "phone": "032-560-1700",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25574283"
   },
   {
@@ -6536,7 +6148,6 @@
     "phone": "061-818-4000",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1974252037"
   },
   {
@@ -6549,7 +6160,6 @@
     "phone": "061-380-8800",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/12845976"
   },
   {
@@ -6562,7 +6172,6 @@
     "phone": "031-669-2922",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/711710126"
   },
   {
@@ -6575,7 +6184,6 @@
     "phone": "031-945-0782",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/17785502"
   },
   {
@@ -6588,7 +6196,6 @@
     "phone": "042-550-6843",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8182042"
   },
   {
@@ -6601,7 +6208,6 @@
     "phone": "043-214-4016",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1823730136"
   },
   {
@@ -6614,7 +6220,6 @@
     "phone": "",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1030669336"
   },
   {
@@ -6627,7 +6232,6 @@
     "phone": "062-940-4972",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25772477"
   },
   {
@@ -6640,7 +6244,6 @@
     "phone": "0507-1374-0370",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/467082241"
   },
   {
@@ -6653,7 +6256,6 @@
     "phone": "033-747-4139",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/901077498"
   },
   {
@@ -6666,7 +6268,6 @@
     "phone": "051-973-3085",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25772510"
   },
   {
@@ -6679,7 +6280,6 @@
     "phone": "",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/533668998"
   },
   {
@@ -6692,7 +6292,6 @@
     "phone": "043-745-1702",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/20031590"
   },
   {
@@ -6705,7 +6304,6 @@
     "phone": "055-646-0755",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/11345710"
   },
   {
@@ -6718,7 +6316,6 @@
     "phone": "061-350-2532",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25052746"
   },
   {
@@ -6731,7 +6328,6 @@
     "phone": "031-683-4664",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/24613421"
   },
   {
@@ -6744,7 +6340,6 @@
     "phone": "031-293-5510",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8258599"
   },
   {
@@ -6757,7 +6352,6 @@
     "phone": "041-732-2302",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1495667096"
   },
   {
@@ -6770,7 +6364,6 @@
     "phone": "041-730-6802",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25148054"
   },
   {
@@ -6783,7 +6376,6 @@
     "phone": "055-585-0760",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/27357194"
   },
   {
@@ -6796,7 +6388,6 @@
     "phone": "055-570-2888",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/22254135"
   },
   {
@@ -6809,7 +6400,6 @@
     "phone": "",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/13123143"
   },
   {
@@ -6822,7 +6412,6 @@
     "phone": "055-549-4371",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25619274"
   },
   {
@@ -6835,7 +6424,6 @@
     "phone": "",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/419737770"
   },
   {
@@ -6848,7 +6436,6 @@
     "phone": "054-299-2601",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1761484147"
   },
   {
@@ -6861,7 +6448,6 @@
     "phone": "",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/18203593"
   },
   {
@@ -6874,7 +6460,6 @@
     "phone": "063-239-2997",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/11470613"
   },
   {
@@ -6887,7 +6472,6 @@
     "phone": "042-868-6500",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/268893427"
   },
   {
@@ -6900,7 +6484,6 @@
     "phone": "041-531-0011",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8227831"
   },
   {
@@ -6913,7 +6496,6 @@
     "phone": "031-229-9300",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8196722"
   },
   {
@@ -6926,7 +6508,6 @@
     "phone": "031-8011-9036",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/14974377"
   },
   {
@@ -6939,7 +6520,6 @@
     "phone": "031-632-3700",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/282902080"
   },
   {
@@ -6952,7 +6532,6 @@
     "phone": "031-887-8444",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/734914182"
   },
   {
@@ -6965,7 +6544,6 @@
     "phone": "",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25969548"
   },
   {
@@ -6978,7 +6556,6 @@
     "phone": "053-761-0759",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/17408895"
   },
   {
@@ -6991,7 +6568,6 @@
     "phone": "031-331-7230",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8432799"
   },
   {
@@ -7004,7 +6580,6 @@
     "phone": "041-689-4082",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/24483652"
   },
   {
@@ -7017,7 +6592,6 @@
     "phone": "043-642-9474",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/18385289"
   },
   {
@@ -7030,7 +6604,6 @@
     "phone": "033-645-8252",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25772511"
   },
   {
@@ -7043,7 +6616,6 @@
     "phone": "033-539-6764",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1096289054"
   },
   {
@@ -7056,7 +6628,6 @@
     "phone": "",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/18203447"
   },
   {
@@ -7069,7 +6640,6 @@
     "phone": "052-264-0980",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/16751219"
   },
   {
@@ -7082,7 +6652,6 @@
     "phone": "",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/84794831"
   },
   {
@@ -7095,7 +6664,6 @@
     "phone": "",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/2075426471"
   },
   {
@@ -7108,7 +6676,6 @@
     "phone": "031-220-4585",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/14714127"
   },
   {
@@ -7121,7 +6688,6 @@
     "phone": "031-718-8833",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/9106613"
   },
   {
@@ -7134,7 +6700,6 @@
     "phone": "031-888-3128",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/535021021"
   },
   {
@@ -7147,7 +6712,6 @@
     "phone": "031-720-4081",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25772489"
   },
   {
@@ -7160,7 +6724,6 @@
     "phone": "054-637-3020",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1965577218"
   },
   {
@@ -7173,7 +6736,6 @@
     "phone": "063-711-5555",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/25070355"
   },
   {
@@ -7186,7 +6748,6 @@
     "phone": "043-533-6666",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/10001405"
   },
   {
@@ -7199,7 +6760,6 @@
     "phone": "1811-0770",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/229961815"
   },
   {
@@ -7212,7 +6772,6 @@
     "phone": "043-298-4825",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1699973887"
   },
   {
@@ -7225,7 +6784,6 @@
     "phone": "041-536-7320",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1516867273"
   },
   {
@@ -7238,7 +6796,6 @@
     "phone": "054-976-0075",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/8445360"
   },
   {
@@ -7251,7 +6808,6 @@
     "phone": "",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1329544708"
   },
   {
@@ -7264,7 +6820,6 @@
     "phone": "",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1010088103"
   },
   {
@@ -7277,7 +6832,6 @@
     "phone": "",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/331012413"
   }
 ]

@@ -13,7 +13,7 @@ const readJson = <T>(file: string): T => JSON.parse(readFileSync(path.join(root,
 const base = readJson<GolfCourse[]>('data/golf-courses.json');
 const corrections: Corrections = { ...EMPTY_CORRECTIONS, ...readJson<Partial<Corrections>>('data/corrections.json') };
 
-// PLK 제휴 정보(plkPartner·partnerType·status·partnerNote)는 넘기지 않는다.
+// PLK 제휴 정보(plkPartner·partnerNote)는 넘기지 않는다.
 const courses = applyCorrections(base, corrections).map(({ id, name, address, lat, lng, holes, phone, homepage, kakaoPlaceUrl }) =>
   ({ id, name, address, lat, lng, holes, phone, homepage, kakaoPlaceUrl: kakaoPlaceUrl ?? '' }));
 

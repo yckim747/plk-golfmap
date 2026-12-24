@@ -1,69 +1,6 @@
 {
- "generatedAt": "2026-10-08T01:00:36.586Z",
+ "generatedAt": "2026-12-24T09:25:16.306Z",
  "items": [
-  {
-   "key": "undisclosed:N-CC-2bb6d7",
-   "type": "undisclosed",
-   "courseId": "N-CC-2bb6d7",
-   "title": "남촌골프클럽",
-   "detail": "운영팀 마스터 공개형태 \"불가\" → 협의중으로 표시 중(PLK 제휴 정보는 숨김). 노출하면 안 되면 \"지도에서 제외\"하세요."
-  },
-  {
-   "key": "undisclosed:R-CC",
-   "type": "undisclosed",
-   "courseId": "R-CC",
-   "title": "렉스필드컨트리클럽",
-   "detail": "운영팀 마스터 공개형태 \"불가\" → 협의중으로 표시 중(PLK 제휴 정보는 숨김). 노출하면 안 되면 \"지도에서 제외\"하세요."
-  },
-  {
-   "key": "undisclosed:X-328c25",
-   "type": "undisclosed",
-   "courseId": "X-328c25",
-   "title": "밀양 에스파크",
-   "detail": "운영팀 마스터 공개형태 \"불가\" → 협의중으로 표시 중(PLK 제휴 정보는 숨김). 노출하면 안 되면 \"지도에서 제외\"하세요."
-  },
-  {
-   "key": "undisclosed:B-205-26ae9a",
-   "type": "undisclosed",
-   "courseId": "B-205-26ae9a",
-   "title": "설해원컨트리클럽",
-   "detail": "운영팀 마스터 공개형태 \"불가\" → 협의중으로 표시 중(PLK 제휴 정보는 숨김). 노출하면 안 되면 \"지도에서 제외\"하세요."
-  },
-  {
-   "key": "undisclosed:B-117-e5ecd5",
-   "type": "undisclosed",
-   "courseId": "B-117-e5ecd5",
-   "title": "안양컨트리클럽",
-   "detail": "운영팀 마스터 공개형태 \"불가\" → 협의중으로 표시 중(PLK 제휴 정보는 숨김). 노출하면 안 되면 \"지도에서 제외\"하세요."
-  },
-  {
-   "key": "undisclosed:X-eefea7",
-   "type": "undisclosed",
-   "courseId": "X-eefea7",
-   "title": "알펜시아700",
-   "detail": "운영팀 마스터 공개형태 \"불가\" → 협의중으로 표시 중(PLK 제휴 정보는 숨김). 노출하면 안 되면 \"지도에서 제외\"하세요."
-  },
-  {
-   "key": "undisclosed:A-323",
-   "type": "undisclosed",
-   "courseId": "A-323",
-   "title": "지산 컨트리클럽",
-   "detail": "운영팀 마스터 공개형태 \"불가\" → 협의중으로 표시 중(PLK 제휴 정보는 숨김). 노출하면 안 되면 \"지도에서 제외\"하세요."
-  },
-  {
-   "key": "undisclosed:C-206-015abf",
-   "type": "undisclosed",
-   "courseId": "C-206-015abf",
-   "title": "킹즈락CC",
-   "detail": "운영팀 마스터 공개형태 \"불가\" → 협의중으로 표시 중(PLK 제휴 정보는 숨김). 노출하면 안 되면 \"지도에서 제외\"하세요."
-  },
-  {
-   "key": "undisclosed:X-e51b27",
-   "type": "undisclosed",
-   "courseId": "X-e51b27",
-   "title": "핀크스골프클럽",
-   "detail": "운영팀 마스터 공개형태 \"불가\" → 협의중으로 표시 중(PLK 제휴 정보는 숨김). 노출하면 안 되면 \"지도에서 제외\"하세요."
-  },
   {
    "key": "moved:A-104",
    "type": "moved",
@@ -2179,8 +2116,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
    }
   },
   {
@@ -2198,8 +2134,7 @@
     "holes": null,
     "phone": "031-329-0754",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
    }
   },
   {
@@ -2217,8 +2152,7 @@
     "holes": null,
     "phone": "032-885-1004",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
    }
   },
   {
@@ -2236,8 +2170,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
    }
   },
   {
@@ -2255,8 +2188,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
    }
   },
   {
@@ -2274,8 +2206,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
    }
   },
   {
@@ -2293,8 +2224,7 @@
     "holes": null,
     "phone": "054-730-9090",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
    }
   },
   {
@@ -2312,8 +2242,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
    }
   },
   {
@@ -2331,8 +2260,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
    }
   },
   {
@@ -2350,8 +2278,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
    }
   },
   {
@@ -2369,8 +2296,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
    }
   },
   {
@@ -2388,8 +2314,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
    }
   },
   {
@@ -2407,8 +2332,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
    }
   },
   {
@@ -2426,8 +2350,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
    }
   },
   {
@@ -2445,8 +2368,7 @@
     "holes": null,
     "phone": "02-534-2283",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
    }
   },
   {
@@ -2464,8 +2386,7 @@
     "holes": null,
     "phone": "031-987-9992",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
    }
   },
   {
@@ -2483,8 +2404,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
    }
   },
   {
@@ -2492,7 +2412,7 @@
    "type": "duplicate",
    "courseId": "X-7b3c8f",
    "title": "글로렌스CC",
-   "detail": "글렌로스골프클럽과 같은 자리 9m → 협의중 중복 제외",
+   "detail": "글렌로스골프클럽과 같은 자리 9m → 중복으로 정리",
    "candidate": {
     "id": "X-78d7b4",
     "name": "글로렌스CC",
@@ -2502,8 +2422,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
    }
   },
   {
@@ -2511,7 +2430,7 @@
    "type": "duplicate",
    "courseId": "X-ca7ceb",
    "title": "대명비발디CC",
-   "detail": "소노펠리체CC 비발디파크 WEST과 같은 자리 31m → 협의중 중복 제외",
+   "detail": "소노펠리체CC 비발디파크 WEST과 같은 자리 31m → 중복으로 정리",
    "candidate": {
     "id": "X-303701",
     "name": "대명비발디CC",
@@ -2521,8 +2440,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
    }
   },
   {
@@ -2530,7 +2448,7 @@
    "type": "duplicate",
    "courseId": "X-1733fa",
    "title": "레이크힐스 제주CC",
-   "detail": "레이크 힐스 제주 컨트리 클럽과 같은 자리 328m → 협의중 중복 제외",
+   "detail": "레이크 힐스 제주 컨트리 클럽과 같은 자리 328m → 중복으로 정리",
    "candidate": {
     "id": "X-0e0dfa",
     "name": "레이크힐스 제주CC",
@@ -2540,8 +2458,7 @@
     "holes": 27,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
    }
   },
   {
@@ -2549,7 +2466,7 @@
    "type": "duplicate",
    "courseId": "KK-229961815",
    "title": "루나엑스CC",
-   "detail": "힐스카이CC 경주지점과 같은 자리 477m → 협의중 중복 제외",
+   "detail": "힐스카이CC 경주지점과 같은 자리 477m → 중복으로 정리",
    "candidate": {
     "id": "X-833960",
     "name": "루나엑스CC",
@@ -2559,8 +2476,7 @@
     "holes": null,
     "phone": "",
     "homepage": "http://www.luna-x.cc/",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
    }
   },
   {
@@ -2568,7 +2484,7 @@
    "type": "duplicate",
    "courseId": "B-117-07027e",
    "title": "상떼힐 컨트리클럽",
-   "detail": "스타컨트리클럽과 같은 자리 395m → 협의중 중복 제외",
+   "detail": "스타컨트리클럽과 같은 자리 395m → 중복으로 정리",
    "candidate": {
     "id": "S-CC-6eaf05",
     "name": "상떼힐 컨트리클럽",
@@ -2578,8 +2494,7 @@
     "holes": 18,
     "phone": "",
     "homepage": "http://santehillcc.co.kr/main/",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
    }
   },
   {
@@ -2587,7 +2502,7 @@
    "type": "duplicate",
    "courseId": "X-ab3fbd",
    "title": "소노델피노CC",
-   "detail": "소노펠리체CC 델피노과 같은 자리 275m → 협의중 중복 제외",
+   "detail": "소노펠리체CC 델피노과 같은 자리 275m → 중복으로 정리",
    "candidate": {
     "id": "X-249393",
     "name": "소노델피노CC",
@@ -2597,8 +2512,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
    }
   },
   {
@@ -2606,7 +2520,7 @@
    "type": "duplicate",
    "courseId": "X-23e942",
    "title": "아트밸리 컨트리클럽",
-   "detail": "골프존카운티 진천과 같은 자리 403m → 협의중 중복 제외",
+   "detail": "골프존카운티 진천과 같은 자리 403m → 중복으로 정리",
    "candidate": {
     "id": "A-CC-1acf13",
     "name": "아트밸리 컨트리클럽",
@@ -2616,8 +2530,7 @@
     "holes": 27,
     "phone": "",
     "homepage": "http://www.artvalleycc.net/n_i",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
    }
   },
   {
@@ -2625,7 +2538,7 @@
    "type": "duplicate",
    "courseId": "포웰",
    "title": "안성 아덴힐 컨트리클럽",
-   "detail": "포웰CC 안성과 같은 자리 258m → 협의중 중복 제외",
+   "detail": "포웰CC 안성과 같은 자리 258m → 중복으로 정리",
    "candidate": {
     "id": "X-6907d7",
     "name": "안성 아덴힐 컨트리클럽",
@@ -2635,8 +2548,7 @@
     "holes": 18,
     "phone": "",
     "homepage": "http://www.ardenhillcc.com/",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
    }
   },
   {
@@ -2644,7 +2556,7 @@
    "type": "duplicate",
    "courseId": "KK-10001405",
    "title": "에머슨 골프클럽",
-   "detail": "아난티 중앙 골프클럽과 같은 자리 260m → 협의중 중복 제외",
+   "detail": "아난티 중앙 골프클럽과 같은 자리 260m → 중복으로 정리",
    "candidate": {
     "id": "X-8cdf87",
     "name": "에머슨 골프클럽",
@@ -2654,8 +2566,7 @@
     "holes": 27,
     "phone": "",
     "homepage": "https://www.emersongolfclub.co/",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
    }
   },
   {
@@ -2663,7 +2574,7 @@
    "type": "duplicate",
    "courseId": "X-3150e4",
    "title": "이도클럽디보은",
-   "detail": "클럽디 보은과 같은 자리 1m → 마스터 골프장으로 통합",
+   "detail": "클럽디 보은과 같은 자리 1m → 중복으로 정리",
    "candidate": {
     "id": "KK-1133013211",
     "name": "이도클럽디보은",
@@ -2674,7 +2585,6 @@
     "phone": "043-540-8888",
     "homepage": "",
     "plkPartner": false,
-    "status": "협의중",
     "kakaoPlaceUrl": "https://place.map.kakao.com/1133013211"
    }
   },
@@ -2683,7 +2593,7 @@
    "type": "duplicate",
    "courseId": "X-897d01",
    "title": "포항CC",
-   "detail": "오션힐스 포항CC과 같은 자리 12m → 협의중 중복 제외",
+   "detail": "오션힐스 포항CC과 같은 자리 12m → 중복으로 정리",
    "candidate": {
     "id": "X-7d707b",
     "name": "포항CC",
@@ -2693,8 +2603,7 @@
     "holes": 18,
     "phone": "",
     "homepage": "http://www.pohangcc.com/",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
    }
   },
   {
@@ -2702,7 +2611,7 @@
    "type": "duplicate",
    "courseId": "X-e84681",
    "title": "현대더링스 컨트리클럽(로얄링스)",
-   "detail": "로얄링스cc과 같은 자리 118m → 협의중 중복 제외",
+   "detail": "로얄링스cc과 같은 자리 118m → 중복으로 정리",
    "candidate": {
     "id": "H-CC-dde062",
     "name": "현대더링스 컨트리클럽(로얄링스)",
@@ -2712,8 +2621,7 @@
     "holes": 18,
     "phone": "",
     "homepage": "http://www.thelinkscc.co.kr/",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
    }
   },
   {
@@ -2721,7 +2629,7 @@
    "type": "duplicate",
    "courseId": "X-4b9558",
    "title": "그랜드부민 꿈드림목장 (비회원제 9홀)",
-   "detail": "제주CC 퍼블릭과 같은 자리 318m → 협의중 중복 제외",
+   "detail": "제주CC 퍼블릭과 같은 자리 318m → 중복으로 정리",
    "candidate": {
     "id": "KR-6500000-302012011000001",
     "name": "그랜드부민 꿈드림목장 (비회원제 9홀)",
@@ -2731,8 +2639,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
    }
   },
   {
@@ -2740,7 +2647,7 @@
    "type": "duplicate",
    "courseId": "KK-25772512",
    "title": "디케이레저",
-   "detail": "순창CC과 같은 자리 316m → 협의중 중복 제외",
+   "detail": "순창CC과 같은 자리 316m → 중복으로 정리",
    "candidate": {
     "id": "KR-6540000-302012010000001",
     "name": "디케이레저",
@@ -2750,8 +2657,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
    }
   },
   {
@@ -2768,8 +2674,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
    }
   },
   {
@@ -2786,8 +2691,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
    }
   },
   {
@@ -2804,8 +2708,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
    }
   },
   {
@@ -2822,8 +2725,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
    }
   },
   {
@@ -2840,8 +2742,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
    }
   },
   {
@@ -2858,8 +2759,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
    }
   },
   {
@@ -2876,8 +2776,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
    }
   },
   {
@@ -2894,8 +2793,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
    }
   },
   {
@@ -2912,8 +2810,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
    }
   },
   {
@@ -2930,8 +2827,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
    }
   },
   {
@@ -2948,8 +2844,7 @@
     "holes": null,
     "phone": "",
     "homepage": "",
-    "plkPartner": false,
-    "status": "협의중"
+    "plkPartner": false
    }
   }
  ]

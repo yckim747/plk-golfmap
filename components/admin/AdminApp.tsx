@@ -1,7 +1,7 @@
 'use client';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowUpRight, Check, CircleAlert, Download, EyeOff, FileUp, KeyRound, LoaderCircle, MapPin, PauseCircle, Plus, RotateCcw, Save, Search, Undo2 } from 'lucide-react';
-import { applyEdit, EMPTY_CORRECTIONS, kindOf, validateEdit, type CourseEdit, type CourseKind, type Corrections, type ReviewDecision } from '@/lib/corrections';
+import { applyEdit, EMPTY_CORRECTIONS, validateEdit, type CourseEdit, type Corrections, type ReviewDecision } from '@/lib/corrections';
 import { regionOf } from '@/lib/region';
 import { REVIEW_LABELS, type ReviewData, type ReviewItem, type ReviewType } from '@/lib/review';
 import type { GolfCourse } from '@/lib/types';
@@ -13,7 +13,6 @@ import { coursesCsv, downloadText, reviewCsv, today } from './files';
 const TOKEN_KEY = 'plk-golfmap:admin-token';
 const REPO_KEY = 'plk-golfmap:admin-repo';
 const DRAFT_KEY = 'plk-golfmap:admin-draft';
-const KINDS: CourseKind[] = ['제휴', '이용협약', '일반', '협의중'];
 const storage = { get: (key: string) => { try { return localStorage.getItem(key); } catch { return null; } }, set: (key: string, value: string | null) => { try { if (value === null) localStorage.removeItem(key); else localStorage.setItem(key, value); } catch { /* 저장소를 쓸 수 없음 */ } } };
 const sameJson = (a: unknown, b: unknown) => JSON.stringify(a) === JSON.stringify(b);
 
@@ -22,7 +21,7 @@ function cleanEdit(original: GolfCourse, edit: CourseEdit): CourseEdit | null {
   const next: CourseEdit = { ...edit };
   if (next.lat === original.lat && next.lng === original.lng) { delete next.lat; delete next.lng; }
   for (const field of ['name', 'address', 'phone', 'homepage', 'holes'] as const) if (next[field] === original[field]) delete next[field];
-  if (next.kind === kindOf(original)) delete next.kind;
+  if (next.plk === original.plkPartner) delete next.plk;
   if (next.partnerNote === (original.partnerNote ?? '')) delete next.partnerNote;
   if (!next.memo) delete next.memo;
   if (!next.exclude) delete next.exclude;
@@ -274,7 +273,7 @@ export default function AdminApp() {
             </div>
             {selectedItem.candidate && !draft.added[selectedItem.candidate.id] && <>
               <p className="hint">{selectedItem.candidate.lat ? '핀 위치가 맞는지 확인하고, 다르면 지도를 눌러 옮긴 뒤 "지도에 다시 넣기"를 누르세요.' : '위치 정보가 없어요. 지도를 눌러 골프장 위치에 핀을 놓은 뒤 "지도에 다시 넣기"를 누르세요.'}</p>
-              <AdminLocationMap courseId={selectedItem.key} lat={pendingPoint?.lat ?? selectedItem.candidate.lat} lng={pendingPoint?.lng ?? selectedItem.candidate.lng} kind="pending" onChange={(lat, lng) => setPendingPoint({ lat, lng })}/>
+              <AdminLocationMap courseId={selectedItem.key} lat={pendingPoint?.lat ?? selectedItem.candidate.lat} lng={pendingPoint?.lng ?? selectedItem.candidate.lng} kind="regular" onChange={(lat, lng) => setPendingPoint({ lat, lng })}/>
             </>}
           </div>
           : <div className="admin-empty"><MapPin size={28}/><p>왼쪽에서 골프장이나 검수 항목을 고르세요.</p><small>수정한 내용은 "저장"을 눌러야 사이트에 반영돼요. 저장 전까지는 이 브라우저에 임시로 보관돼요.</small></div>}
@@ -286,7 +285,6 @@ export default function AdminApp() {
 // 골프장 편집 폼: 원본과 다른 값만 수정 내용으로 남는다.
 function CourseEditor({ row, loadedEdit, onChange, onReset, onRemoveAdded }: { row: Row; loadedEdit?: CourseEdit; onChange: (patch: Partial<CourseEdit>) => void; onReset: () => void; onRemoveAdded: () => void }) {
   const { course, original, edit } = row;
-  const kind = kindOf(course);
   const errors = edit ? validateEdit(edit) : [];
   const field = (label: string, key: 'name' | 'address' | 'phone' | 'homepage', placeholder = '') => <label className={edit?.[key] !== undefined ? 'changed' : ''}>{label}<input value={course[key] ?? ''} placeholder={placeholder} onChange={(event) => onChange({ [key]: event.target.value })}/>{edit?.[key] !== undefined && <small>원래: {original[key] || '(없음)'}</small>}</label>;
   return <div className="course-editor">
@@ -310,7 +308,7 @@ function CourseEditor({ row, loadedEdit, onChange, onReset, onRemoveAdded }: { r
           <label className={edit?.holes !== undefined ? 'changed' : ''}>홀 수<input inputMode="numeric" value={course.holes ?? ''} placeholder="예) 18" onChange={(event) => { const value = event.target.value.replace(/\D/g, ''); onChange({ holes: value ? Number(value) : null }); }}/></label>
         </div>
         {field('홈페이지', 'homepage', 'https://')}
-        <label className={edit?.kind ? 'changed' : ''}>구분<div className="kind-select">{KINDS.map((value) => <button key={value} type="button" className={kind === value ? 'active' : ''} onClick={() => onChange({ kind: value })}>{value}</button>)}</div>{edit?.kind && <small>원래: {kindOf(original)}</small>}</label>
+        <label className={edit?.plk !== undefined ? 'changed' : ''}>PLK 이용<div className="kind-select">{[true, false].map((value) => <button key={String(value)} type="button" aria-pressed={course.plkPartner === value} className={course.plkPartner === value ? 'active' : ''} onClick={() => onChange({ plk: value })}>{value ? '가능' : '표시 안 함'}</button>)}</div>{edit?.plk !== undefined && <small>원래: {original.plkPartner ? '가능' : '표시 안 함'}</small>}</label>
         <label className={edit?.partnerNote !== undefined ? 'changed' : ''}>혜택 문구 (상세 화면에 표시)<textarea rows={3} value={course.partnerNote ?? ''} placeholder="예) PLK 회원 그린피 10% 할인 (주중)" onChange={(event) => onChange({ partnerNote: event.target.value })}/></label>
         <label>운영 메모 (지도에는 안 보임)<textarea rows={2} value={edit?.memo ?? ''} placeholder="확인 내용, 담당자 등" onChange={(event) => onChange({ memo: event.target.value })}/></label>
       </div>

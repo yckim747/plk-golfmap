@@ -7,9 +7,7 @@ export interface GolfCourse {
   holes: number | null;
   phone: string;
   homepage: string;
-  plkPartner: boolean;
-  partnerType?: '제휴' | '이용협약';
-  status?: '협의중';
+  plkPartner: boolean; // PLK로 이용할 수 있는 골프장(지도의 유일한 구분)
   partnerNote?: string;
   kakaoPlaceUrl?: string;
 }
