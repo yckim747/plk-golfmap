@@ -304,12 +304,13 @@ test('corrections: edits, PLK changes, exclusions and re-added courses are appli
   ];
   const result = applyCorrections(base, {
     updatedAt: '', reviews: {},
-    courses: { A: { plk: true, partnerNote: '그린피 10% 할인', holes: 27, lat: 37.2, lng: 127.2 }, B: { plk: false }, C: { exclude: true } },
+    courses: { A: { plk: true, partnerNote: '그린피 10% 할인', holes: 27, lat: 37.2, lng: 127.2 }, B: { plk: false, kakaoPlaceUrl: 'https://place.map.kakao.com/2' }, C: { exclude: true } },
     added: { D: { id: 'D', name: '라CC', address: '충남 천안시', lat: 36.8, lng: 127.1, holes: null, phone: '', homepage: '', plkPartner: false } },
   });
   assert.deepEqual(result.map((course) => course.id), ['A', 'B', 'D']);
   assert.deepEqual([result[0].plkPartner, result[0].partnerNote, result[0].holes, result[0].lat], [true, '그린피 10% 할인', 27, 37.2]);
   assert.equal(result[1].plkPartner, false);
+  assert.equal(result[1].kakaoPlaceUrl, 'https://place.map.kakao.com/2');
   assert.equal(result[2].plkPartner, false);
   assert.deepEqual(validateEdit({ lat: 10, lng: 127 }), ['좌표가 대한민국 범위를 벗어났습니다.']);
   assert.deepEqual(validateEdit({ homepage: 'www.x.com', holes: 0 }).length, 2);

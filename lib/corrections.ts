@@ -10,6 +10,7 @@ export interface CourseEdit {
   address?: string;
   phone?: string;
   homepage?: string;
+  kakaoPlaceUrl?: string;
   holes?: number | null;
   plk?: boolean; // PLK 이용 가능 여부
   partnerNote?: string;
@@ -33,6 +34,7 @@ export function applyEdit(course: GolfCourse, edit: CourseEdit | undefined): Gol
   if (edit.address !== undefined) next.address = edit.address;
   if (edit.phone !== undefined) next.phone = edit.phone;
   if (edit.homepage !== undefined) next.homepage = edit.homepage;
+  if (edit.kakaoPlaceUrl !== undefined) next.kakaoPlaceUrl = edit.kakaoPlaceUrl;
   if (edit.holes !== undefined) next.holes = edit.holes;
   if (edit.plk !== undefined) next.plkPartner = edit.plk;
   if (edit.partnerNote !== undefined) { if (edit.partnerNote) next.partnerNote = edit.partnerNote; else delete next.partnerNote; }
