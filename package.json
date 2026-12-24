@@ -10,7 +10,8 @@
     "data:build": "tsx scripts/build-golf-data.ts",
     "build:web": "next build",
     "preview:web": "tsx scripts/preview-web.ts",
-    "data:fetch": "tsx scripts/fetch-national.ts"
+    "data:fetch": "tsx scripts/fetch-national.ts",
+    "data:export": "tsx scripts/export-share.ts"
   },
   "dependencies": {
     "lucide-react": "^0.468.0",

@@ -168,3 +168,4 @@ PLK 도메인(Apache)에 올리는 경우에는 저장 후 `npm run build:web`�
    ```
    - `added_kakao`·`added_public` 중 note에 '3km 안 기존 골프장'이 있으면 중복 여부를 확인합니다.
 6. `npm run test` 후 `data/golf-courses.json`을 커밋·push하면 자동 배포됩니다.
+7. 다른 프로젝트에 넘길 때는 `npm run data:export` → `data/reports/share/`(`golf-courses.json` + 설명서 `GOLF_DATA.md`, PLK 제휴 정보 제외)를 복사합니다.
