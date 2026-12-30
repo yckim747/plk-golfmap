@@ -12,6 +12,10 @@ import { cleanAddress, cleanLotAddress } from '../scripts/lib/address';
 import { describeParsed, parseSearchQuery } from '../lib/searchQuery';
 import { applyCorrections, validateEdit } from '../lib/corrections';
 import { buildViewSearch, readViewParams } from '../lib/share';
+import { countGuide, EMPTY_GUIDE_FILTER, fetchGuide, matchesGuide, parseGuide, type Guide } from '../lib/guide';
+import { diffGuides, parseGuideCsv } from '../scripts/lib/guide';
+import nextConfig from '../next.config';
+import { PHASE_DEVELOPMENT_SERVER, PHASE_PRODUCTION_BUILD } from 'next/constants';
 
 const HEADER = 'plk_code,name,address,phone,homepage,holes,partner,partner_note';
 
@@ -351,4 +355,65 @@ test('hole list: matched by code only; blanks and unlisted courses keep their va
 test('published files carry only the PLK flag, never the internal partner type or disclosure status', () => {
   assert.deepEqual(Object.keys(toPublicCourse({ id: 'A', name: '가', address: '나', lat: 37, lng: 127, holes: null, phone: '', homepage: '', plkPartner: true, partnerType: '제휴', status: '협의중' })), ['id', 'name', 'address', 'lat', 'lng', 'holes', 'phone', 'homepage', 'plkPartner']);
   for (const file of ['data/golf-courses.json', 'data/review.json']) assert.doesNotMatch(readFileSync(file, 'utf8'), /partnerType|"status"|undisclosed|이용협약|협의중|공개형태/, file);
+});
+
+// ── 관리자 보기(대외비). 공개 저장소이므로 실제 골프장 값은 테스트에도 적지 않는다. ──────────
+const GUIDE_HEADER = '지도ID,지도이름,문서이름,구분,문서지역,회원제대중제,특별이용,PLK앱노출,외부용표기,주소,확인할점';
+const guideCsv = (...rows: string[]) => parseGuideCsv(`\uFEFF${GUIDE_HEADER}\r\n${rows.join('\r\n')}\r\n`, '2026-12');
+
+test('guide CSV: rows become admin entries; bad or duplicate rows are rejected', () => {
+  const guide = guideCsv('T-1,가나CC,가나,제휴,경기 동부,회원제,Y,Y,Z-101,,', 'T-2,다라CC,다라,페이백 전용,제주,대중제,,Y,다라,,', 'T-3,마바CC,마바,제휴,제주,대중제,,N,표시 안 함,,확인');
+  assert.deepEqual(guide.courses['T-1'], { name: '가나', kind: '제휴', area: '경기 동부', member: '회원제', special: true, alias: 'Z-101' });
+  assert.deepEqual(guide.courses['T-2'], { name: '다라', kind: '페이백 전용', area: '제주', member: '대중제' });
+  assert.deepEqual(guide.courses['T-3'], { name: '마바', kind: '제휴', area: '제주', member: '대중제', hidden: true, alias: '표시 안 함', note: '확인' });
+  assert.deepEqual(parseGuide(JSON.stringify(guide)), guide);
+  assert.throws(() => guideCsv('T-1,,가나,제휴,제주,대중제,,Y,,,', 'T-1,,가나,제휴,제주,대중제,,Y,,,'), /3행.*두 번/);
+  assert.throws(() => guideCsv('T-1,,가나,협약,제주,대중제,,Y,,,'), /구분은/);
+  assert.throws(() => guideCsv('T-1,,가나,제휴,제주,대중제,,,,,'), /PLK앱노출/);
+  assert.throws(() => parseGuide('{"month":"2026-12","courses":{"T-1":{"name":"가"}}}'), /T-1/);
+});
+
+test('guide filter: groups combine, areas are separate per kind, and counts ignore the choice in their own group', () => {
+  const { courses } = guideCsv('T-1,,가,제휴,제주,회원제,Y,Y,,,', 'T-2,,나,페이백 전용,제주,회원제,,Y,,,', 'T-3,,다,제휴,경북,대중제,,N,,,');
+  const ids = (filter: object) => Object.keys(courses).filter((id) => matchesGuide(courses[id], { ...EMPTY_GUIDE_FILTER, ...filter }));
+  assert.deepEqual(ids({ kind: '제휴' }), ['T-1', 'T-3']);
+  assert.deepEqual(ids({ area: '제휴|제주' }), ['T-1']);
+  assert.deepEqual(ids({ member: '회원제', flag: 'special' }), ['T-1']);
+  assert.equal(matchesGuide(undefined, EMPTY_GUIDE_FILTER), true);
+  assert.equal(matchesGuide(undefined, { ...EMPTY_GUIDE_FILTER, kind: '제휴' }), false);
+  const counts = countGuide(Object.values(courses), { ...EMPTY_GUIDE_FILTER, member: '회원제' });
+  assert.deepEqual(counts, { kind: { 제휴: 1, '페이백 전용': 1 }, member: { 회원제: 2, 대중제: 1 }, flag: { special: 1, hidden: 0 }, area: { '제휴|제주': 1, '페이백 전용|제주': 1 } });
+});
+
+test('guide diff: monthly additions, removals and changes are listed', () => {
+  const before = guideCsv('T-1,,가,제휴,제주,회원제,,Y,,,', 'T-2,,나,제휴,제주,회원제,,Y,,,');
+  const after = guideCsv('T-2,,나,페이백 전용,제주,회원제,,Y,,,', 'T-3,,다,제휴,제주,대중제,Y,Y,,,');
+  assert.deepEqual(diffGuides(before, after), { added: ['다 (제휴, 제주, 대중제, 특별이용)'], removed: ['가 (제휴, 제주, 회원제)'], changed: ['나: 제휴, 제주, 회원제 → 페이백 전용, 제주, 회원제'] });
+});
+
+test('guide access: read only from a private repository, with clear errors', async () => {
+  const guide: Guide = { month: '2026-12', courses: {} };
+  const server = (isPrivate: boolean, status = 200) => { const calls: string[] = []; const request = (async (url: string, init: RequestInit) => { calls.push(url); assert.equal((init.headers as Record<string, string>).Authorization, 'Bearer t'); return url.endsWith('/contents/guide.json') ? new Response(JSON.stringify(guide), { status }) : Response.json({ private: isPrivate }, { status: status === 401 ? 401 : 200 }); }) as unknown as typeof fetch; return { calls, request }; };
+  const ok = server(true);
+  assert.deepEqual(await fetchGuide({ repo: 'a/b', token: 't' }, ok.request), guide);
+  const open = server(false);
+  await assert.rejects(fetchGuide({ repo: 'a/b', token: 't' }, open.request), /공개 상태/);
+  assert.equal(open.calls.length, 1); // 공개 저장소면 자료를 요청하지도 않는다
+  await assert.rejects(fetchGuide({ repo: 'a/b', token: 't' }, server(true, 401).request), /만료/);
+  await assert.rejects(fetchGuide({ repo: 'a/b', token: 't' }, server(true, 404).request), /찾지 못했어요/);
+  await assert.rejects(fetchGuide({ repo: 'https://github.com/a/b', token: 't' }, ok.request), /계정\/저장소/);
+});
+
+test('guide data never reaches the published site: the local preview route exists only under dev:admin and the files are git-ignored', () => {
+  const before = process.env.npm_lifecycle_event;
+  try {
+    process.env.npm_lifecycle_event = 'dev:admin';
+    assert.ok(nextConfig(PHASE_DEVELOPMENT_SERVER).pageExtensions!.includes('local.ts'));
+    assert.ok(!nextConfig(PHASE_PRODUCTION_BUILD).pageExtensions!.includes('local.ts'));
+    process.env.npm_lifecycle_event = 'dev';
+    assert.ok(!nextConfig(PHASE_DEVELOPMENT_SERVER).pageExtensions!.includes('local.ts'));
+  } finally { if (before === undefined) delete process.env.npm_lifecycle_event; else process.env.npm_lifecycle_event = before; }
+  const ignore = readFileSync('.gitignore', 'utf8').split(/\r?\n/);
+  assert.ok(ignore.includes('data/source/*'));
+  assert.ok(!ignore.some((line) => /^!.*guide/.test(line)));
 });

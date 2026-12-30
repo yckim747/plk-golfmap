@@ -131,6 +131,15 @@ PLK 원본 자료(`data/source/`의 CSV·엑셀)와 `.env*`는 `.gitignore`로 �
 수정 내용은 원본(`data/golf-courses.json`)과 따로 `data/corrections.json`에 저장되고 **사이트 빌드 때 원본에 덮어씁니다.** 그래서 `npm run data:build`로 원본을 다시 만들어도 운영팀이 고친 내용은 유지됩니다(`lib/corrections.ts`).
 PLK 도메인(Apache)에 올리는 경우에는 저장 후 `npm run build:web`으로 다시 빌드해 업로드해야 반영됩니다.
 
+## 관리자 보기
+
+연결한 기기에서만 지도에 "관리자 보기" 스위치가 나타나고, 사내 안내 문서의 구분으로 골라 볼 수 있습니다. 일반 화면은 그대로입니다.
+
+- 이 저장소와 사이트는 공개입니다. 골프장별 구분값은 **별도 비공개 저장소의 `guide.json`에만** 두고, 여기에는 커밋하지 않습니다(테스트로 확인).
+- 연결: `/admin/` → 관리자 보기 → 비공개 저장소 이름과 읽기 전용 토큰(그 저장소의 Contents: Read-only) 입력. 저장소가 공개 상태면 연결되지 않습니다.
+- 매달 갱신: 안내 문서를 정리한 `data/source/plk-guide-YYMM.csv`(git 제외)를 두고 `npm run data:guide`를 실행하면 지난달 대비 추가·삭제·변경을 보여 주고 `data/source/guide.json`(git 제외)을 만듭니다. 이 파일을 비공개 저장소에 올립니다.
+- 이 PC에서 미리 보기: `npm run dev:admin`(localhost 전용). `data/source/guide.json`을 바로 읽으며, 배포 빌드에는 포함되지 않습니다.
+
 ## 골프장 데이터 갱신
 
 **컨셉: 국내 골프장을 모두 볼 수 있는 지도.** PLK 이용 가능 표시는 옵션입니다.

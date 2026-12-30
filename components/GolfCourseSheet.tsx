@@ -4,7 +4,9 @@ import { X, MapPin, Phone, Globe, ArrowUpRight, Gift, Map, Navigation, Share2, S
 import type { GolfCourse } from '@/lib/types';
 import { regionOf } from '@/lib/region';
 import { formatDistance } from '@/lib/geo';
-export default function GolfCourseSheet({ course, onClose, distance, favorite, onToggleFavorite, onShare }: { course: GolfCourse | null; onClose: () => void; distance?: number; favorite: boolean; onToggleFavorite: (course: GolfCourse) => void; onShare: (course: GolfCourse) => void }) {
+import type { Guide } from '@/lib/guide';
+import { GuideDetail } from './GuideBar';
+export default function GolfCourseSheet({ course, onClose, distance, favorite, onToggleFavorite, onShare, guide }: { course: GolfCourse | null; onClose: () => void; distance?: number; favorite: boolean; onToggleFavorite: (course: GolfCourse) => void; onShare: (course: GolfCourse) => void; guide?: Guide | null }) {
   const dialog = useRef<HTMLDialogElement>(null);
   useEffect(() => { if (course) dialog.current?.showModal(); else dialog.current?.close(); }, [course]);
   return <dialog ref={dialog} className="course-dialog" aria-labelledby="course-title" onCancel={onClose} onClick={(event) => { if (event.target === event.currentTarget) onClose(); }}><div className="sheet-content">{course && <>
@@ -18,6 +20,7 @@ export default function GolfCourseSheet({ course, onClose, distance, favorite, o
     <p className="sheet-address"><MapPin size={15}/><span>{course.address}{distance !== undefined && <b className="distance"> · 내 위치에서 {formatDistance(distance)}</b>}</span></p>
     <dl className="info-grid"><div><dt>권역</dt><dd>{regionOf(course.address)}</dd></div><div><dt>홀</dt><dd>{course.holes ? `${course.holes}홀` : '–'}</dd></div></dl>
     {course.partnerNote && <p className="partner-note"><Gift size={16}/>{course.partnerNote}</p>}
+    {guide && <GuideDetail guide={guide} entry={guide.courses[course.id]}/>}
     <a className="primary-button" href={`https://map.kakao.com/link/to/${encodeURIComponent(course.name)},${course.lat},${course.lng}`} target="_blank" rel="noopener noreferrer"><Navigation size={17}/>길찾기</a>
     <div className="action-grid">
       {course.phone ? <a href={`tel:${course.phone}`}><Phone size={18}/><span>전화</span></a> : <span aria-disabled="true"><Phone size={18}/><span>전화 없음</span></span>}

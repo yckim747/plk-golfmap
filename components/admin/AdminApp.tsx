@@ -1,6 +1,6 @@
 'use client';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowUpRight, Check, CircleAlert, Download, EyeOff, FileUp, KeyRound, LoaderCircle, MapPin, PauseCircle, Plus, RotateCcw, Save, Search, Undo2 } from 'lucide-react';
+import { ArrowUpRight, Check, CircleAlert, Download, EyeOff, FileUp, KeyRound, LoaderCircle, LockKeyhole, MapPin, PauseCircle, Plus, RotateCcw, Save, Search, Undo2 } from 'lucide-react';
 import { applyEdit, EMPTY_CORRECTIONS, validateEdit, type CourseEdit, type Corrections, type ReviewDecision } from '@/lib/corrections';
 import { regionOf } from '@/lib/region';
 import { REVIEW_LABELS, type ReviewData, type ReviewItem, type ReviewType } from '@/lib/review';
@@ -8,6 +8,7 @@ import type { GolfCourse } from '@/lib/types';
 import { markerKind } from '../GolfCourseMarker';
 import BrandTitle from '../BrandTitle';
 import AdminLocationMap from './AdminLocationMap';
+import GuideConnect from './GuideConnect';
 import { checkAccess, deployStatus, loadCorrections, saveCorrections, type GitHubConfig } from './github';
 import { coursesCsv, downloadText, reviewCsv, today } from './files';
 
@@ -39,6 +40,7 @@ export default function AdminApp() {
   const [access, setAccess] = useState<{ fullName: string; canWrite: boolean } | null>(null);
   const [connecting, setConnecting] = useState(false);
   const [showConnect, setShowConnect] = useState(false);
+  const [showGuide, setShowGuide] = useState(false);
   const [loaded, setLoaded] = useState<Corrections>(EMPTY_CORRECTIONS);
   const [sha, setSha] = useState<string | null>(null);
   const [draft, setDraft] = useState<Corrections>(EMPTY_CORRECTIONS);
@@ -213,6 +215,7 @@ export default function AdminApp() {
         <button className="ghost" onClick={() => fileInput.current?.click()}><FileUp size={15}/>불러오기</button>
         <input ref={fileInput} type="file" accept="application/json,.json" hidden onChange={(event) => { const file = event.target.files?.[0]; if (file) void importFile(file); event.target.value = ''; }}/>
         <button className="ghost" onClick={() => setShowConnect((value) => !value)}><KeyRound size={15}/>GitHub</button>
+        <button className="ghost" aria-expanded={showGuide} onClick={() => setShowGuide((value) => !value)}><LockKeyhole size={15}/>관리자 보기</button>
         <button className="primary" disabled={!changeCount || saving} onClick={save}>{saving ? <LoaderCircle className="spin" size={15}/> : <Save size={15}/>}저장</button>
       </div>
     </header>
@@ -230,6 +233,8 @@ export default function AdminApp() {
         <div className="row"><button className="primary" type="submit" disabled={connecting}>{connecting ? <LoaderCircle className="spin" size={15}/> : <KeyRound size={15}/>}연결</button>{access && <button type="button" className="ghost" onClick={() => { storage.set(TOKEN_KEY, null); setAccess(null); setConfig({ ...config, token: '' }); setMessage({ tone: 'info', text: '연결을 해제하고 토큰을 지웠어요.' }); }}>연결 해제</button>}</div>
       </form>
     </section>}
+
+    {showGuide && <GuideConnect/>}
 
     <div className="admin-body">
       {/* 왼쪽: 골프장 / 검수 목록 */}
@@ -311,7 +316,7 @@ function CourseEditor({ row, loadedEdit, onChange, onReset, onRemoveAdded }: { r
         {field('홈페이지', 'homepage', 'https://')}
         <label className={edit?.plk !== undefined ? 'changed' : ''}>PLK 이용<div className="kind-select">{[true, false].map((value) => <button key={String(value)} type="button" aria-pressed={course.plkPartner === value} className={course.plkPartner === value ? 'active' : ''} onClick={() => onChange({ plk: value })}>{value ? '가능' : '표시 안 함'}</button>)}</div>{edit?.plk !== undefined && <small>원래: {original.plkPartner ? '가능' : '표시 안 함'}</small>}</label>
         <label className={edit?.partnerNote !== undefined ? 'changed' : ''}>혜택 문구 (상세 화면에 표시)<textarea rows={3} value={course.partnerNote ?? ''} placeholder="예) PLK 회원 그린피 10% 할인 (주중)" onChange={(event) => onChange({ partnerNote: event.target.value })}/></label>
-        <label>운영 메모 (지도에는 안 보임)<textarea rows={2} value={edit?.memo ?? ''} placeholder="확인 내용, 담당자 등" onChange={(event) => onChange({ memo: event.target.value })}/></label>
+        <label>운영 메모 (지도에는 안 보이지만 공개 저장소에 저장돼요. 대외비는 적지 마세요)<textarea rows={2} value={edit?.memo ?? ''} placeholder="확인 내용, 담당자 등" onChange={(event) => onChange({ memo: event.target.value })}/></label>
       </div>
       <div className="editor-location">
         <div className={`location-head${edit?.lat !== undefined ? ' changed' : ''}`}><b>위치</b><span>{course.lat.toFixed(6)}, {course.lng.toFixed(6)}</span>{edit?.lat !== undefined && <button className="link" onClick={() => onChange({ lat: original.lat, lng: original.lng })}>원래 위치로</button>}</div>

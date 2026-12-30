@@ -3,7 +3,9 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { Map as MapIcon, LoaderCircle, LocateFixed, Plus, Minus, Maximize2, Ruler } from 'lucide-react';
 import type { GolfCourse } from '@/lib/types';
 import { distanceKm, formatDistance, type MyLocation } from '@/lib/geo';
-import { markerImageUrl, markerKind } from './GolfCourseMarker';
+import type { Guide } from '@/lib/guide';
+import { guideKind, markerImageUrl, markerKind } from './GolfCourseMarker';
+import { guideNameClass } from './GuideBar';
 let sdkPromise: Promise<void> | null = null;
 export function loadSdk(key: string): Promise<void> {
   if (sdkPromise) return sdkPromise;
@@ -24,19 +26,22 @@ const CLUSTER_MIN_LEVEL = 10;
 // 이름표: 클러스터가 풀리는 수준(레벨 9 이하)부터 표시
 const LABEL_MAX_LEVEL = CLUSTER_MIN_LEVEL - 1;
 const LABEL_MAX_WIDTH = 150;
-const LABEL_PRIORITY = { partner: 0, regular: 1 } as const;
-const MARKER_Z = { partner: 3, regular: 2 } as const;
+const LABEL_PRIORITY = { partner: 0, payback: 1, regular: 2 } as const;
+const MARKER_Z = { partner: 3, payback: 3, regular: 2 } as const;
 // "YJC골프클럽(구,여주cc)" → "YJC골프클럽": 지도 위에서는 괄호 설명을 뺀 짧은 이름을 쓴다.
 const shortName = (name: string) => name.replace(/\s*[(（][^)）]*[)）]\s*/g, ' ').trim() || name;
 const labelWidth = (text: string) => [...text].reduce((width, char) => width + (/[가-힣]/.test(char) ? 12 : 7), 14);
 export interface MapBounds { south: number; west: number; north: number; east: number }
-export default function KakaoMap({ courses, selected, onSelect, myLocation, locating, onLocate, onInteract, onBoundsChange }: { courses: GolfCourse[]; selected: GolfCourse | null; onSelect: (course: GolfCourse) => void; myLocation: MyLocation | null; locating: boolean; onLocate: () => void; onInteract?: () => void; onBoundsChange?: (bounds: MapBounds) => void }) {
+export default function KakaoMap({ courses, selected, onSelect, myLocation, locating, onLocate, onInteract, onBoundsChange, guide }: { courses: GolfCourse[]; selected: GolfCourse | null; onSelect: (course: GolfCourse) => void; myLocation: MyLocation | null; locating: boolean; onLocate: () => void; onInteract?: () => void; onBoundsChange?: (bounds: MapBounds) => void; guide?: Guide | null }) {
   const container = useRef<HTMLDivElement>(null);
   const map = useRef<kakao.maps.Map | null>(null);
   const clusterer = useRef<kakao.maps.MarkerClusterer | null>(null);
   const label = useRef<kakao.maps.CustomOverlay | null>(null);
   const selectedId = useRef<string | null>(null);
   const layoutLabels = useRef<(() => void) | null>(null);
+  // 관리자 보기(guide)를 켜고 끌 때는 핀 모양만 바꾸고 보던 위치를 유지한다: 골프장 목록이 바뀔 때만 다시 맞춘다.
+  const fittedCourses = useRef<GolfCourse[] | null>(null);
+  const kindOf = useCallback((course: GolfCourse) => guide ? guideKind(guide.courses[course.id]) : markerKind(course), [guide]);
   // 거리 재기: 측정 모드에서는 핀·이름표 클릭이 상세 화면 대신 측정 점이 된다(마커를 다시 만들지 않도록 ref로 분기).
   const [measuring, setMeasuring] = useState(false);
   const [measureStep, setMeasureStep] = useState<'start' | 'end' | 'done'>('start');
@@ -60,6 +65,7 @@ export default function KakaoMap({ courses, selected, onSelect, myLocation, loca
       if (cancelled || !container.current) return;
       map.current = new kakao.maps.Map(container.current, { center: new kakao.maps.LatLng(36.2, 127.7), level: 13 });
       clusterer.current = new kakao.maps.MarkerClusterer({ map: map.current, averageCenter: true, minLevel: CLUSTER_MIN_LEVEL, calculator: [10, 40], styles: CLUSTER_STYLES });
+      fittedCourses.current = null;
       observer = new ResizeObserver(() => map.current?.relayout());
       observer.observe(container.current);
       setStatus('ready');
@@ -78,7 +84,7 @@ export default function KakaoMap({ courses, selected, onSelect, myLocation, loca
     if (status !== 'ready' || !map.current || !clusterer.current) return;
     const listeners: { marker: kakao.maps.Marker; click: () => void }[] = [];
     const markers = courses.map((course) => {
-      const kind = markerKind(course);
+      const kind = kindOf(course);
       const marker = new kakao.maps.Marker({ position: new kakao.maps.LatLng(course.lat, course.lng), title: course.name, zIndex: MARKER_Z[kind], image: new kakao.maps.MarkerImage(markerImageUrl(kind), new kakao.maps.Size(36, 44), { offset: new kakao.maps.Point(18, 42) }) });
       const click = () => pick(course);
       kakao.maps.event.addListener(marker, 'click', click);
@@ -86,18 +92,18 @@ export default function KakaoMap({ courses, selected, onSelect, myLocation, loca
       return marker;
     });
     clusterer.current.clear(); clusterer.current.addMarkers(markers);
-    fitAll();
+    if (fittedCourses.current !== courses) { fitAll(); fittedCourses.current = courses; }
     return () => { listeners.forEach(({ marker, click }) => kakao.maps.event.removeListener(marker, 'click', click)); clusterer.current?.clear(); };
-  }, [courses, pick, status, fitAll]);
+  }, [courses, pick, status, fitAll, kindOf]);
   // 클러스터가 풀린 확대 수준에서는 핀 아래에 골프장 이름을 표시한다.
   // 이름표끼리 겹치면 PLK 이용 가능 골프장을 우선 표시하고 나머지는 숨긴다(더 확대하면 나타남).
   useEffect(() => {
     if (status !== 'ready' || !map.current) return;
     const current = map.current;
-    const entries = [...courses].sort((a, b) => LABEL_PRIORITY[markerKind(a)] - LABEL_PRIORITY[markerKind(b)]).map((course) => {
+    const entries = [...courses].sort((a, b) => LABEL_PRIORITY[kindOf(a)] - LABEL_PRIORITY[kindOf(b)]).map((course) => {
       const text = shortName(course.name);
       const content = document.createElement('div');
-      content.className = `pin-label ${markerKind(course)}`;
+      content.className = `pin-label ${kindOf(course)} ${guideNameClass(guide?.courses[course.id])}`;
       content.textContent = text;
       content.title = course.name;
       content.addEventListener('click', () => pick(course));
@@ -129,7 +135,7 @@ export default function KakaoMap({ courses, selected, onSelect, myLocation, loca
     kakao.maps.event.addListener(current, 'idle', layout);
     layout();
     return () => { kakao.maps.event.removeListener(current, 'idle', layout); entries.forEach((entry) => entry.overlay.setMap(null)); layoutLabels.current = null; };
-  }, [courses, pick, status]);
+  }, [courses, pick, status, kindOf, guide]);
   useEffect(() => {
     selectedId.current = selected?.id ?? null;
     layoutLabels.current?.();
@@ -258,6 +264,7 @@ export default function KakaoMap({ courses, selected, onSelect, myLocation, loca
     <div ref={container} className="kakao-canvas" aria-label="대한민국 골프장 지도"/>
     {status === 'ready' && <div className="map-controls"><div className="control-group"><button onClick={() => zoom(-1)} aria-label="확대"><Plus size={18}/></button><button onClick={() => zoom(1)} aria-label="축소"><Minus size={18}/></button></div><div className="control-group"><button onClick={fitAll} aria-label="전체 골프장 보기" title="전체 보기"><Maximize2 size={16}/></button></div><div className="control-group"><button className={locating ? "locating" : ""} onClick={onLocate} aria-label="내 위치 보기" title="내 위치">{locating ? <LoaderCircle className="spin" size={18}/> : <LocateFixed size={18}/>}</button></div><div className="control-group"><button className={measuring ? 'active' : ''} onClick={() => setMeasuring((value) => !value)} aria-pressed={measuring} aria-label={measuring ? '거리 재기 끝내기' : '직선 거리 재기'} title="거리 재기"><Ruler size={17}/></button></div></div>}
     {status !== 'ready' && <div className="map-placeholder"><div className="map-message">{status === 'loading' ? <LoaderCircle className="spin" size={28}/> : <MapIcon size={28}/>}<h2>{status === 'missing' ? '지도를 연결할 준비가 되었어요' : status === 'loading' ? '지도를 불러오는 중' : '지도 연결을 확인해 주세요'}</h2><p>{status === 'missing' ? '.env.local에 Kakao JavaScript 키를 넣으면 실제 지도가 표시됩니다. 목록에서 검색과 상세 화면은 바로 이용할 수 있어요.' : status === 'error' ? error : '잠시만 기다려 주세요.'}</p>{status === 'error' && <button className="primary-button" onClick={() => setAttempt((value) => value + 1)}>다시 연결하기</button>}</div></div>}
-    <div className="map-legend" aria-hidden="true"><span><i className="dot partner"/>PLK 이용 가능</span><span><i className="dot regular"/>그 외 골프장</span></div>
+    {guide ? <div className="map-legend guide-legend" aria-hidden="true"><span><i className="dot partner"/>제휴</span><span><i className="dot payback"/>페이백 전용</span><span><i className="dot regular"/>그 외</span><span className="guide-member">회원제</span><span className="guide-special">특별이용</span><span className="guide-hidden">앱 미노출</span></div>
+    : <div className="map-legend" aria-hidden="true"><span><i className="dot partner"/>PLK 이용 가능</span><span><i className="dot regular"/>그 외 골프장</span></div>}
   </div>;
 }
