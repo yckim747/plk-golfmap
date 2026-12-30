@@ -14,7 +14,7 @@ import { choice, matchesChoice, matchesState, nextState, setChoice } from '../li
 import { describeParsed, parseSearchQuery, remainingText } from '../lib/searchQuery';
 import { applyCorrections, applyEdit, validateEdit } from '../lib/corrections';
 import { buildViewSearch, readViewParams } from '../lib/share';
-import { codeOf, countGuide, EMPTY_GUIDE_FILTER, GUIDE_USAGES, matchesGuide, parseGuide, releaseUsages } from '../lib/guide';
+import { codeOf, countGuide, EMPTY_GUIDE_FILTER, GUIDE_USAGES, hasDetails, matchesGuide, parseGuide, releaseDetails, releaseUsages } from '../lib/guide';
 import { diffGuides, parseGuideCsv } from '../scripts/lib/guide';
 import { deriveKey, lock, passwordProblem, toKeys, unlock, type LockedGuide } from '../lib/guideLock';
 
@@ -441,6 +441,10 @@ test('guide filter: one usage per course; usages, 영문 표기, 특별이용 an
   assert.equal(matchesGuide(undefined, { ...EMPTY_GUIDE_FILTER, code: 'only' }), false);
   assert.equal(matchesGuide(undefined, { ...EMPTY_GUIDE_FILTER, special: 'not', usages: choice([], ['제휴']) }), true);
   assert.deepEqual(releaseUsages({ usages: choice(['제휴'], ['앱 미노출']), code: 'only', special: null, area: choice(['경북']) }), { usages: choice([], ['앱 미노출']), code: 'only', special: null, area: choice() });
+  // 세부 조건의 전체: 이용 방식만 남기고 모두 푼다
+  const detailed = { usages: choice(['제휴']), code: 'only', special: 'not', area: choice([], ['경북']) } as const;
+  assert.deepEqual(releaseDetails(detailed), { ...EMPTY_GUIDE_FILTER, usages: choice(['제휴']) });
+  assert.deepEqual([hasDetails(detailed), hasDetails(releaseDetails(detailed))], [true, false]);
   const counts = countGuide(Object.values(courses), { ...EMPTY_GUIDE_FILTER, usages: choice(['제휴']), code: 'only' });
   assert.deepEqual(counts, { usage: { 제휴: 2, '페이백 전용': 0, '앱 미노출': 0 }, code: 2, special: 1, area: { 제주: 1, 경북: 1 } });
 });

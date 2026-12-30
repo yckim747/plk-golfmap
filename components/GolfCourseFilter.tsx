@@ -17,10 +17,14 @@ export function ConditionChip({ label, state, onState, tell, count, look = '', c
     {state === 'not' && <Minus size={14} strokeWidth={3}/>}<span className="chip-text">{children ?? label}</span>{count !== undefined && <span className="count">{count}</span>}
   </button>;
 }
+// 줄 맨 앞의 전체 버튼: 그 줄에 고른 조건이 없으면 켜져 있고, 누르면 그 줄의 조건이 모두 풀린다.
+export function AllChip({ label, active, onClear, tell }: { label: string; active: boolean; onClear: () => void; tell: Tell }) {
+  return <button aria-pressed={active} className={`chip${active ? ' active' : ''}`} onClick={() => { onClear(); tell(label, null); }}>{label}</button>;
+}
 // 여러 개를 함께 고르는 버튼 묶음. 맨 앞의 전체를 누르면 모두 풀린다.
 export function MultiChips<T extends string>({ all, options, value, onChange, tell, counts, labelOf = (option) => option, content }: { all: string; options: readonly T[]; value: Choice<T>; onChange: (value: Choice<T>) => void; tell: Tell; counts?: Record<T, number>; labelOf?: (option: T) => string; content?: (option: T) => ReactNode }) {
   return <>
-    <button aria-pressed={!isChosen(value)} className={`chip${isChosen(value) ? '' : ' active'}`} onClick={() => onChange(choice())}>{all}</button>
+    <AllChip label={all} active={!isChosen(value)} onClear={() => onChange(choice())} tell={tell}/>
     {options.map((option) => <ConditionChip key={option} label={labelOf(option)} state={stateOf(value, option)} onState={(state) => onChange(setChoice(value, option, state))} tell={tell} count={counts?.[option]}>{content?.(option)}</ConditionChip>)}
   </>;
 }

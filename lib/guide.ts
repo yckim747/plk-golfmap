@@ -46,9 +46,13 @@ export const codeOf = (entry: GuideEntry | undefined): string => entry?.alias &&
 // 문서의 세부 지역(경기 동부 등)은 제휴에만 있는 구분이라, 제휴만 골랐을 때 좁히는 조건으로 쓴다.
 export interface GuideFilter { usages: Choice<GuideUsage>; code: ChoiceState; special: ChoiceState; area: Choice<string> }
 export const EMPTY_GUIDE_FILTER: GuideFilter = { usages: choice(), code: null, special: null, area: choice() };
-export const isGuideFiltered = (filter: GuideFilter) => isChosen(filter.usages) || !!filter.code || !!filter.special || isChosen(filter.area);
+export const isGuideFiltered = (filter: GuideFilter) => isChosen(filter.usages) || hasDetails(filter);
 // 전체·PLK를 누르면 이용 방식의 보기 선택만 풀린다. 빼기는 남는다("PLK에서 페이백 빼고").
 export const releaseUsages = (filter: GuideFilter): GuideFilter => ({ ...filter, usages: choice([], filter.usages.not), area: choice() });
+
+// 세부 조건 줄의 "전체": 영문 표기, 특별이용, 세부 지역을 한 번에 푼다. 이용 방식은 그대로 둔다.
+export const hasDetails = (filter: GuideFilter) => !!filter.code || !!filter.special || isChosen(filter.area);
+export const releaseDetails = (filter: GuideFilter): GuideFilter => ({ ...EMPTY_GUIDE_FILTER, usages: filter.usages });
 
 // 안내 문서에 없는 골프장(entry 없음)은 보기 조건에는 들지 않고, 빼기 조건에는 남는다.
 export const matchesGuide = (entry: GuideEntry | undefined, filter: GuideFilter): boolean =>

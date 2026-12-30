@@ -1,9 +1,9 @@
 'use client';
 import { LockKeyhole } from 'lucide-react';
-import { codeOf, GUIDE_USAGES, monthLabel, USAGE_LABELS, usageOf, type Guide, type GuideCounts, type GuideEntry, type GuideFilter, type GuideUsage } from '@/lib/guide';
+import { codeOf, GUIDE_USAGES, hasDetails, monthLabel, releaseDetails, USAGE_LABELS, usageOf, type Guide, type GuideCounts, type GuideEntry, type GuideFilter, type GuideUsage } from '@/lib/guide';
 import type { GolfCourse } from '@/lib/types';
 import { choice } from '@/lib/choice';
-import { ConditionChip, FilterRow, MultiChips, type Tell } from './GolfCourseFilter';
+import { AllChip, ConditionChip, FilterRow, MultiChips, type Tell } from './GolfCourseFilter';
 import './guide.css';
 
 export const USAGE_LOOK: Record<GuideUsage, 'partner' | 'payback' | 'unlisted'> = { 제휴: 'partner', '페이백 전용': 'payback', '앱 미노출': 'unlisted' };
@@ -24,6 +24,7 @@ export default function GuideBar({ guide, on, onToggle, onLock, filter, onFilter
       <MultiChips all="전체" options={GUIDE_USAGES} value={filter.usages} onChange={(usages) => onFilter({ ...filter, usages, area: choice() })} tell={tell} counts={counts.usage} labelOf={(usage) => USAGE_LABELS[usage]} content={(usage) => <><i className={`dot ${USAGE_LOOK[usage]}`}/>{USAGE_LABELS[usage]}</>}/>
     </FilterRow>}
     {on && <FilterRow label="세부 조건">
+      <AllChip label="전체" active={!hasDetails(filter)} onClear={() => onFilter(releaseDetails(filter))} tell={tell}/>
       <ConditionChip label="영문 표기" state={filter.code} onState={(code) => onFilter({ ...filter, code })} tell={tell} count={counts.code}/>
       <ConditionChip label="특별이용" state={filter.special} onState={(special) => onFilter({ ...filter, special })} tell={tell} count={counts.special}><b className="guide-special">특별이용</b></ConditionChip>
       {partnerOnly && <select className={`chip${filter.area.only.length ? ' active' : filter.area.not.length ? ' excluded' : ''}`} aria-label="제휴 세부 지역" value={area} onChange={({ target: { value } }) => onFilter({ ...filter, area: !value ? choice() : value.startsWith('-') ? choice([], [value.slice(1)]) : choice([value]) })}>
