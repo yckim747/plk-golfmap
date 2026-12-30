@@ -1,6 +1,6 @@
 // 운영팀 수정 사항(data/corrections.json): 관리 화면에서 저장하고, 사이트 빌드 때 원본 데이터(data/golf-courses.json)에 덮어쓴다.
 // 원본 데이터를 다시 만들어도(npm run data:build) 운영팀이 고친 내용은 그대로 남는다.
-import type { GolfCourse } from './types';
+import { COURSE_TYPES, type CourseType, type GolfCourse } from './types';
 
 export interface CourseEdit {
   exclude?: boolean; // 지도에서 제외
@@ -12,6 +12,7 @@ export interface CourseEdit {
   homepage?: string;
   kakaoPlaceUrl?: string;
   holes?: number | null;
+  courseType?: CourseType | null; // 운영 형태(null이면 비움)
   plk?: boolean; // PLK 이용 가능 여부
   partnerNote?: string;
   memo?: string; // 운영 메모(지도에는 표시 안 함)
@@ -36,6 +37,7 @@ export function applyEdit(course: GolfCourse, edit: CourseEdit | undefined): Gol
   if (edit.homepage !== undefined) next.homepage = edit.homepage;
   if (edit.kakaoPlaceUrl !== undefined) next.kakaoPlaceUrl = edit.kakaoPlaceUrl;
   if (edit.holes !== undefined) next.holes = edit.holes;
+  if (edit.courseType !== undefined) { if (edit.courseType) next.courseType = edit.courseType; else delete next.courseType; }
   if (edit.plk !== undefined) next.plkPartner = edit.plk;
   if (edit.partnerNote !== undefined) { if (edit.partnerNote) next.partnerNote = edit.partnerNote; else delete next.partnerNote; }
   return next;
@@ -54,6 +56,7 @@ export function validateEdit(edit: CourseEdit): string[] {
   if (edit.lat !== undefined && !(edit.lat >= 33 && edit.lat <= 39 && edit.lng! >= 124 && edit.lng! <= 132)) errors.push('좌표가 대한민국 범위를 벗어났습니다.');
   if (edit.name !== undefined && !edit.name.trim()) errors.push('골프장 이름은 비울 수 없습니다.');
   if (edit.holes !== undefined && edit.holes !== null && !(Number.isInteger(edit.holes) && edit.holes > 0)) errors.push('홀 수는 양의 정수여야 합니다.');
+  if (edit.courseType && !COURSE_TYPES.includes(edit.courseType)) errors.push('운영 형태가 올바르지 않습니다.');
   if (edit.homepage && !/^https?:\/\//.test(edit.homepage)) errors.push('홈페이지는 http:// 또는 https://로 시작해야 합니다.');
   return errors;
 }

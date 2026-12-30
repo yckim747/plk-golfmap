@@ -4,7 +4,7 @@ import { ArrowUpRight, Check, CircleAlert, Download, EyeOff, FileUp, KeyRound, L
 import { applyEdit, EMPTY_CORRECTIONS, validateEdit, type CourseEdit, type Corrections, type ReviewDecision } from '@/lib/corrections';
 import { regionOf } from '@/lib/region';
 import { REVIEW_LABELS, type ReviewData, type ReviewItem, type ReviewType } from '@/lib/review';
-import type { GolfCourse } from '@/lib/types';
+import { COURSE_TYPES, type GolfCourse } from '@/lib/types';
 import { markerKind } from '../GolfCourseMarker';
 import BrandTitle from '../BrandTitle';
 import AdminLocationMap from './AdminLocationMap';
@@ -22,6 +22,7 @@ function cleanEdit(original: GolfCourse, edit: CourseEdit): CourseEdit | null {
   const next: CourseEdit = { ...edit };
   if (next.lat === original.lat && next.lng === original.lng) { delete next.lat; delete next.lng; }
   for (const field of ['name', 'address', 'phone', 'homepage', 'holes'] as const) if (next[field] === original[field]) delete next[field];
+  if (next.courseType !== undefined && next.courseType === (original.courseType ?? null)) delete next.courseType;
   if (next.plk === original.plkPartner) delete next.plk;
   if (next.partnerNote === (original.partnerNote ?? '')) delete next.partnerNote;
   if (!next.memo) delete next.memo;
@@ -310,6 +311,7 @@ function CourseEditor({ row, loadedEdit, onChange, onReset, onRemoveAdded }: { r
           <label className={edit?.holes !== undefined ? 'changed' : ''}>홀 수<input inputMode="numeric" value={course.holes ?? ''} placeholder="예) 18" onChange={(event) => { const value = event.target.value.replace(/\D/g, ''); onChange({ holes: value ? Number(value) : null }); }}/></label>
         </div>
         {field('홈페이지', 'homepage', 'https://')}
+        <label className={edit?.courseType !== undefined ? 'changed' : ''}>운영 형태<div className="kind-select">{[...COURSE_TYPES, null].map((value) => <button key={value ?? 'none'} type="button" aria-pressed={(course.courseType ?? null) === value} className={(course.courseType ?? null) === value ? 'active' : ''} onClick={() => onChange({ courseType: value })}>{value ?? '모름'}</button>)}</div>{edit?.courseType !== undefined && <small>원래: {original.courseType ?? '모름'}</small>}</label>
         <label className={edit?.plk !== undefined ? 'changed' : ''}>PLK 이용<div className="kind-select">{[true, false].map((value) => <button key={String(value)} type="button" aria-pressed={course.plkPartner === value} className={course.plkPartner === value ? 'active' : ''} onClick={() => onChange({ plk: value })}>{value ? '가능' : '표시 안 함'}</button>)}</div>{edit?.plk !== undefined && <small>원래: {original.plkPartner ? '가능' : '표시 안 함'}</small>}</label>
         <label className={edit?.partnerNote !== undefined ? 'changed' : ''}>혜택 문구 (상세 화면에 표시)<textarea rows={3} value={course.partnerNote ?? ''} placeholder="예) PLK 회원 그린피 10% 할인 (주중)" onChange={(event) => onChange({ partnerNote: event.target.value })}/></label>
         <label>운영 메모 (지도에는 안 보이지만 공개 저장소에 저장돼요. 대외비는 적지 마세요)<textarea rows={2} value={edit?.memo ?? ''} placeholder="확인 내용, 담당자 등" onChange={(event) => onChange({ memo: event.target.value })}/></label>

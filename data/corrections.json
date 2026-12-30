@@ -156,7 +156,8 @@
       "phone": "054-230-2000",
       "homepage": "https://www.pohangcc.com/",
       "plkPartner": false,
-      "kakaoPlaceUrl": "https://place.map.kakao.com/7963060"
+      "kakaoPlaceUrl": "https://place.map.kakao.com/7963060",
+      "courseType": "대중제"
     },
     "KK-8253265": {
       "id": "KK-8253265",
@@ -168,7 +169,8 @@
       "phone": "061-335-7722",
       "homepage": "https://www.najucc.com/",
       "plkPartner": false,
-      "kakaoPlaceUrl": "https://place.map.kakao.com/8253265"
+      "kakaoPlaceUrl": "https://place.map.kakao.com/8253265",
+      "courseType": "대중제"
     },
     "KK-26791121": {
       "id": "KK-26791121",
@@ -180,7 +182,8 @@
       "phone": "041-858-9667",
       "homepage": "",
       "plkPartner": false,
-      "kakaoPlaceUrl": "https://place.map.kakao.com/26791121"
+      "kakaoPlaceUrl": "https://place.map.kakao.com/26791121",
+      "courseType": "대중제"
     }
   },
   "reviews": {}

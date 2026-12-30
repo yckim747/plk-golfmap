@@ -6,11 +6,12 @@ import { matchPlace, nameSimilarity, normalizeName, type KakaoPlace } from '../s
 import { mergeCourse, normalizeHomepage, toPublicCourse, validateCourses } from '../scripts/lib/merge';
 import { applyPlkList, parsePlkList } from '../scripts/lib/plk';
 import { applyHoles, parseHoles } from '../scripts/lib/holes';
+import { applyCourseTypes, parseCourseTypes } from '../scripts/lib/courseTypes';
 import type { GolfCourse } from '../lib/types';
 import { clusterPlaces, findExisting, isNationalCourse, nameVariants, tmToWgs84, toMasterRow } from '../scripts/lib/national';
 import { cleanAddress, cleanLotAddress } from '../scripts/lib/address';
 import { describeParsed, parseSearchQuery } from '../lib/searchQuery';
-import { applyCorrections, validateEdit } from '../lib/corrections';
+import { applyCorrections, applyEdit, validateEdit } from '../lib/corrections';
 import { buildViewSearch, readViewParams } from '../lib/share';
 import { countGuide, EMPTY_GUIDE_FILTER, matchesGuide, parseGuide } from '../lib/guide';
 import { diffGuides, parseGuideCsv } from '../scripts/lib/guide';
@@ -349,6 +350,27 @@ test('hole list: matched by code only; blanks and unlisted courses keep their va
   assert.deepEqual([result.listed, result.changed, result.filled, result.unmatched.map((row) => row.code)], [4, 2, 4, ['Z-9']]);
   assert.throws(() => parseHoles('골프장코드,골프장명,홀수\nA-1,가,18홀'), /2행.*양의 정수/);
   assert.throws(() => parseHoles('골프장코드,골프장명,홀수\nA-1,가,18\nA-1,가,27'), /두 번/);
+});
+
+test('course type list: matched by code only; a blank clears the value and unlisted courses keep theirs', () => {
+  const course = (id: string, courseType?: GolfCourse['courseType']): GolfCourse => ({ id, name: id, address: '경기 여주시', lat: 37.3, lng: 127.6, holes: null, phone: '', homepage: '', plkPartner: false, ...(courseType && { courseType }) });
+  const courses = [course('A-1'), course('A-2', '회원제'), course('A-3', '대중제'), course('A-4', '혼합')];
+  const result = applyCourseTypes(courses, parseCourseTypes('\uFEFF골프장코드,골프장명,구분,출처,비고\r\nA-1,가,대중제,정부,\r\nA-2,나,혼합,정부,\r\nA-3,다,,,\r\nZ-9,없는곳,회원제,,\r\n'));
+  assert.deepEqual(courses.map((item) => item.courseType), ['대중제', '혼합', undefined, '혼합']);
+  assert.equal('courseType' in courses[2], false);
+  assert.deepEqual([result.listed, result.changed, result.unmatched.map((row) => row.code)], [4, 3, ['Z-9']]);
+  assert.throws(() => parseCourseTypes('골프장코드,골프장명,구분\nA-1,가,퍼블릭'), /2행.*구분은/);
+  assert.throws(() => parseCourseTypes('골프장코드,골프장명,구분\nA-1,가,대중제\nA-1,가,회원제'), /두 번/);
+});
+
+test('course type corrections: set, clear and reject unknown values', () => {
+  const base: GolfCourse = { id: 'A', name: '가', address: '제주', lat: 33.4, lng: 126.5, holes: null, courseType: '회원제', phone: '', homepage: '', plkPartner: false };
+  assert.equal(applyEdit(base, { courseType: '대중제' }).courseType, '대중제');
+  assert.equal('courseType' in applyEdit(base, { courseType: null }), false);
+  assert.equal(applyEdit(base, { holes: 18 }).courseType, '회원제');
+  assert.equal(validateEdit({ courseType: '퍼블릭' as never }).length, 1);
+  assert.deepEqual(validateEdit({ courseType: null }), []);
+  assert.equal(validateCourses([{ ...base, courseType: '퍼블릭' as never }]).length, 1);
 });
 
 test('published files carry only the PLK flag, never the internal partner type or disclosure status', () => {

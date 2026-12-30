@@ -10,6 +10,7 @@
     "data:build": "tsx scripts/build-golf-data.ts",
     "data:plk": "tsx scripts/apply-plk.ts",
     "data:holes": "tsx scripts/apply-holes.ts",
+    "data:types": "tsx scripts/apply-course-types.ts",
     "data:guide": "tsx scripts/build-guide.ts",
     "guide:lock": "tsx scripts/build-guide.ts && tsx scripts/lock-guide.ts",
     "build:web": "next build",

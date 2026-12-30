@@ -19,10 +19,10 @@ export const today = () => new Date().toISOString().slice(0, 10).replaceAll('-',
 
 // 전체 목록: 지도에 보이는 골프장 + 제외한 골프장(상태 '제외')
 export function coursesCsv(all: GolfCourse[], corrections: Corrections): string {
-  return toCsv(['ID', '골프장명', 'PLK 이용 가능', '권역', '주소', '위도', '경도', '홀수', '전화', '홈페이지', '카카오맵', '혜택 문구', '운영 메모', '상태'], all.map((course) => {
+  return toCsv(['ID', '골프장명', 'PLK 이용 가능', '권역', '주소', '위도', '경도', '홀수', '운영 형태', '전화', '홈페이지', '카카오맵', '혜택 문구', '운영 메모', '상태'], all.map((course) => {
     const edit = corrections.courses[course.id];
     const state = edit?.exclude ? '지도 제외' : corrections.added[course.id] ? '다시 넣음' : edit ? '수정됨' : '';
-    return [course.id, course.name, course.plkPartner ? 'Y' : 'N', regionOf(course.address), course.address, course.lat, course.lng, course.holes ?? '', course.phone, course.homepage, course.kakaoPlaceUrl ?? '', course.partnerNote ?? '', edit?.memo ?? '', state];
+    return [course.id, course.name, course.plkPartner ? 'Y' : 'N', regionOf(course.address), course.address, course.lat, course.lng, course.holes ?? '', course.courseType ?? '', course.phone, course.homepage, course.kakaoPlaceUrl ?? '', course.partnerNote ?? '', edit?.memo ?? '', state];
   }));
 }
 

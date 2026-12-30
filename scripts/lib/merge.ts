@@ -1,4 +1,4 @@
-import type { GolfCourse } from '../../lib/types';
+import { COURSE_TYPES, type GolfCourse } from '../../lib/types';
 import type { OverrideRow, PartnerType, PlkCourseRow } from './csv';
 import { distanceKm, type KakaoPlace, type MatchResult } from './match';
 
@@ -69,6 +69,7 @@ export function validateCourses(courses: GolfCourse[]): string[] {
     if (!course.id || !course.name || !course.address) errors.push(`${label}: 필수값 누락`);
     if (!(course.lat >= 33 && course.lat <= 39 && course.lng >= 124 && course.lng <= 132)) errors.push(`${label}: 좌표가 대한민국 범위를 벗어남 (${course.lat}, ${course.lng})`);
     if (course.holes !== null && !(Number.isInteger(course.holes) && course.holes > 0)) errors.push(`${label}: 홀 수 오류`);
+    if (course.courseType !== undefined && !COURSE_TYPES.includes(course.courseType)) errors.push(`${label}: 운영 형태 오류`);
     if (course.homepage && !/^https?:\/\//.test(course.homepage)) errors.push(`${label}: 홈페이지는 http(s)만 허용`);
   }
   return errors;

@@ -9,7 +9,8 @@
     "phone": "031-880-3600",
     "homepage": "http://www.360cc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8515922"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8515922",
+    "courseType": "대중제"
   },
   {
     "id": "E-305",
@@ -21,7 +22,8 @@
     "phone": "055-340-9000",
     "homepage": "https://www.4wellcc.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1118670876"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1118670876",
+    "courseType": "회원제"
   },
   {
     "id": "A-307",
@@ -33,7 +35,8 @@
     "phone": "1577-8871",
     "homepage": "https://www.88countryclub.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/16426118"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/16426118",
+    "courseType": "회원제"
   },
   {
     "id": "A-317",
@@ -45,7 +48,8 @@
     "phone": "031-640-8114",
     "homepage": "https://www.h1club.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/2038715571"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/2038715571",
+    "courseType": "회원제"
   },
   {
     "id": "A-107",
@@ -57,7 +61,8 @@
     "phone": "031-883-7000",
     "homepage": "https://www.yeojuclassic.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8004855"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8004855",
+    "courseType": "회원제"
   },
   {
     "id": "E-303-8d93a1",
@@ -69,7 +74,8 @@
     "phone": "055-337-0091",
     "homepage": "http://www.gayacc.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/27302337"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/27302337",
+    "courseType": "혼합"
   },
   {
     "id": "G-GC-c58402",
@@ -81,7 +87,8 @@
     "phone": "1577-9727",
     "homepage": "http://www.golfsamsung.com/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25070348"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25070348",
+    "courseType": "회원제"
   },
   {
     "id": "B-105",
@@ -93,7 +100,8 @@
     "phone": "043-882-1600",
     "homepage": "http://www.gamgokcc.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1408711400"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1408711400",
+    "courseType": "대중제"
   },
   {
     "id": "K-CC-cef6dd",
@@ -105,7 +113,8 @@
     "phone": "031-719-0300",
     "homepage": "http://www.kn300.com/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/17832447"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/17832447",
+    "courseType": "회원제"
   },
   {
     "id": "D-109",
@@ -117,7 +126,8 @@
     "phone": "054-778-9000",
     "homepage": "https://gj.kangdongcnl.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/17180318"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/17180318",
+    "courseType": "회원제"
   },
   {
     "id": "E-309",
@@ -129,7 +139,8 @@
     "phone": "052-280-8800",
     "homepage": "",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1462966493"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1462966493",
+    "courseType": "대중제"
   },
   {
     "id": "E-307",
@@ -141,7 +152,8 @@
     "phone": "055-639-2223",
     "homepage": "https://www.geojeview.co.kr/me",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/27134403"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/27134403",
+    "courseType": "대중제"
   },
   {
     "id": "D-108",
@@ -153,7 +165,8 @@
     "phone": "054-740-7114",
     "homepage": "http://sillacc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/26955544"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/26955544",
+    "courseType": "회원제"
   },
   {
     "id": "G-CC-95768d",
@@ -164,7 +177,8 @@
     "holes": 27,
     "phone": "",
     "homepage": "",
-    "plkPartner": true
+    "plkPartner": true,
+    "courseType": "대중제"
   },
   {
     "id": "X-95108d",
@@ -176,7 +190,8 @@
     "phone": "054-950-5000",
     "homepage": "https://www.ophelgc.com/_Goryeong",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1393007174"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1393007174",
+    "courseType": "대중제"
   },
   {
     "id": "N-CC-05f3d5",
@@ -188,7 +203,8 @@
     "phone": "055-670-8000",
     "homepage": "https://www.nobelcc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25047985"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25047985",
+    "courseType": "회원제"
   },
   {
     "id": "X-362907",
@@ -200,7 +216,8 @@
     "phone": "031-960-7700",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/13100652"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/13100652",
+    "courseType": "대중제"
   },
   {
     "id": "F-102",
@@ -212,7 +229,8 @@
     "phone": "063-560-7744",
     "homepage": "https://www.gochangcc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/10166107"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/10166107",
+    "courseType": "대중제"
   },
   {
     "id": "X-d46e86",
@@ -224,7 +242,8 @@
     "phone": "031-760-3555",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25046691"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25046691",
+    "courseType": "회원제"
   },
   {
     "id": "X-d90bc6",
@@ -236,7 +255,8 @@
     "phone": "055-372-0050",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/854685861"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/854685861",
+    "courseType": "대중제"
   },
   {
     "id": "F-208",
@@ -248,7 +268,8 @@
     "phone": "061-339-3000",
     "homepage": "http://www.goldlake.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/2124246745"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/2124246745",
+    "courseType": "혼합"
   },
   {
     "id": "A-312",
@@ -260,7 +281,8 @@
     "phone": "031-286-8111",
     "homepage": "http://www.gakorea.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25041991"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25041991",
+    "courseType": "회원제"
   },
   {
     "id": "B-209",
@@ -272,7 +294,8 @@
     "phone": "041-671-8000",
     "homepage": "https://www.goldenbay.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/11358583"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/11358583",
+    "courseType": "대중제"
   },
   {
     "id": "X-f19190",
@@ -284,7 +307,8 @@
     "phone": "054-777-9000",
     "homepage": "https://www.golfzoncounty.com/golfclub/main?golfclubSeq=1",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8074219"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8074219",
+    "courseType": "대중제"
   },
   {
     "id": "X-51f077",
@@ -296,7 +320,8 @@
     "phone": "055-589-8888",
     "homepage": "",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1094120603"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1094120603",
+    "courseType": "대중제"
   },
   {
     "id": "X-136bd8",
@@ -308,7 +333,8 @@
     "phone": "054-473-8161",
     "homepage": "https://www.golfzoncounty.com/golfclub/main?golfclubSeq=50",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1197188455"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1197188455",
+    "courseType": "대중제"
   },
   {
     "id": "E-202",
@@ -320,7 +346,8 @@
     "phone": "052-240-0100",
     "homepage": "https://www.golfzoncounty.com/golfclub/main?golfclubSeq=61",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/333191618"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/333191618",
+    "courseType": "대중제"
   },
   {
     "id": "F-108",
@@ -332,7 +359,8 @@
     "phone": "063-630-3004",
     "homepage": "https://www.golfzoncounty.com/golfclub/main?golfclubSeq=55",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25049322"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25049322",
+    "courseType": "대중제"
   },
   {
     "id": "X-59f402",
@@ -344,7 +372,8 @@
     "phone": "063-320-3200",
     "homepage": "https://www.golfzoncounty.com/golfclub/main?golfclubSeq=54",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25070575"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25070575",
+    "courseType": "대중제"
   },
   {
     "id": "X-007206",
@@ -356,7 +385,8 @@
     "phone": "055-851-5001",
     "homepage": "",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1705971974"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1705971974",
+    "courseType": "대중제"
   },
   {
     "id": "X-4c938b",
@@ -368,7 +398,8 @@
     "phone": "063-560-2000",
     "homepage": "https://www.golfzoncounty.com/golfclub/main?golfclubSeq=5",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8372709"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8372709",
+    "courseType": "대중제"
   },
   {
     "id": "X-8d8ac9",
@@ -380,7 +411,8 @@
     "phone": "061-729-8888",
     "homepage": "https://www.golfzoncounty.com/golfclub/main?golfclubSeq=57",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1986185942"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1986185942",
+    "courseType": "대중제"
   },
   {
     "id": "H-GC",
@@ -392,7 +424,8 @@
     "phone": "031-8056-0700",
     "homepage": "",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/13491546"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/13491546",
+    "courseType": "대중제"
   },
   {
     "id": "W-GC",
@@ -404,7 +437,8 @@
     "phone": "031-670-0500",
     "homepage": "http://www.golfzoncounty.com/a",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25450170"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25450170",
+    "courseType": "대중제"
   },
   {
     "id": "X-e2d84b",
@@ -416,7 +450,8 @@
     "phone": "061-460-6000",
     "homepage": "https://www.golfzoncounty.com/golfclub/main?golfclubSeq=59",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1713891097"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1713891097",
+    "courseType": "대중제"
   },
   {
     "id": "G-101",
@@ -428,7 +463,8 @@
     "phone": "064-747-5100",
     "homepage": "https://www.golfzoncounty.com/golfclub/main?golfclubSeq=3",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25047147"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25047147",
+    "courseType": "혼합"
   },
   {
     "id": "X-440c94",
@@ -440,7 +476,8 @@
     "phone": "031-288-0900",
     "homepage": "",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/630629360"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/630629360",
+    "courseType": "대중제"
   },
   {
     "id": "E-104",
@@ -452,7 +489,8 @@
     "phone": "055-379-9000",
     "homepage": "https://www.golfzoncounty.com/golfclub/main?golfclubSeq=70",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/12490693"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/12490693",
+    "courseType": "대중제"
   },
   {
     "id": "X-23e942",
@@ -464,7 +502,8 @@
     "phone": "043-531-3000",
     "homepage": "https://www.golfzoncounty.com/golfclub/main?golfclubSeq=4",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/2087982406"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/2087982406",
+    "courseType": "대중제"
   },
   {
     "id": "X-109807",
@@ -476,7 +515,8 @@
     "phone": "054-339-8000",
     "homepage": "https://www.golfzoncounty.com/golfclub/main?golfclubSeq=58",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/26616920"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/26616920",
+    "courseType": "대중제"
   },
   {
     "id": "X-856933",
@@ -488,7 +528,8 @@
     "phone": "043-539-5000",
     "homepage": "https://www.golfzoncounty.com/golfclub/main?golfclubSeq=52",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25623299"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25623299",
+    "courseType": "대중제"
   },
   {
     "id": "X-c7771f",
@@ -500,7 +541,8 @@
     "phone": "054-473-6200",
     "homepage": "",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/7951485"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/7951485",
+    "courseType": "회원제"
   },
   {
     "id": "A-203",
@@ -512,7 +554,8 @@
     "phone": "032-830-8888",
     "homepage": "https://www.golfzoncounty.com/gcounty/info/main?cc_code=64",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/556122728"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/556122728",
+    "courseType": "대중제"
   },
   {
     "id": "B-208-a98797",
@@ -524,7 +567,8 @@
     "phone": "041-558-9900",
     "homepage": "https://www.golfzoncounty.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1442088829"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1442088829",
+    "courseType": "대중제"
   },
   {
     "id": "A-116",
@@ -536,7 +580,8 @@
     "phone": "031-8046-7000",
     "homepage": "http://www.golfclubq.com/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/737864917"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/737864917",
+    "courseType": "대중제"
   },
   {
     "id": "KJ-CC",
@@ -548,7 +593,8 @@
     "phone": "061-339-7100",
     "homepage": "http://www.kjcc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8194226"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8194226",
+    "courseType": "회원제"
   },
   {
     "id": "D-114",
@@ -560,7 +606,8 @@
     "phone": "054-470-6800",
     "homepage": "",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/17152144"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/17152144",
+    "courseType": "대중제"
   },
   {
     "id": "F-112",
@@ -572,7 +619,8 @@
     "phone": "063-472-3355",
     "homepage": "https://www.gunsancc.net/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/21551194"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/21551194",
+    "courseType": "대중제"
   },
   {
     "id": "D-118",
@@ -584,7 +632,8 @@
     "phone": "054-380-8000",
     "homepage": "",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25772494"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25772494",
+    "courseType": "대중제"
   },
   {
     "id": "G-CC-2c3c27",
@@ -596,7 +645,8 @@
     "phone": "043-212-7111",
     "homepage": "https://www.grandgolf.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25036563"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25036563",
+    "courseType": "회원제"
   },
   {
     "id": "X-ad0c50",
@@ -608,7 +658,8 @@
     "phone": "054-370-3000",
     "homepage": "",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8670798"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8670798",
+    "courseType": "대중제"
   },
   {
     "id": "X-378b0f",
@@ -620,7 +671,8 @@
     "phone": "064-720-7000",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/688344622"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/688344622",
+    "courseType": "회원제"
   },
   {
     "id": "A-121",
@@ -632,7 +684,8 @@
     "phone": "031-799-8500",
     "homepage": "https://www.shinangolf.com/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8205133"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8205133",
+    "courseType": "회원제"
   },
   {
     "id": "X-7b3c8f",
@@ -644,7 +697,8 @@
     "phone": "031-320-9601",
     "homepage": "https://www.benestgolf.com/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/10231165"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/10231165",
+    "courseType": "대중제"
   },
   {
     "id": "X-28468a",
@@ -656,7 +710,8 @@
     "phone": "031-880-6000",
     "homepage": "https://www.kccgolf.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/12457489"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/12457489",
+    "courseType": "혼합"
   },
   {
     "id": "X-85bf13",
@@ -668,7 +723,8 @@
     "phone": "042-250-6565",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/14719515"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/14719515",
+    "courseType": "대중제"
   },
   {
     "id": "X-f59e60",
@@ -680,7 +736,8 @@
     "phone": "051-750-6000",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/652639414"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/652639414",
+    "courseType": "대중제"
   },
   {
     "id": "K-CC-63e1a4",
@@ -692,7 +749,8 @@
     "phone": "031-376-4001",
     "homepage": "http://www.ghcc.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8213215"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8213215",
+    "courseType": "회원제"
   },
   {
     "id": "F-111",
@@ -704,7 +762,8 @@
     "phone": "063-547-8300",
     "homepage": "http://www.spahillscc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/7961135"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/7961135",
+    "courseType": "대중제"
   },
   {
     "id": "X-c86b57",
@@ -716,7 +775,8 @@
     "phone": "054-429-0700",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25810122"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25810122",
+    "courseType": "대중제"
   },
   {
     "id": "X-c90c2f",
@@ -728,7 +788,8 @@
     "phone": "054-420-0200",
     "homepage": "",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/2053544929"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/2053544929",
+    "courseType": "대중제"
   },
   {
     "id": "A-207",
@@ -740,7 +801,8 @@
     "phone": "031-987-9992",
     "homepage": "https://www.gimpocc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/26107707"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/26107707",
+    "courseType": "회원제"
   },
   {
     "id": "E-211",
@@ -752,7 +814,8 @@
     "phone": "055-340-1400",
     "homepage": "https://www.sangnokresort.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/24963899"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/24963899",
+    "courseType": "대중제"
   },
   {
     "id": "X-52c49e",
@@ -764,7 +827,8 @@
     "phone": "031-280-4100",
     "homepage": "http://www.namboocc.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8228528"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8228528",
+    "courseType": "회원제"
   },
   {
     "id": "N-CC-8b8815",
@@ -776,7 +840,8 @@
     "phone": "031-709-6000",
     "homepage": "http://www.nscc.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25045488"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25045488",
+    "courseType": "회원제"
   },
   {
     "id": "D-105-986ae8",
@@ -788,7 +853,8 @@
     "phone": "054-850-2800",
     "homepage": "",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/21359572"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/21359572",
+    "courseType": "회원제"
   },
   {
     "id": "X-9b4392",
@@ -800,7 +866,8 @@
     "phone": "031-579-3000",
     "homepage": "https://www.haevichi.com/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/17542439"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/17542439",
+    "courseType": "회원제"
   },
   {
     "id": "X-0e73f8",
@@ -812,7 +879,8 @@
     "phone": "031-880-6700",
     "homepage": "https://www.namyeoju.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25021687"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25021687",
+    "courseType": "대중제"
   },
   {
     "id": "F-101",
@@ -824,7 +892,8 @@
     "phone": "063-630-1300",
     "homepage": "http://www.sangnokresort.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/17091531"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/17091531",
+    "courseType": "대중제"
   },
   {
     "id": "N-CC-2bb6d7",
@@ -836,7 +905,8 @@
     "phone": "031-769-0333",
     "homepage": "http://www.namchoncc.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8208862"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8208862",
+    "courseType": "회원제"
   },
   {
     "id": "C-206-f2c0bc",
@@ -848,7 +918,8 @@
     "phone": "033-269-3000",
     "homepage": "http://www.namchuncheon.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/11896780"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/11896780",
+    "courseType": "대중제"
   },
   {
     "id": "X-40205c",
@@ -860,7 +931,8 @@
     "phone": "033-735-8500",
     "homepage": "https://nhg.s-parkcc.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/924488968"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/924488968",
+    "courseType": "대중제"
   },
   {
     "id": "F-104",
@@ -872,7 +944,8 @@
     "phone": "063-570-7777",
     "homepage": "https://www.naejangsancc.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/492064361"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/492064361",
+    "courseType": "대중제"
   },
   {
     "id": "A-405",
@@ -884,7 +957,8 @@
     "phone": "031-950-6900",
     "homepage": "http://www.npcc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/17652951"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/17652951",
+    "courseType": "대중제"
   },
   {
     "id": "A-324",
@@ -896,7 +970,8 @@
     "phone": "031-760-8000",
     "homepage": "http://www.newseoulgolf.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/21308108"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/21308108",
+    "courseType": "회원제"
   },
   {
     "id": "N-CC-76a8b0",
@@ -908,7 +983,8 @@
     "phone": "031-630-7500",
     "homepage": "https://www.newspringvillecc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/10270089"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/10270089",
+    "courseType": "혼합"
   },
   {
     "id": "X-a36e54",
@@ -920,7 +996,8 @@
     "phone": "054-450-2800",
     "homepage": "https://sangju.newspring.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25051002"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25051002",
+    "courseType": "대중제"
   },
   {
     "id": "A-211",
@@ -932,7 +1009,8 @@
     "phone": "02-353-0091",
     "homepage": "http://www.newkoreacc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/11024640"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/11024640",
+    "courseType": "회원제"
   },
   {
     "id": "F-223",
@@ -944,7 +1022,8 @@
     "phone": "061-430-9999",
     "homepage": "http://www.beachegolf.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1485425855"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1485425855",
+    "courseType": "대중제"
   },
   {
     "id": "E-106",
@@ -956,7 +1035,8 @@
     "phone": "055-392-0700",
     "homepage": "https://www.diamondcc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/20203151"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/20203151",
+    "courseType": "대중제"
   },
   {
     "id": "F-204",
@@ -968,7 +1048,8 @@
     "phone": "061-380-7500",
     "homepage": "http://www.reinacc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/11716668"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/11716668",
+    "courseType": "대중제"
   },
   {
     "id": "D-106",
@@ -980,7 +1061,8 @@
     "phone": "053-854-0002",
     "homepage": "https://www.daegucc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/10261081"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/10261081",
+    "courseType": "회원제"
   },
   {
     "id": "X-0b2266",
@@ -992,7 +1074,8 @@
     "phone": "043-850-8600",
     "homepage": "https://basecc.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/11319725"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/11319725",
+    "courseType": "대중제"
   },
   {
     "id": "X-e01e3c",
@@ -1004,7 +1087,8 @@
     "phone": "043-850-8600",
     "homepage": "https://basecc.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/403725345"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/403725345",
+    "courseType": "대중제"
   },
   {
     "id": "X-538460",
@@ -1016,7 +1100,8 @@
     "phone": "043-420-7100",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/10626191"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/10626191",
+    "courseType": "대중제"
   },
   {
     "id": "G-206",
@@ -1028,7 +1113,8 @@
     "phone": "064-702-2999",
     "homepage": "https://thesiena.co.kr/content/cc",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1758640947"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1758640947",
+    "courseType": "대중제"
   },
   {
     "id": "X-8ac5e8",
@@ -1040,7 +1126,8 @@
     "phone": "031-770-9900",
     "homepage": "http://www.thestarhue.com/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/24063280"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/24063280",
+    "courseType": "회원제"
   },
   {
     "id": "S-CC-520735",
@@ -1052,7 +1139,8 @@
     "phone": "031-887-8700",
     "homepage": "https://thesiena.co.kr/content/velluto",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/412123167"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/412123167",
+    "courseType": "대중제"
   },
   {
     "id": "A-316",
@@ -1064,7 +1152,8 @@
     "phone": "031-762-6588",
     "homepage": "https://thesiena.co.kr/content/seoulcc",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/744590633"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/744590633",
+    "courseType": "회원제"
   },
   {
     "id": "A-305",
@@ -1076,7 +1165,8 @@
     "phone": "031-730-8600",
     "homepage": "http://www.thecrosbygc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1222542813"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1222542813",
+    "courseType": "대중제"
   },
   {
     "id": "X-a70dec",
@@ -1088,7 +1178,8 @@
     "phone": "064-766-7100",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/14534279"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/14534279",
+    "courseType": "대중제"
   },
   {
     "id": "A-204",
@@ -1100,7 +1191,8 @@
     "phone": "032-884-1004",
     "homepage": "https://www.theheavenresort.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8426999"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8426999",
+    "courseType": "대중제"
   },
   {
     "id": "도고-CC",
@@ -1112,7 +1204,8 @@
     "phone": "041-542-4411",
     "homepage": "http://www.dogocc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/12834098"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/12834098",
+    "courseType": "회원제"
   },
   {
     "id": "X-076e1c",
@@ -1124,7 +1217,8 @@
     "phone": "033-905-2030",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/26065930"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/26065930",
+    "courseType": "대중제"
   },
   {
     "id": "D-cc",
@@ -1136,7 +1230,8 @@
     "phone": "051-580-0300",
     "homepage": "https://www.benestgolf.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/7841156"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/7841156",
+    "courseType": "회원제"
   },
   {
     "id": "E-201",
@@ -1148,7 +1243,8 @@
     "phone": "055-388-1315",
     "homepage": "http://www.dongpusancc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/16975978"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/16975978",
+    "courseType": "회원제"
   },
   {
     "id": "X-f2f852",
@@ -1160,7 +1256,8 @@
     "phone": "063-432-5000",
     "homepage": "http://www.summitcc.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/19990866"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/19990866",
+    "courseType": "대중제"
   },
   {
     "id": "B-114",
@@ -1172,7 +1269,8 @@
     "phone": "043-722-0707",
     "homepage": "http://www.dongchongc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/20349801"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/20349801",
+    "courseType": "대중제"
   },
   {
     "id": "E-310",
@@ -1184,7 +1282,8 @@
     "phone": "055-520-8000",
     "homepage": "https://www.hillmaru.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8710120"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8710120",
+    "courseType": "혼합"
   },
   {
     "id": "E-306",
@@ -1196,7 +1295,8 @@
     "phone": "055-736-3000",
     "homepage": "https://www.debeach.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/12830489"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/12830489",
+    "courseType": "회원제"
   },
   {
     "id": "F-216",
@@ -1208,7 +1308,8 @@
     "phone": "1588-0377",
     "homepage": "https://theoceanresort.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/13585025"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/13585025",
+    "courseType": "대중제"
   },
   {
     "id": "B-102",
@@ -1220,7 +1321,8 @@
     "phone": "043-262-5000",
     "homepage": "https://www.adtgv.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1056854965"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1056854965",
+    "courseType": "대중제"
   },
   {
     "id": "C-210",
@@ -1231,7 +1333,8 @@
     "holes": 18,
     "phone": "",
     "homepage": "https://www.lavieestbellegolfnresort.com/",
-    "plkPartner": true
+    "plkPartner": true,
+    "courseType": "대중제"
   },
   {
     "id": "C-209",
@@ -1243,7 +1346,8 @@
     "phone": "033-245-7000",
     "homepage": "https://www.lavieestbellegolfnresort.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/12108104"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/12108104",
+    "courseType": "대중제"
   },
   {
     "id": "A-408",
@@ -1255,7 +1359,8 @@
     "phone": "031-538-0600",
     "homepage": "https://www.lassagc.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1016562664"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1016562664",
+    "courseType": "대중제"
   },
   {
     "id": "G-103",
@@ -1267,7 +1372,8 @@
     "phone": "064-795-8000",
     "homepage": "http://www.raon.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/12836313"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/12836313",
+    "courseType": "대중제"
   },
   {
     "id": "라헨느-CC",
@@ -1279,7 +1385,8 @@
     "phone": "064-729-7777",
     "homepage": "http://www.lareine.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25042337"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25042337",
+    "courseType": "회원제"
   },
   {
     "id": "X-647675",
@@ -1291,7 +1398,8 @@
     "phone": "031-539-5938",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/24268122"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/24268122",
+    "courseType": "대중제"
   },
   {
     "id": "B-118",
@@ -1303,7 +1411,8 @@
     "phone": "044-279-3300",
     "homepage": "http://www.sjraycastle.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1181354622"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1181354622",
+    "courseType": "대중제"
   },
   {
     "id": "X-1733fa",
@@ -1315,7 +1424,8 @@
     "phone": "1533-3888",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1488301869"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1488301869",
+    "courseType": "회원제"
   },
   {
     "id": "A-322",
@@ -1327,7 +1437,8 @@
     "phone": "031-334-2111",
     "homepage": "http://www.lakesidecc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/9769457"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/9769457",
+    "courseType": "혼합"
   },
   {
     "id": "A-412",
@@ -1339,7 +1450,8 @@
     "phone": "031-820-1500",
     "homepage": "http://www.lakewood.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/10355128"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/10355128",
+    "courseType": "혼합"
   },
   {
     "id": "X-838ab6",
@@ -1351,7 +1463,8 @@
     "phone": "043-879-7950",
     "homepage": "https://www.rainbowhills.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/10371634"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/10371634",
+    "courseType": "대중제"
   },
   {
     "id": "R-CC",
@@ -1363,7 +1476,8 @@
     "phone": "031-880-8700",
     "homepage": "http://www.rexfield.com/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/16684340"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/16684340",
+    "courseType": "혼합"
   },
   {
     "id": "C-211",
@@ -1375,7 +1489,8 @@
     "phone": "033-269-8888",
     "homepage": "http://www.lordhills.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/21119732"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/21119732",
+    "courseType": "대중제"
   },
   {
     "id": "X-e84681",
@@ -1387,7 +1502,8 @@
     "phone": "041-670-0300",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1601978096"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1601978096",
+    "courseType": "대중제"
   },
   {
     "id": "B-109",
@@ -1399,7 +1515,8 @@
     "phone": "043-853-8000",
     "homepage": "https://www.alldaygolf.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/11833357"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/11833357",
+    "courseType": "대중제"
   },
   {
     "id": "A-315",
@@ -1411,7 +1528,8 @@
     "phone": "031-799-6000",
     "homepage": "https://www.logebiengc.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/2101533565"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/2101533565",
+    "courseType": "대중제"
   },
   {
     "id": "B-203-8aa6e3",
@@ -1423,7 +1541,8 @@
     "phone": "041-939-1700",
     "homepage": "https://www.lotteskyhill.com/club/club-intro/club-intro-buyeo",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25070426"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25070426",
+    "courseType": "대중제"
   },
   {
     "id": "G-201",
@@ -1435,7 +1554,8 @@
     "phone": "064-731-2000",
     "homepage": "http://www.skyhill.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/24120253"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/24120253",
+    "courseType": "혼합"
   },
   {
     "id": "A-117",
@@ -1446,7 +1566,8 @@
     "holes": 27,
     "phone": "",
     "homepage": "",
-    "plkPartner": false
+    "plkPartner": false,
+    "courseType": "대중제"
   },
   {
     "id": "A-108",
@@ -1458,7 +1579,8 @@
     "phone": "031-882-0052",
     "homepage": "https://www.route52cc.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1036477762"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1036477762",
+    "courseType": "대중제"
   },
   {
     "id": "X-6b521a",
@@ -1470,7 +1592,8 @@
     "phone": "061-362-2500",
     "homepage": "https://www.lehonnetecc.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1494059210"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1494059210",
+    "courseType": "대중제"
   },
   {
     "id": "A-119",
@@ -1482,7 +1605,8 @@
     "phone": "031-8047-8000",
     "homepage": "http://www.shinancc.co.kr/rivi",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/7855617"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/7855617",
+    "courseType": "회원제"
   },
   {
     "id": "A-409",
@@ -1494,7 +1618,8 @@
     "phone": "031-580-9000",
     "homepage": "https://www.leenleecc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/18037815"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/18037815",
+    "courseType": "대중제"
   },
   {
     "id": "M-CC-96da72",
@@ -1506,7 +1631,8 @@
     "phone": "041-623-5555",
     "homepage": "http://www.maronnewday.com/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/11333647"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/11333647",
+    "courseType": "대중제"
   },
   {
     "id": "M-CC-5a6987",
@@ -1518,7 +1644,8 @@
     "phone": "031-8046-1000",
     "homepage": "http://www.maestrocc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25070282"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25070282",
+    "courseType": "대중제"
   },
   {
     "id": "E-311",
@@ -1530,7 +1657,8 @@
     "phone": "054-740-0678",
     "homepage": "",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/23479702"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/23479702",
+    "courseType": "혼합"
   },
   {
     "id": "C-110",
@@ -1542,7 +1670,8 @@
     "phone": "033-650-0000",
     "homepage": "https://maplebeach.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25043175"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25043175",
+    "courseType": "대중제"
   },
   {
     "id": "X-046efe",
@@ -1554,7 +1683,8 @@
     "phone": "043-927-1400",
     "homepage": "https://monarchcc.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/990487411"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/990487411",
+    "courseType": "대중제"
   },
   {
     "id": "B-CC-7f5bf9",
@@ -1566,7 +1696,8 @@
     "phone": "031-531-1100",
     "homepage": "http://www.montvertcc.com/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/21308244"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/21308244",
+    "courseType": "혼합"
   },
   {
     "id": "F-203",
@@ -1578,7 +1709,8 @@
     "phone": "061-379-1000",
     "homepage": "http://www.mudeungsancc.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/7883425"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/7883425",
+    "courseType": "대중제"
   },
   {
     "id": "X-3cc307",
@@ -1590,7 +1722,8 @@
     "phone": "061-450-9000",
     "homepage": "http://www.muangc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/7876988"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/7876988",
+    "courseType": "대중제"
   },
   {
     "id": "F-220",
@@ -1602,7 +1735,8 @@
     "phone": "061-452-3100",
     "homepage": "http://www.muancleanvalley.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/20962553"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/20962553",
+    "courseType": "대중제"
   },
   {
     "id": "F-107",
@@ -1614,7 +1748,8 @@
     "phone": "063-322-9000",
     "homepage": "https://www.mdysresort.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/17151907"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/17151907",
+    "courseType": "회원제"
   },
   {
     "id": "X-3acc48",
@@ -1626,7 +1761,8 @@
     "phone": "054-550-5000",
     "homepage": "https://www.mgle.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8189122"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8189122",
+    "courseType": "대중제"
   },
   {
     "id": "X-328c25",
@@ -1638,7 +1774,8 @@
     "phone": "055-353-5513",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/2030317262"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/2030317262",
+    "courseType": "대중제"
   },
   {
     "id": "X-aee40f",
@@ -1650,7 +1787,8 @@
     "phone": "055-359-8500",
     "homepage": "",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1484267798"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1484267798",
+    "courseType": "대중제"
   },
   {
     "id": "E-110",
@@ -1662,7 +1800,8 @@
     "phone": "055-350-3000",
     "homepage": "https://www.leaderscc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25070283"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25070283",
+    "courseType": "대중제"
   },
   {
     "id": "B-208-6b5127",
@@ -1674,7 +1813,8 @@
     "phone": "031-352-5061",
     "homepage": "http://baliosgc.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/7888743"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/7888743",
+    "courseType": "혼합"
   },
   {
     "id": "X-3fca91",
@@ -1686,7 +1826,8 @@
     "phone": "061-392-2300",
     "homepage": "http://www.woori-cc.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/9894123"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/9894123",
+    "courseType": "대중제"
   },
   {
     "id": "B-204",
@@ -1698,7 +1839,8 @@
     "phone": "041-830-0700",
     "homepage": "http://www.baekjecc.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/867761408"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/867761408",
+    "courseType": "대중제"
   },
   {
     "id": "B-GC",
@@ -1710,7 +1852,8 @@
     "phone": "1522-3111",
     "homepage": "http://www.yongpyong.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/10391593"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/10391593",
+    "courseType": "대중제"
   },
   {
     "id": "A-416",
@@ -1722,7 +1865,8 @@
     "phone": "031-582-5999",
     "homepage": "http://www.venuegcc.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/880877714"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/880877714",
+    "courseType": "대중제"
   },
   {
     "id": "F-222",
@@ -1734,7 +1878,8 @@
     "phone": "061-320-6000",
     "homepage": "https://www.verthillcc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/2027232344"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/2027232344",
+    "courseType": "대중제"
   },
   {
     "id": "X-86ecd1",
@@ -1746,7 +1891,8 @@
     "phone": "1899-0115",
     "homepage": "https://www.bearcreek.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25131332"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25131332",
+    "courseType": "대중제"
   },
   {
     "id": "X-e1de33",
@@ -1758,7 +1904,8 @@
     "phone": "031-539-5742",
     "homepage": "https://www.bearcreek.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/10380824"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/10380824",
+    "courseType": "대중제"
   },
   {
     "id": "F-110",
@@ -1770,7 +1917,8 @@
     "phone": "063-861-8000",
     "homepage": "https://www.bearportcc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1766563894"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1766563894",
+    "courseType": "대중제"
   },
   {
     "id": "E-210",
@@ -1782,7 +1930,8 @@
     "phone": "051-930-0000",
     "homepage": "http://www.bayside.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/12426646"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/12426646",
+    "courseType": "회원제"
   },
   {
     "id": "X-dd5ba1",
@@ -1794,7 +1943,8 @@
     "phone": "1551-2745",
     "homepage": "https://www.bella45.com/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1769002908"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1769002908",
+    "courseType": "혼합"
   },
   {
     "id": "B-CC-43770a",
@@ -1806,7 +1956,8 @@
     "phone": "033-340-9000",
     "homepage": "http://www.bellastonecc.com/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/12964090"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/12964090",
+    "courseType": "대중제"
   },
   {
     "id": "E-107",
@@ -1818,7 +1969,8 @@
     "phone": "052-255-1000",
     "homepage": "http://www.boracc.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8374474"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8374474",
+    "courseType": "회원제"
   },
   {
     "id": "G-GC-d8329b",
@@ -1830,7 +1982,8 @@
     "phone": "054-745-1680",
     "homepage": "http://golf.gtc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/20487071"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/20487071",
+    "courseType": "대중제"
   },
   {
     "id": "F-213",
@@ -1842,7 +1995,8 @@
     "phone": "061-804-1000",
     "homepage": "https://www.bosungcc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8325678"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8325678",
+    "courseType": "대중제"
   },
   {
     "id": "E-302",
@@ -1854,7 +2008,8 @@
     "phone": "055-521-0707",
     "homepage": "http://www.bkcc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8615722"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8615722",
+    "courseType": "회원제"
   },
   {
     "id": "E-207",
@@ -1866,7 +2021,8 @@
     "phone": "051-509-0707",
     "homepage": "http://www.bscc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/7908422"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/7908422",
+    "courseType": "회원제"
   },
   {
     "id": "X-1a1ed5",
@@ -1878,7 +2034,8 @@
     "phone": "033-540-5301",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/7903780"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/7903780",
+    "courseType": "대중제"
   },
   {
     "id": "A-109",
@@ -1890,7 +2047,8 @@
     "phone": "031-643-2000",
     "homepage": "https://www.blackstoneresort.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/20152390"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/20152390",
+    "courseType": "혼합"
   },
   {
     "id": "X-81cee6",
@@ -1902,7 +2060,8 @@
     "phone": "064-795-2121",
     "homepage": "http://www.blackstoneresort.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/26424969"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/26424969",
+    "courseType": "회원제"
   },
   {
     "id": "X-29e46a",
@@ -1913,7 +2072,8 @@
     "holes": 27,
     "phone": "",
     "homepage": "http://bluemountaincc.com/",
-    "plkPartner": false
+    "plkPartner": false,
+    "courseType": "비회원제"
   },
   {
     "id": "SJ Blueone",
@@ -1925,7 +2085,8 @@
     "phone": "1899-1888",
     "homepage": "http://sj.blueone.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/17174415"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/17174415",
+    "courseType": "대중제"
   },
   {
     "id": "A-301",
@@ -1937,7 +2098,8 @@
     "phone": "1899-1888",
     "homepage": "https://yi.blueone.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/19392775"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/19392775",
+    "courseType": "혼합"
   },
   {
     "id": "A-101",
@@ -1949,7 +2111,8 @@
     "phone": "031-880-0700",
     "homepage": "https://www.blueheron.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8405831"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8405831",
+    "courseType": "회원제"
   },
   {
     "id": "B-CC-627217",
@@ -1961,7 +2124,8 @@
     "phone": "031-636-3577",
     "homepage": "https://www.bavista.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/21489824"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/21489824",
+    "courseType": "혼합"
   },
   {
     "id": "X-4ecd2f",
@@ -1973,7 +2137,8 @@
     "phone": "031-595-3355",
     "homepage": "https://www.visionhillscc.co.k/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25070256"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25070256",
+    "courseType": "회원제"
   },
   {
     "id": "C-205",
@@ -1985,7 +2150,8 @@
     "phone": "033-439-5120",
     "homepage": "https://www.beaconhills.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/23641219"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/23641219",
+    "courseType": "대중제"
   },
   {
     "id": "X-d332b4",
@@ -1997,7 +2163,8 @@
     "phone": "031-883-0111",
     "homepage": "http://www.victoriagc.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/115398166"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/115398166",
+    "courseType": "대중제"
   },
   {
     "id": "F-217",
@@ -2020,7 +2187,8 @@
     "phone": "031-630-7000",
     "homepage": "http://www.sscc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25070457"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25070457",
+    "courseType": "대중제"
   },
   {
     "id": "X-a60a70",
@@ -2032,7 +2200,8 @@
     "phone": "1644-0280",
     "homepage": "http://www.southcape.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/19975143"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/19975143",
+    "courseType": "비회원제"
   },
   {
     "id": "X-6b03c9",
@@ -2044,7 +2213,8 @@
     "phone": "064-787-8888",
     "homepage": "http://www.cypress.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25070254"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25070254",
+    "courseType": "혼합"
   },
   {
     "id": "X-6722a3",
@@ -2056,7 +2226,8 @@
     "phone": "1644-3001",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/16426083"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/16426083",
+    "courseType": "회원제"
   },
   {
     "id": "X-92d626",
@@ -2068,7 +2239,8 @@
     "phone": "033-430-1000",
     "homepage": "http://www.shinedale.com/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/2075895292"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/2075895292",
+    "courseType": "대중제"
   },
   {
     "id": "G-202",
@@ -2080,7 +2252,8 @@
     "phone": "064-787-8700",
     "homepage": "https://www.shinevilleparkcc.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/7945573"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/7945573",
+    "courseType": "대중제"
   },
   {
     "id": "A411",
@@ -2092,7 +2265,8 @@
     "phone": "031-538-0506",
     "homepage": "https://www.shambhalacc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/933423661"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/933423661",
+    "courseType": "대중제"
   },
   {
     "id": "X-62e85b",
@@ -2104,7 +2278,8 @@
     "phone": "055-831-7007",
     "homepage": "",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/9941492"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/9941492",
+    "courseType": "대중제"
   },
   {
     "id": "G-203",
@@ -2116,7 +2291,8 @@
     "phone": "064-766-7777",
     "homepage": "http://wooridulresort.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/763287928"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/763287928",
+    "courseType": "대중제"
   },
   {
     "id": "D-103",
@@ -2128,7 +2304,8 @@
     "phone": "054-773-7000",
     "homepage": "https://www.seorabolgc.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/27581504"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/27581504",
+    "courseType": "대중제"
   },
   {
     "id": "B-202",
@@ -2140,7 +2317,8 @@
     "phone": "041-689-7700",
     "homepage": "https://www.seosansoo.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/12656940"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/12656940",
+    "courseType": "대중제"
   },
   {
     "id": "A-407",
@@ -2152,7 +2330,8 @@
     "phone": "031-943-0040",
     "homepage": "https://www.seoseoul.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8366517"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8366517",
+    "courseType": "회원제"
   },
   {
     "id": "S-CC-ebbac2",
@@ -2164,7 +2343,8 @@
     "phone": "031-940-9400",
     "homepage": "http://seowongolf.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/17925896"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/17925896",
+    "courseType": "회원제"
   },
   {
     "id": "A-302-c5772d",
@@ -2176,7 +2356,8 @@
     "phone": "031-940-9400",
     "homepage": "http://www.seowongolf.co.kr/?n",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/18479336"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/18479336",
+    "courseType": "대중제"
   },
   {
     "id": "F-106",
@@ -2188,7 +2369,8 @@
     "phone": "063-560-7000",
     "homepage": "http://www.hillcc.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/19305960"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/19305960",
+    "courseType": "대중제"
   },
   {
     "id": "X-bfe420",
@@ -2200,7 +2382,8 @@
     "phone": "033-638-5362",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1973195772"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1973195772",
+    "courseType": "대중제"
   },
   {
     "id": "B-205-26ae9a",
@@ -2212,7 +2395,8 @@
     "phone": "033-670-7700",
     "homepage": "https://www.seolhaeone.com/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/816955367"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/816955367",
+    "courseType": "대중제"
   },
   {
     "id": "C-109",
@@ -2224,7 +2408,8 @@
     "phone": "1588-7676",
     "homepage": "https://hdcgolf.com/seongmunan/course",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1746904545"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1746904545",
+    "courseType": "비회원제"
   },
   {
     "id": "C-201",
@@ -2236,7 +2421,8 @@
     "phone": "033-261-6556",
     "homepage": "https://www.onetheclub.com/paganica/main",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1178422415"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1178422415",
+    "courseType": "대중제"
   },
   {
     "id": "B-103",
@@ -2248,7 +2434,8 @@
     "phone": "043-277-5000",
     "homepage": "https://www.serenitycc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/10614847"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/10614847",
+    "courseType": "혼합"
   },
   {
     "id": "D-104",
@@ -2260,7 +2447,8 @@
     "phone": "054-979-1000",
     "homepage": "",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/18193020"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/18193020",
+    "courseType": "대중제"
   },
   {
     "id": "C-213",
@@ -2272,7 +2460,8 @@
     "phone": "033-439-1000",
     "homepage": "https://www.sagewood.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1422321901"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1422321901",
+    "courseType": "비회원제"
   },
   {
     "id": "SJ-CC",
@@ -2284,7 +2473,8 @@
     "phone": "044-862-4004",
     "homepage": "http://www.sejongemerson.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/21310210"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/21310210",
+    "courseType": "회원제"
   },
   {
     "id": "SJGC",
@@ -2296,7 +2486,8 @@
     "phone": "044-861-5678",
     "homepage": "https://www.sejongcc.com/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25070582"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25070582",
+    "courseType": "대중제"
   },
   {
     "id": "A-306",
@@ -2308,7 +2499,8 @@
     "phone": "031-670-8800",
     "homepage": "https://www.sehyeoncc.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/679995474"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/679995474",
+    "courseType": "대중제"
   },
   {
     "id": "C-CC-ed086f",
@@ -2320,7 +2512,8 @@
     "phone": "033-733-2114",
     "homepage": "http://www.century21cc.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/12860546"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/12860546",
+    "courseType": "혼합"
   },
   {
     "id": "B-113",
@@ -2332,7 +2525,8 @@
     "phone": "043-849-7000",
     "homepage": "http://www.centeriumcc.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/17183711"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/17183711",
+    "courseType": "대중제"
   },
   {
     "id": "X-ab3fbd",
@@ -2344,7 +2538,8 @@
     "phone": "1644-0063",
     "homepage": "http://www.sonofelicecc.com/sn",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1063400958"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1063400958",
+    "courseType": "대중제"
   },
   {
     "id": "X-1a9129",
@@ -2356,7 +2551,8 @@
     "phone": "1644-0063",
     "homepage": "http://www.sonofelicecc.com/sn",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1040589826"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1040589826",
+    "courseType": "대중제"
   },
   {
     "id": "X-ca7ceb",
@@ -2368,7 +2564,8 @@
     "phone": "1644-0063",
     "homepage": "http://www.sonofelicecc.com/sn",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1067109775"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1067109775",
+    "courseType": "대중제"
   },
   {
     "id": "A-112",
@@ -2380,7 +2577,8 @@
     "phone": "031-887-8100",
     "homepage": "http://www.sophiagreen.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/7962915"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/7962915",
+    "courseType": "대중제"
   },
   {
     "id": "B-112",
@@ -2392,7 +2590,8 @@
     "phone": "043-540-8000",
     "homepage": "http://www.songnisancc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1880598737"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1880598737",
+    "courseType": "대중제"
   },
   {
     "id": "X-89db2a",
@@ -2404,7 +2603,8 @@
     "phone": "041-670-8888",
     "homepage": "http://sollago.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/27320215"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/27320215",
+    "courseType": "대중제"
   },
   {
     "id": "F-219",
@@ -2416,7 +2616,8 @@
     "phone": "061-530-9500",
     "homepage": "https://www.solaseadocc.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1983815940"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1983815940",
+    "courseType": "대중제"
   },
   {
     "id": "A-102",
@@ -2428,7 +2629,8 @@
     "phone": "031-880-7000",
     "homepage": "https://www.solmoro.com/index.",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/7960570"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/7960570",
+    "courseType": "회원제"
   },
   {
     "id": "A-201",
@@ -2440,7 +2642,8 @@
     "phone": "031-400-0000",
     "homepage": "https://www.saitbay.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/17600171"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/17600171",
+    "courseType": "대중제"
   },
   {
     "id": "S-CC-03a4c0",
@@ -2452,7 +2655,8 @@
     "phone": "031-871-9410",
     "homepage": "http://www.songchoo.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8393492"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8393492",
+    "courseType": "회원제"
   },
   {
     "id": "S-CC-cc8b89",
@@ -2464,7 +2668,8 @@
     "phone": "031-281-6613",
     "homepage": "https://www.suwoncc.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8456286"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8456286",
+    "courseType": "회원제"
   },
   {
     "id": "X-af9c2f",
@@ -2476,7 +2681,8 @@
     "phone": "061-816-5500",
     "homepage": "http://www.scbooyoungcc.co.kr/index.asp",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/17747774"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/17747774",
+    "courseType": "대중제"
   },
   {
     "id": "X-2d96c5",
@@ -2488,7 +2694,8 @@
     "phone": "061-720-0000",
     "homepage": "http://www.suncheoncc.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8177456"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8177456",
+    "courseType": "대중제"
   },
   {
     "id": "S-CC-e2fbdd",
@@ -2500,7 +2707,8 @@
     "phone": "031-930-1600",
     "homepage": "http://kugolf.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/14739884"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/14739884",
+    "courseType": "대중제"
   },
   {
     "id": "A-111",
@@ -2512,7 +2720,8 @@
     "phone": "031-880-8800",
     "homepage": "http://www.skyvalley.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/10533273"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/10533273",
+    "courseType": "혼합"
   },
   {
     "id": "B-117-07027e",
@@ -2524,7 +2733,8 @@
     "phone": "043-724-9000",
     "homepage": "http://www.starcc.net/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1927600923"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1927600923",
+    "courseType": "회원제"
   },
   {
     "id": "E-103-36c95e",
@@ -2536,7 +2746,8 @@
     "phone": "051-722-7000",
     "homepage": "https://www.stonegatecc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1480365364"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1480365364",
+    "courseType": "대중제"
   },
   {
     "id": "B-205-7c30f1",
@@ -2548,7 +2759,8 @@
     "phone": "041-670-7000",
     "homepage": "http://stonebeach-cc.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1357847052"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1357847052",
+    "courseType": "대중제"
   },
   {
     "id": "X-4e2d8b",
@@ -2560,7 +2772,8 @@
     "phone": "064-800-8000",
     "homepage": "https://www.springdale.co.kr/h",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/13057106"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/13057106",
+    "courseType": "대중제"
   },
   {
     "id": "X-f641d0",
@@ -2572,7 +2785,8 @@
     "phone": "033-254-7900",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25070450"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25070450",
+    "courseType": "대중제"
   },
   {
     "id": "X-4d5eda",
@@ -2584,7 +2798,8 @@
     "phone": "031-969-2000",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/10534177"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/10534177",
+    "courseType": "대중제"
   },
   {
     "id": "S-CC-98d58c",
@@ -2596,7 +2811,8 @@
     "phone": "043-857-5001",
     "homepage": "http://www.cygnuscc.com/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25070228"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25070228",
+    "courseType": "대중제"
   },
   {
     "id": "A-120",
@@ -2608,7 +2824,8 @@
     "phone": "031-8046-0777",
     "homepage": "https://www.shinangolf.com/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8439479"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8439479",
+    "courseType": "혼합"
   },
   {
     "id": "X-38d911",
@@ -2620,7 +2837,8 @@
     "phone": "031-333-1800",
     "homepage": "http://www.swcc.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/7978427"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/7978427",
+    "courseType": "회원제"
   },
   {
     "id": "X-16e467",
@@ -2632,7 +2850,8 @@
     "phone": "063-835-2521",
     "homepage": "https://santehill.co.kr/pagesi",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1805766816"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1805766816",
+    "courseType": "대중제"
   },
   {
     "id": "A-302-bdafed",
@@ -2644,7 +2863,8 @@
     "phone": "031-329-0900",
     "homepage": "https://www.sunningpoint.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/18153261"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/18153261",
+    "courseType": "대중제"
   },
   {
     "id": "S-CC-bb8c37",
@@ -2656,7 +2876,8 @@
     "phone": "031-585-7900",
     "homepage": "http://www.sunhillgolf.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/26313029"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/26313029",
+    "courseType": "대중제"
   },
   {
     "id": "E-313",
@@ -2668,7 +2889,8 @@
     "phone": "1877-8448",
     "homepage": "https://ananti.kr/ko/namhae",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1453614311"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1453614311",
+    "courseType": "대중제"
   },
   {
     "id": "G-102",
@@ -2680,7 +2902,8 @@
     "phone": "064-786-3800",
     "homepage": "https://ananti.kr/ko/jeju",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1188532666"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1188532666",
+    "courseType": "혼합"
   },
   {
     "id": "X-7188c1",
@@ -2692,7 +2915,8 @@
     "phone": "031-589-3000",
     "homepage": "https://ananti.kr/ko/chord/CD0201",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25070222"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25070222",
+    "courseType": "회원제"
   },
   {
     "id": "D-110",
@@ -2704,7 +2928,8 @@
     "phone": "055-930-7777",
     "homepage": "https://www.adelscott.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/10593450"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/10593450",
+    "courseType": "대중제"
   },
   {
     "id": "A-410",
@@ -2716,7 +2941,8 @@
     "phone": "031-530-9100",
     "homepage": "http://www.adoniscc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8123914"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8123914",
+    "courseType": "혼합"
   },
   {
     "id": "B-201",
@@ -2728,7 +2954,8 @@
     "phone": "041-536-8000",
     "homepage": "http://www.arumdaunresort.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1469957"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1469957",
+    "courseType": "대중제"
   },
   {
     "id": "X-e5baf7",
@@ -2740,7 +2967,8 @@
     "phone": "041-741-0100",
     "homepage": "http://www.aristacc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/2145532611"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/2145532611",
+    "courseType": "대중제"
   },
   {
     "id": "X-f56a56",
@@ -2752,7 +2980,8 @@
     "phone": "031-887-5678",
     "homepage": "http://www.ariji.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/7990803"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/7990803",
+    "courseType": "대중제"
   },
   {
     "id": "X-201bbb",
@@ -2764,7 +2993,8 @@
     "phone": "031-488-8000",
     "homepage": "https://www.asecovalley.com/in",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25723258"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25723258",
+    "courseType": "대중제"
   },
   {
     "id": "A-CC-cb49c1",
@@ -2776,7 +3006,8 @@
     "phone": "031-334-8800",
     "homepage": "http://www.asianacc.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/21303985"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/21303985",
+    "courseType": "회원제"
   },
   {
     "id": "E-204",
@@ -2788,7 +3019,8 @@
     "phone": "051-720-6000",
     "homepage": "http://www.asiadcc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/560000972"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/560000972",
+    "courseType": "회원제"
   },
   {
     "id": "X-2a568d",
@@ -2800,7 +3032,8 @@
     "phone": "061-470-7700",
     "homepage": "http://www.acrogolf.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/9915992"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/9915992",
+    "courseType": "대중제"
   },
   {
     "id": "A-318",
@@ -2812,7 +3045,8 @@
     "phone": "1577-9727",
     "homepage": "http://www.golfsamsung.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/7991270"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/7991270",
+    "courseType": "혼합"
   },
   {
     "id": "A-CC-18aa38",
@@ -2824,7 +3058,8 @@
     "phone": "031-674-9111",
     "homepage": "https://www.ansungcc.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/7991742"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/7991742",
+    "courseType": "회원제"
   },
   {
     "id": "B-117-e5ecd5",
@@ -2836,7 +3071,8 @@
     "phone": "031-460-3301",
     "homepage": "https://www.benestgolf.com/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1612561598"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1612561598",
+    "courseType": "회원제"
   },
   {
     "id": "X-eefea7",
@@ -2848,7 +3084,8 @@
     "phone": "033-339-0000",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/18193117"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/18193117",
+    "courseType": "대중제"
   },
   {
     "id": "C-105",
@@ -2859,7 +3096,8 @@
     "holes": 27,
     "phone": "",
     "homepage": "https://www.onetheclub.com/alpensiacc/main",
-    "plkPartner": true
+    "plkPartner": true,
+    "courseType": "회원제"
   },
   {
     "id": "X-8feff7",
@@ -2871,7 +3109,8 @@
     "phone": "033-340-8000",
     "homepage": "http://www.cwgc.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1971105967"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1971105967",
+    "courseType": "대중제"
   },
   {
     "id": "E-103-a8a2c5",
@@ -2883,7 +3122,8 @@
     "phone": "055-389-7000",
     "homepage": "http://www.dongwonroyalcc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/679550616"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/679550616",
+    "courseType": "대중제"
   },
   {
     "id": "E-102",
@@ -2894,7 +3134,8 @@
     "holes": 27,
     "phone": "",
     "homepage": "https://www.yangsancc.co.kr/",
-    "plkPartner": true
+    "plkPartner": true,
+    "courseType": "대중제"
   },
   {
     "id": "A-415",
@@ -2906,7 +3147,8 @@
     "phone": "031-592-6060",
     "homepage": "http://www.yangjucc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/12857261"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/12857261",
+    "courseType": "회원제"
   },
   {
     "id": "A-303",
@@ -2918,7 +3160,8 @@
     "phone": "031-329-9500",
     "homepage": "http://www.pineresort.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8007244"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8007244",
+    "courseType": "대중제"
   },
   {
     "id": "A-110",
@@ -2930,7 +3173,8 @@
     "phone": "031-772-3000",
     "homepage": "http://www.tpcgolf.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/10578330"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/10578330",
+    "courseType": "대중제"
   },
   {
     "id": "F-202",
@@ -2942,7 +3186,8 @@
     "phone": "062-605-3000",
     "homepage": "https://www.eodeungsancc.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/19701706"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/19701706",
+    "courseType": "대중제"
   },
   {
     "id": "E-CC-e11c34",
@@ -2954,7 +3199,8 @@
     "phone": "1588-7207",
     "homepage": "https://www.edenblue.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8497384"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8497384",
+    "courseType": "대중제"
   },
   {
     "id": "X-b59747",
@@ -2966,7 +3212,8 @@
     "phone": "041-750-0114",
     "homepage": "https://www.edinburgh.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/18251522"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/18251522",
+    "courseType": "회원제"
   },
   {
     "id": "G-105",
@@ -2978,7 +3225,8 @@
     "phone": "064-795-5000",
     "homepage": "http://www.everis.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/26071060"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/26071060",
+    "courseType": "혼합"
   },
   {
     "id": "E-108",
@@ -2990,7 +3238,8 @@
     "phone": "055-371-3500",
     "homepage": "http://www.aonecc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8004090"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8004090",
+    "courseType": "회원제"
   },
   {
     "id": "X-fcb345",
@@ -3002,7 +3251,8 @@
     "phone": "064-802-8000",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/18193311"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/18193311",
+    "courseType": "대중제"
   },
   {
     "id": "X-1a71a8",
@@ -3014,7 +3264,8 @@
     "phone": "064-798-7000",
     "homepage": "https://www.elysian.co.kr/about-jeju/golf",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25070202"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25070202",
+    "courseType": "혼합"
   },
   {
     "id": "E-CC-b1ed22",
@@ -3026,7 +3277,8 @@
     "phone": "033-260-2000",
     "homepage": "http://www.elysian.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25070174"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25070174",
+    "courseType": "회원제"
   },
   {
     "id": "D-102",
@@ -3038,7 +3290,8 @@
     "phone": "054-830-3300",
     "homepage": "",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/456843907"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/456843907",
+    "courseType": "대중제"
   },
   {
     "id": "F-215",
@@ -3050,7 +3303,8 @@
     "phone": "061-660-1000",
     "homepage": "https://www.sagewood.co.kr/yeosu",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25052527"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25052527",
+    "courseType": "대중제"
   },
   {
     "id": "X-f5a829",
@@ -3062,7 +3316,8 @@
     "phone": "061-808-8000",
     "homepage": "",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25070227"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25070227",
+    "courseType": "대중제"
   },
   {
     "id": "A-103",
@@ -3074,7 +3329,8 @@
     "phone": "1833-8800",
     "homepage": "https://www.onetheclub.com/shilla/main",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8412181"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8412181",
+    "courseType": "대중제"
   },
   {
     "id": "A-209",
@@ -3086,7 +3342,8 @@
     "phone": "032-257-8000",
     "homepage": "https://www.verthillccyj.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1080935210"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1080935210",
+    "courseType": "대중제"
   },
   {
     "id": "D-116",
@@ -3098,7 +3355,8 @@
     "phone": "054-333-2100",
     "homepage": "",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1543190509"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1543190509",
+    "courseType": "회원제"
   },
   {
     "id": "X-19f09e",
@@ -3110,7 +3368,8 @@
     "phone": "041-943-8777",
     "homepage": "https://www.yemizicc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1270270652"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1270270652",
+    "courseType": "대중제"
   },
   {
     "id": "C-202",
@@ -3122,7 +3381,8 @@
     "phone": "033-260-1900",
     "homepage": "https://www.ownersgc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/13317996"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/13317996",
+    "courseType": "대중제"
   },
   {
     "id": "X-b2d8ee",
@@ -3134,7 +3394,8 @@
     "phone": "032-745-3000",
     "homepage": "http://www.orangedunesyj.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1562320704"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1562320704",
+    "courseType": "대중제"
   },
   {
     "id": "C-108",
@@ -3146,7 +3407,8 @@
     "phone": "033-810-8800",
     "homepage": "https://www.auroragolfnresort.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1685793314"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1685793314",
+    "courseType": "대중제"
   },
   {
     "id": "X-c4c349",
@@ -3158,7 +3420,8 @@
     "phone": "052-939-2000",
     "homepage": "https://orvis.club/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/915813397"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/915813397",
+    "courseType": "대중제"
   },
   {
     "id": "E-109",
@@ -3170,7 +3433,8 @@
     "phone": "054-730-9000",
     "homepage": "https://www.oceanbeachcc.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1209462632"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1209462632",
+    "courseType": "대중제"
   },
   {
     "id": "D-117",
@@ -3182,7 +3446,8 @@
     "phone": "054-330-9000",
     "homepage": "https://www.oceanhills.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/9710672"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/9710672",
+    "courseType": "회원제"
   },
   {
     "id": "D-105-cb03c7",
@@ -3194,7 +3459,8 @@
     "phone": "054-373-5600",
     "homepage": "",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8516495"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8516495",
+    "courseType": "대중제"
   },
   {
     "id": "X-897d01",
@@ -3206,7 +3472,8 @@
     "phone": "054-230-2000",
     "homepage": "",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/7963060"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/7963060",
+    "courseType": "혼합"
   },
   {
     "id": "C-107",
@@ -3218,7 +3485,8 @@
     "phone": "1588-7676",
     "homepage": "https://hdcgolf.com/oakvalley/course",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/169258613"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/169258613",
+    "courseType": "회원제"
   },
   {
     "id": "C-101",
@@ -3230,7 +3498,8 @@
     "phone": "1588-7676",
     "homepage": "https://hdcgolf.com/oakhills/course",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25070192"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25070192",
+    "courseType": "회원제"
   },
   {
     "id": "X-78effe",
@@ -3242,7 +3511,8 @@
     "phone": "033-580-7000",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/27303104"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/27303104",
+    "courseType": "대중제"
   },
   {
     "id": "C-106",
@@ -3254,7 +3524,8 @@
     "phone": "033-340-7700",
     "homepage": "https://alldaygolf.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/11782575"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/11782575",
+    "courseType": "대중제"
   },
   {
     "id": "B-110",
@@ -3266,7 +3537,8 @@
     "phone": "043-851-5500",
     "homepage": "https://www.alldaygolf.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/228423269"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/228423269",
+    "courseType": "대중제"
   },
   {
     "id": "E-208",
@@ -3278,7 +3550,8 @@
     "phone": "055-551-0096",
     "homepage": "https://www.ywcc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/10489718"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/10489718",
+    "courseType": "회원제"
   },
   {
     "id": "X-440e12",
@@ -3290,7 +3563,8 @@
     "phone": "031-332-3323",
     "homepage": "http://www.yongincc.com/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/12854979"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/12854979",
+    "courseType": "대중제"
   },
   {
     "id": "Y-GC",
@@ -3302,7 +3576,8 @@
     "phone": "1522-3111",
     "homepage": "http://www.yongpyong.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/442895857"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/442895857",
+    "courseType": "혼합"
   },
   {
     "id": "X-b8e84b",
@@ -3314,7 +3589,8 @@
     "phone": "041-559-6630",
     "homepage": "http://whcc.kolon.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/9301014"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/9301014",
+    "courseType": "회원제"
   },
   {
     "id": "E-105",
@@ -3326,7 +3602,8 @@
     "phone": "052-225-0707",
     "homepage": "http://www.ulsancc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8034159"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8034159",
+    "courseType": "회원제"
   },
   {
     "id": "X-82aed2",
@@ -3338,7 +3615,8 @@
     "phone": "1588-7676",
     "homepage": "https://ipark-golf.com/wolsongri/course",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/2103781267"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/2103781267",
+    "courseType": "대중제"
   },
   {
     "id": "F-218",
@@ -3350,7 +3628,8 @@
     "phone": "061-350-2000",
     "homepage": "https://www.westoceancc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/607977330"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/607977330",
+    "courseType": "대중제"
   },
   {
     "id": "W-CC",
@@ -3361,7 +3640,8 @@
     "holes": 18,
     "phone": "",
     "homepage": "https://www.tyleisure.co.kr/",
-    "plkPartner": false
+    "plkPartner": false,
+    "courseType": "대중제"
   },
   {
     "id": "C-102",
@@ -3373,7 +3653,8 @@
     "phone": "1544-8833",
     "homepage": "https://www.wellihillipark.com/golf",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/14979830"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/14979830",
+    "courseType": "회원제"
   },
   {
     "id": "X-ee140c",
@@ -3385,7 +3666,8 @@
     "phone": "031-645-1800",
     "homepage": "https://www.wellingtoncc.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25772476"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25772476",
+    "courseType": "회원제"
   },
   {
     "id": "A-321",
@@ -3397,7 +3679,8 @@
     "phone": "031-678-9000",
     "homepage": "https://www.winchestgc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8473754"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8473754",
+    "courseType": "대중제"
   },
   {
     "id": "X-1f8996",
@@ -3409,7 +3692,8 @@
     "phone": "032-933-9330",
     "homepage": "http://www.uniisland.com/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1535445292"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1535445292",
+    "courseType": "대중제"
   },
   {
     "id": "X-a51c5a",
@@ -3421,7 +3705,8 @@
     "phone": "042-822-7103",
     "homepage": "http://www.yscc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8034699"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8034699",
+    "courseType": "회원제"
   },
   {
     "id": "A-320",
@@ -3433,7 +3718,8 @@
     "phone": "031-335-8255",
     "homepage": "http://www.ehscc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8042677"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8042677",
+    "courseType": "회원제"
   },
   {
     "id": "E-111",
@@ -3445,7 +3731,8 @@
     "phone": "055-570-7000",
     "homepage": "https://www.rieoncc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/221678040"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/221678040",
+    "courseType": "대중제"
   },
   {
     "id": "E-CC-588871",
@@ -3457,7 +3744,8 @@
     "phone": "043-288-1000",
     "homepage": "http://www.evendale.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/11518300"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/11518300",
+    "courseType": "대중제"
   },
   {
     "id": "X-0e9174",
@@ -3469,7 +3757,8 @@
     "phone": "054-253-0070",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25772526"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25772526",
+    "courseType": "대중제"
   },
   {
     "id": "X-ff6e0f",
@@ -3481,7 +3770,8 @@
     "phone": "031-760-3800",
     "homepage": "http://www.eastvalley.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8042010"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8042010",
+    "courseType": "회원제"
   },
   {
     "id": "X-1dc14d",
@@ -3493,7 +3783,8 @@
     "phone": "054-775-1700",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/9414050"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/9414050",
+    "courseType": "대중제"
   },
   {
     "id": "X-fb2790",
@@ -3505,7 +3796,8 @@
     "phone": "031-639-0077",
     "homepage": "http://silkvalleygc.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/19730102"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/19730102",
+    "courseType": "대중제"
   },
   {
     "id": "A-105",
@@ -3517,7 +3809,8 @@
     "phone": "031-640-0123",
     "homepage": "https://www.midasgolf.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/531508039"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/531508039",
+    "courseType": "대중제"
   },
   {
     "id": "A-113",
@@ -3529,7 +3822,8 @@
     "phone": "031-886-8100",
     "homepage": "https://www.ipocc.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/12457631"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/12457631",
+    "courseType": "회원제"
   },
   {
     "id": "X-baf5c9",
@@ -3541,7 +3835,8 @@
     "phone": "02-6395-8000",
     "homepage": "http://inseoul27.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1323633110"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1323633110",
+    "courseType": "비회원제"
   },
   {
     "id": "i-cc",
@@ -3553,7 +3848,8 @@
     "phone": "032-562-6666",
     "homepage": "http://incheoncc.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/10751835"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/10751835",
+    "courseType": "회원제"
   },
   {
     "id": "A-206",
@@ -3565,7 +3861,8 @@
     "phone": "032-584-3111",
     "homepage": "https://www.incheongrand.cc/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/21312005"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/21312005",
+    "courseType": "대중제"
   },
   {
     "id": "A-413",
@@ -3577,7 +3874,8 @@
     "phone": "031-539-5900",
     "homepage": "http://www.ildonglakes.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8556752"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8556752",
+    "courseType": "회원제"
   },
   {
     "id": "B-107",
@@ -3589,7 +3887,8 @@
     "phone": "043-740-0000",
     "homepage": "https://illitegolfnresort.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/367294935"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/367294935",
+    "courseType": "대중제"
   },
   {
     "id": "B-106",
@@ -3601,7 +3900,8 @@
     "phone": "043-880-3500",
     "homepage": "https://www.elevencc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1439829278"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1439829278",
+    "courseType": "대중제"
   },
   {
     "id": "S-CC-1d3a0c",
@@ -3613,7 +3913,8 @@
     "phone": "043-881-5307",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25044055"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25044055",
+    "courseType": "대중제"
   },
   {
     "id": "B-108",
@@ -3625,7 +3926,8 @@
     "phone": "043-853-5555",
     "homepage": "https://www.alldaygolf.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8500520"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8500520",
+    "courseType": "대중제"
   },
   {
     "id": "A-404",
@@ -3637,7 +3939,8 @@
     "phone": "031-839-1500",
     "homepage": "http://www.jayurocc.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/26350496"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/26350496",
+    "courseType": "대중제"
   },
   {
     "id": "X-c68ce4",
@@ -3649,7 +3952,8 @@
     "phone": "031-887-7700",
     "homepage": "https://www.jayucc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8539802"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8539802",
+    "courseType": "회원제"
   },
   {
     "id": "F-205",
@@ -3661,7 +3965,8 @@
     "phone": "061-399-6000",
     "homepage": "http://purunsolgc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/10021757"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/10021757",
+    "courseType": "대중제"
   },
   {
     "id": "X-14d1fe",
@@ -3673,7 +3978,8 @@
     "phone": "063-350-1000",
     "homepage": "https://www.jangsugolf.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/10731912"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/10731912",
+    "courseType": "대중제"
   },
   {
     "id": "X-145c4e",
@@ -3685,7 +3991,8 @@
     "phone": "032-850-8000",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/27571922"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/27571922",
+    "courseType": "회원제"
   },
   {
     "id": "F-105",
@@ -3697,7 +4004,8 @@
     "phone": "063-643-6000",
     "homepage": "https://www.jeonjucc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/698740416"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/698740416",
+    "courseType": "회원제"
   },
   {
     "id": "F-211-3ec5be",
@@ -3709,7 +4017,8 @@
     "phone": "061-860-9000",
     "homepage": "https://www.jnjgolfresort.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25070411"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25070411",
+    "courseType": "대중제"
   },
   {
     "id": "E-303-451513",
@@ -3721,7 +4030,8 @@
     "phone": "055-338-8300",
     "homepage": "https://www.jeongsancc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8060635"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8060635",
+    "courseType": "회원제"
   },
   {
     "id": "X-b9238a",
@@ -3733,7 +4043,8 @@
     "phone": "033-260-8000",
     "homepage": "https://www.jadepalacegc.com/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/21344541"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/21344541",
+    "courseType": "회원제"
   },
   {
     "id": "A-CC-0183cc",
@@ -3745,7 +4056,8 @@
     "phone": "031-400-2500",
     "homepage": "https://www.jaeil-cc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8069192"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8069192",
+    "courseType": "회원제"
   },
   {
     "id": "X-761b04",
@@ -3757,7 +4069,8 @@
     "phone": "064-793-9999",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25021723"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25021723",
+    "courseType": "혼합"
   },
   {
     "id": "X-5258ad",
@@ -3769,7 +4082,8 @@
     "phone": "064-784-4811",
     "homepage": "http://www.jejucrowncc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8121447"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8121447",
+    "courseType": "대중제"
   },
   {
     "id": "X-4b9558",
@@ -3793,7 +4107,8 @@
     "phone": "064-766-5500",
     "homepage": "https://www.booyoungcc.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/15437263"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/15437263",
+    "courseType": "대중제"
   },
   {
     "id": "G-104",
@@ -3805,7 +4120,8 @@
     "phone": "1588-7208",
     "homepage": "http://www.ardenhillresort.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/26105596"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/26105596",
+    "courseType": "대중제"
   },
   {
     "id": "G-205",
@@ -3817,7 +4133,8 @@
     "phone": "064-766-6220",
     "homepage": "https://www.haevichi.com/ccjej",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/11309834"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/11309834",
+    "courseType": "혼합"
   },
   {
     "id": "B-101",
@@ -3829,7 +4146,8 @@
     "phone": "043-880-1000",
     "homepage": "http://www.zensfield.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/17157210"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/17157210",
+    "courseType": "대중제"
   },
   {
     "id": "X-c6f91b",
@@ -3841,7 +4159,8 @@
     "phone": "061-370-9000",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8067248"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8067248",
+    "courseType": "대중제"
   },
   {
     "id": "X-67ddd5",
@@ -3853,7 +4172,8 @@
     "phone": "064-735-7200",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/22018448"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/22018448",
+    "courseType": "대중제"
   },
   {
     "id": "X-2e8140",
@@ -3865,7 +4185,8 @@
     "phone": "043-849-8000",
     "homepage": "http://www.joongwongolf.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/10773280"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/10773280",
+    "courseType": "대중제"
   },
   {
     "id": "A-323",
@@ -3877,7 +4198,8 @@
     "phone": "031-330-1412",
     "homepage": "http://www.jisangolf.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/17151845"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/17151845",
+    "courseType": "혼합"
   },
   {
     "id": "B-104-c9cf1f",
@@ -3889,7 +4211,8 @@
     "phone": "043-880-8000",
     "homepage": "https://www.chinyangvalley.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8593120"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8593120",
+    "courseType": "대중제"
   },
   {
     "id": "X-473ead",
@@ -3901,7 +4224,8 @@
     "phone": "055-758-0400",
     "homepage": "",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8087808"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8087808",
+    "courseType": "대중제"
   },
   {
     "id": "E-301",
@@ -3913,7 +4237,8 @@
     "phone": "055-548-9999",
     "homepage": "https://www.jhnpcc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1882610989"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1882610989",
+    "courseType": "대중제"
   },
   {
     "id": "C-CC-549bb0",
@@ -3925,7 +4250,8 @@
     "phone": "055-288-4112",
     "homepage": "http://www.changwoncountryclub/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25070455"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25070455",
+    "courseType": "회원제"
   },
   {
     "id": "X-6d41f2",
@@ -3937,7 +4263,8 @@
     "phone": "031-330-8200",
     "homepage": "http://www.cheoincc.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25542740"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25542740",
+    "courseType": "체력단련장"
   },
   {
     "id": "X-0e8ef7",
@@ -3949,7 +4276,8 @@
     "phone": "043-536-1001",
     "homepage": "http://www.crcc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8091942"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8091942",
+    "courseType": "혼합"
   },
   {
     "id": "B-116",
@@ -3961,7 +4289,8 @@
     "phone": "041-560-9100",
     "homepage": "https://www.sangnokresort.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8089904"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8089904",
+    "courseType": "대중제"
   },
   {
     "id": "A-202",
@@ -3973,7 +4302,8 @@
     "phone": "032-560-2000",
     "homepage": "https://www.bearsbestcheongnagc.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/27389031"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/27389031",
+    "courseType": "대중제"
   },
   {
     "id": "X-715e9e",
@@ -3984,7 +4314,8 @@
     "holes": 27,
     "phone": "",
     "homepage": "",
-    "plkPartner": false
+    "plkPartner": false,
+    "courseType": "회원제"
   },
   {
     "id": "A-106",
@@ -3996,7 +4327,8 @@
     "phone": "031-589-9000",
     "homepage": "https://www.midasgolf.co.kr/CP",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/576978653"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/576978653",
+    "courseType": "회원제"
   },
   {
     "id": "B-104-ceff98",
@@ -4008,7 +4340,8 @@
     "phone": "033-260-1114",
     "homepage": "https://www.ladena.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25070292"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25070292",
+    "courseType": "회원제"
   },
   {
     "id": "X-a93a8b",
@@ -4020,7 +4353,8 @@
     "phone": "054-330-0600",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1484414614"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1484414614",
+    "courseType": "체력단련장"
   },
   {
     "id": "C-207",
@@ -4032,7 +4366,8 @@
     "phone": "033-430-0000",
     "homepage": "http://www.cascadia.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/2070035749"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/2070035749",
+    "courseType": "비회원제"
   },
   {
     "id": "L-CC",
@@ -4044,7 +4379,8 @@
     "phone": "055-589-8888",
     "homepage": "http://www.lakehills.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1094120603"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1094120603",
+    "courseType": "대중제"
   },
   {
     "id": "D-111",
@@ -4056,7 +4392,8 @@
     "phone": "054-380-0900",
     "homepage": "",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/757997198"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/757997198",
+    "courseType": "대중제"
   },
   {
     "id": "A-310",
@@ -4068,7 +4405,8 @@
     "phone": "02-480-5622",
     "homepage": "http://www.castlexseoul.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8111858"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8111858",
+    "courseType": "회원제"
   },
   {
     "id": "G-207",
@@ -4080,7 +4418,8 @@
     "phone": "064-793-6688",
     "homepage": "http://www.castlexjj.com/index",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25070448"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25070448",
+    "courseType": "혼합"
   },
   {
     "id": "C-GC",
@@ -4092,7 +4431,8 @@
     "phone": "031-880-8656",
     "homepage": "https://www.castlepine.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1958851749"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1958851749",
+    "courseType": "대중제"
   },
   {
     "id": "A-313",
@@ -4104,7 +4444,8 @@
     "phone": "031-334-7111",
     "homepage": "https://www.gakorea.com/korea/index.asp",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8105207"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8105207",
+    "courseType": "혼합"
   },
   {
     "id": "A-403",
@@ -4116,7 +4457,8 @@
     "phone": "1899-6200",
     "homepage": "https://coveswing.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1407421179"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1407421179",
+    "courseType": "대중제"
   },
   {
     "id": "B-111",
@@ -4128,7 +4470,8 @@
     "phone": "043-870-1000",
     "homepage": "https://www.koscacc.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/17468391"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/17468391",
+    "courseType": "대중제"
   },
   {
     "id": "X-61da85",
@@ -4140,7 +4483,8 @@
     "phone": "031-673-3000",
     "homepage": "https://www.creasvalley.com/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/676711731"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/676711731",
+    "courseType": "대중제"
   },
   {
     "id": "A-402-86b015",
@@ -4152,7 +4496,8 @@
     "phone": "031-589-5000",
     "homepage": "https://www.crystalvalley.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/10815328"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/10815328",
+    "courseType": "회원제"
   },
   {
     "id": "C-CC-d63c60",
@@ -4163,7 +4508,8 @@
     "holes": 18,
     "phone": "",
     "homepage": "http://www.crystalcounty.co.kr/",
-    "plkPartner": false
+    "plkPartner": false,
+    "courseType": "대중제"
   },
   {
     "id": "A-205",
@@ -4175,7 +4521,8 @@
     "phone": "1599-0072",
     "homepage": "https://onetheclub.com/club72/main",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25070550"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25070550",
+    "courseType": "대중제"
   },
   {
     "id": "A-210",
@@ -4187,7 +4534,8 @@
     "phone": "1599-0072",
     "homepage": "https://www.onetheclub.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/626246883"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/626246883",
+    "courseType": "대중제"
   },
   {
     "id": "C-203",
@@ -4199,7 +4547,8 @@
     "phone": "033-250-5000",
     "homepage": "https://www.playersgc.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/26952881"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/26952881",
+    "courseType": "대중제"
   },
   {
     "id": "X-3150e4",
@@ -4211,7 +4560,8 @@
     "phone": "043-540-8888",
     "homepage": "",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1133013211"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1133013211",
+    "courseType": "대중제"
   },
   {
     "id": "E-312",
@@ -4223,7 +4573,8 @@
     "phone": "055-945-2222",
     "homepage": "https://www.clubd.com/geochang/index.do",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1596917570"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1596917570",
+    "courseType": "대중제"
   },
   {
     "id": "C-204",
@@ -4235,7 +4586,8 @@
     "phone": "033-439-9000",
     "homepage": "http://www.clubmow.com/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/14758107"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/14758107",
+    "courseType": "대중제"
   },
   {
     "id": "B-115",
@@ -4247,7 +4599,8 @@
     "phone": "043-870-4100",
     "homepage": "https://www.kingsdale.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/17103179"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/17103179",
+    "courseType": "대중제"
   },
   {
     "id": "C-206-015abf",
@@ -4259,7 +4612,8 @@
     "phone": "043-640-9000",
     "homepage": "https://kingsrockcc.com/Defaul",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1836452265"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1836452265",
+    "courseType": "대중제"
   },
   {
     "id": "X-663b5b",
@@ -4271,7 +4625,8 @@
     "phone": "064-793-0707",
     "homepage": "http://tameuscc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25070444"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25070444",
+    "courseType": "회원제"
   },
   {
     "id": "X-e38b82",
@@ -4283,7 +4638,8 @@
     "phone": "031-958-8900",
     "homepage": "http://www.tigercc.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/27138022"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/27138022",
+    "courseType": "대중제"
   },
   {
     "id": "A-325",
@@ -4295,7 +4651,8 @@
     "phone": "1877-6001",
     "homepage": "https://www.taekwangcc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25070441"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25070441",
+    "courseType": "혼합"
   },
   {
     "id": "X-47526f",
@@ -4307,7 +4664,8 @@
     "phone": "02-970-7320",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8109540"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8109540",
+    "courseType": "체력단련장"
   },
   {
     "id": "F-109",
@@ -4319,7 +4677,8 @@
     "phone": "063-532-7200",
     "homepage": "https://www.taeincc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1221117425"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1221117425",
+    "courseType": "대중제"
   },
   {
     "id": "G-204",
@@ -4331,7 +4690,8 @@
     "phone": "064-793-1000",
     "homepage": "http://www.teddyvalley.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/27455156"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/27455156",
+    "courseType": "회원제"
   },
   {
     "id": "E-101",
@@ -4343,7 +4703,8 @@
     "phone": "055-370-1300",
     "homepage": "http://www.tongdocc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25070425"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25070425",
+    "courseType": "회원제"
   },
   {
     "id": "E-308",
@@ -4355,7 +4716,8 @@
     "phone": "055-640-5000",
     "homepage": "https://www.dongwonresort.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1493127856"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1493127856",
+    "courseType": "대중제"
   },
   {
     "id": "X-0fc987",
@@ -4367,7 +4729,8 @@
     "phone": "031-887-7900",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25772471"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25772471",
+    "courseType": "회원제"
   },
   {
     "id": "T-CC",
@@ -4379,7 +4742,8 @@
     "phone": "031-869-7777",
     "homepage": "https://www.teecloud.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/21382792"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/21382792",
+    "courseType": "회원제"
   },
   {
     "id": "X-a5e22b",
@@ -4391,7 +4755,8 @@
     "phone": "054-833-6200",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/9474495"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/9474495",
+    "courseType": "대중제"
   },
   {
     "id": "X-1b5027",
@@ -4403,7 +4768,8 @@
     "phone": "054-971-9900",
     "homepage": "https://www.palmyhillscc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8572021"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8572021",
+    "courseType": "회원제"
   },
   {
     "id": "X-930921",
@@ -4415,7 +4781,8 @@
     "phone": "1577-6399",
     "homepage": "https://www.pineridge.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/24050819"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/24050819",
+    "courseType": "대중제"
   },
   {
     "id": "C-103",
@@ -4427,7 +4794,8 @@
     "phone": "033-573-0874",
     "homepage": "http://www.tyleisure.co.kr/mobile_pinevalley.asp",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/9523495"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/9523495",
+    "courseType": "대중제"
   },
   {
     "id": "X-0b4429",
@@ -4439,7 +4807,8 @@
     "phone": "041-350-0000",
     "homepage": "https://www.pinestonecc.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/10890285"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/10890285",
+    "courseType": "대중제"
   },
   {
     "id": "A-304",
@@ -4451,7 +4820,8 @@
     "phone": "031-672-0071",
     "homepage": "https://www.tyleisure.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8135074"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8135074",
+    "courseType": "대중제"
   },
   {
     "id": "F-211-b99f31",
@@ -4463,7 +4833,8 @@
     "phone": "061-750-9000",
     "homepage": "http://www.bosungleisure.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/84783369"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/84783369",
+    "courseType": "대중제"
   },
   {
     "id": "A-401",
@@ -4475,7 +4846,8 @@
     "phone": "031-959-9999",
     "homepage": "https://www.onetheclub.com/paju/main",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25070559"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25070559",
+    "courseType": "대중제"
   },
   {
     "id": "C-104",
@@ -4487,7 +4859,8 @@
     "phone": "033-744-4000",
     "homepage": "http://parkvalley.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/17153807"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/17153807",
+    "courseType": "대중제"
   },
   {
     "id": "X-f4c3af",
@@ -4499,7 +4872,8 @@
     "phone": "053-982-8080",
     "homepage": "https://www.palgong-cc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8119527"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8119527",
+    "courseType": "회원제"
   },
   {
     "id": "A-114",
@@ -4511,7 +4885,8 @@
     "phone": "031-887-7000",
     "homepage": "http://www.ferrumclub.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25772483"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25772483",
+    "courseType": "대중제"
   },
   {
     "id": "X-1895bd",
@@ -4523,7 +4898,8 @@
     "phone": "1577-0755",
     "homepage": "https://phoenixhnr.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25021677"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25021677",
+    "courseType": "혼합"
   },
   {
     "id": "F-214",
@@ -4535,7 +4911,8 @@
     "phone": "061-740-8000",
     "homepage": "https://www.fourizon.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25070529"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25070529",
+    "courseType": "회원제"
   },
   {
     "id": "X-ea401a",
@@ -4547,7 +4924,8 @@
     "phone": "031-530-8000",
     "homepage": "http://www.foresthill.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25070390"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25070390",
+    "courseType": "대중제"
   },
   {
     "id": "F-103",
@@ -4559,7 +4937,8 @@
     "phone": "063-720-7777",
     "homepage": "https://www.fourseven.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1484343292"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1484343292",
+    "courseType": "대중제"
   },
   {
     "id": "포웰",
@@ -4571,7 +4950,8 @@
     "phone": "031-612-6000",
     "homepage": "http://as.4wellcc.com/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1007570287"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1007570287",
+    "courseType": "대중제"
   },
   {
     "id": "A-414",
@@ -4583,7 +4963,8 @@
     "phone": "031-850-3000",
     "homepage": "https://www.purunsol.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/2129728011"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/2129728011",
+    "courseType": "대중제"
   },
   {
     "id": "X-f1f7b9",
@@ -4595,7 +4976,8 @@
     "phone": "031-538-7000",
     "homepage": "https://www.fortunehills.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/10023479"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/10023479",
+    "courseType": "대중제"
   },
   {
     "id": "P-CC",
@@ -4607,7 +4989,8 @@
     "phone": "031-589-2000",
     "homepage": "https://pristinevalley.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8648538"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8648538",
+    "courseType": "회원제"
   },
   {
     "id": "B-206",
@@ -4619,7 +5002,8 @@
     "phone": "041-851-6300",
     "homepage": "http://www.princessgc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25070316"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25070316",
+    "courseType": "대중제"
   },
   {
     "id": "B-207",
@@ -4631,7 +5015,8 @@
     "phone": "041-353-3000",
     "homepage": "http://www.flamingocc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1404551021"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1404551021",
+    "courseType": "대중제"
   },
   {
     "id": "B-203-103ffb",
@@ -4643,7 +5028,8 @@
     "phone": "033-630-5511",
     "homepage": "http://www.plazacc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/7939479"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/7939479",
+    "courseType": "회원제"
   },
   {
     "id": "X-cb56c0",
@@ -4655,7 +5041,8 @@
     "phone": "064-727-9000",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/26040171"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/26040171",
+    "courseType": "대중제"
   },
   {
     "id": "A-309",
@@ -4667,7 +5054,8 @@
     "phone": "031-323-3311",
     "homepage": "http://www.plazacc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/27303300"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/27303300",
+    "courseType": "회원제"
   },
   {
     "id": "X-e51b27",
@@ -4679,7 +5067,8 @@
     "phone": "064-792-8000",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/12501790"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/12501790",
+    "courseType": "혼합"
   },
   {
     "id": "P-GC",
@@ -4691,7 +5080,8 @@
     "phone": "031-539-8900",
     "homepage": "http://www.philosgc.com/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/17153775"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/17153775",
+    "courseType": "대중제"
   },
   {
     "id": "X-ae826b",
@@ -4703,7 +5093,8 @@
     "phone": "1588-7789",
     "homepage": "http://www.high1.com/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8583874"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8583874",
+    "courseType": "대중제"
   },
   {
     "id": "A-402-6de687",
@@ -4715,7 +5106,8 @@
     "phone": "031-528-7001",
     "homepage": "http://www.kwangneungcc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8184907"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8184907",
+    "courseType": "혼합"
   },
   {
     "id": "X-06b092",
@@ -4727,7 +5119,8 @@
     "phone": "1666-1619",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/528053732"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/528053732",
+    "courseType": "대중제"
   },
   {
     "id": "A-319",
@@ -4739,7 +5132,8 @@
     "phone": "031-336-8350",
     "homepage": "http://www.hanlimgolf.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1812042126"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1812042126",
+    "courseType": "대중제"
   },
   {
     "id": "D-101",
@@ -4751,7 +5145,8 @@
     "phone": "054-650-7000",
     "homepage": "",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25046258"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25046258",
+    "courseType": "대중제"
   },
   {
     "id": "A-308",
@@ -4763,7 +5158,8 @@
     "phone": "031-284-3831",
     "homepage": "https://www.hansung-cc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/16532471"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/16532471",
+    "courseType": "회원제"
   },
   {
     "id": "H-CC-307560",
@@ -4775,7 +5171,8 @@
     "phone": "031-930-9100",
     "homepage": "http://www.hanyangcc.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/26600527"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/26600527",
+    "courseType": "회원제"
   },
   {
     "id": "A-314",
@@ -4787,7 +5184,8 @@
     "phone": "031-379-8111",
     "homepage": "https://www.hanwoncc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/17110811"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/17110811",
+    "courseType": "회원제"
   },
   {
     "id": "X-33184d",
@@ -4799,7 +5197,8 @@
     "phone": "033-452-5700",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/16625859"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/16625859",
+    "courseType": "대중제"
   },
   {
     "id": "F-206",
@@ -4811,7 +5210,8 @@
     "phone": "061-320-7800",
     "homepage": "http://www.hpelichecc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/721386920"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/721386920",
+    "courseType": "대중제"
   },
   {
     "id": "F-207",
@@ -4823,7 +5223,8 @@
     "phone": "061-530-7700",
     "homepage": "https://www.pinebeachcc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/24170505"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/24170505",
+    "courseType": "대중제"
   },
   {
     "id": "D-107",
@@ -4835,7 +5236,8 @@
     "phone": "053-819-6100",
     "homepage": "https://www.interburgocc.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1902188886"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1902188886",
+    "courseType": "회원제"
   },
   {
     "id": "X-9b662f",
@@ -4847,7 +5249,8 @@
     "phone": "031-329-8100",
     "homepage": "http://www.haesoliacc.co.kr/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/17039371"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/17039371",
+    "courseType": "대중제"
   },
   {
     "id": "X-38eaea",
@@ -4859,7 +5262,8 @@
     "phone": "031-887-9900",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/244571864"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/244571864",
+    "courseType": "회원제"
   },
   {
     "id": "E-209",
@@ -4871,7 +5275,8 @@
     "phone": "051-726-8000",
     "homepage": "http://www.haeundaecc.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8617158"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8617158",
+    "courseType": "회원제"
   },
   {
     "id": "E-206",
@@ -4883,7 +5288,8 @@
     "phone": "051-726-0707",
     "homepage": "http://www.haeundaebeachcc.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/23699473"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/23699473",
+    "courseType": "회원제"
   },
   {
     "id": "F-221",
@@ -4895,7 +5301,8 @@
     "phone": "061-330-5000",
     "homepage": "https://www.happinesscc.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/21510303"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/21510303",
+    "courseType": "혼합"
   },
   {
     "id": "H-CC-24e697",
@@ -4907,7 +5314,8 @@
     "phone": "031-329-7200",
     "homepage": "http://www.hwasancc.com/",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/27581519"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/27581519",
+    "courseType": "회원제"
   },
   {
     "id": "X-370e28",
@@ -4919,7 +5327,8 @@
     "phone": "031-371-0100",
     "homepage": "https://www.sangnokresort.co.kr/main.do?skskType=hc",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/12435001"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/12435001",
+    "courseType": "대중제"
   },
   {
     "id": "F-210",
@@ -4931,7 +5340,8 @@
     "phone": "061-373-5511",
     "homepage": "http://www.elichecc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/27320176"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/27320176",
+    "courseType": "대중제"
   },
   {
     "id": "X-b7f3aa",
@@ -4943,7 +5353,8 @@
     "phone": "061-373-9955",
     "homepage": "http://www.hwasuncc.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/10996579"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/10996579",
+    "courseType": "회원제"
   },
   {
     "id": "C-212",
@@ -4955,7 +5366,8 @@
     "phone": "070-8121-0100",
     "homepage": "http://www.whistlingrockcc.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/14731408"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/14731408",
+    "courseType": "회원제"
   },
   {
     "id": "X-7724a0",
@@ -4967,7 +5379,8 @@
     "phone": "043-539-7900",
     "homepage": "https://www.hiddenvalley.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/21286333"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/21286333",
+    "courseType": "대중제"
   },
   {
     "id": "H-CC-a5b1d2",
@@ -4978,7 +5391,8 @@
     "holes": 27,
     "phone": "",
     "homepage": "http://www.hildesheimcc.kr/",
-    "plkPartner": false
+    "plkPartner": false,
+    "courseType": "대중제"
   },
   {
     "id": "C-214",
@@ -4990,7 +5404,8 @@
     "phone": "033-439-3300",
     "homepage": "https://www.hilldeloci.co.kr/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/13315215"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/13315215",
+    "courseType": "대중제"
   },
   {
     "id": "A-406",
@@ -5002,7 +5417,8 @@
     "phone": "1899-5800",
     "homepage": "https://pocheon.hillmaru.com/",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1641460654"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1641460654",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6270000-302012026000001",
@@ -5014,7 +5430,8 @@
     "phone": "054-915-1000",
     "homepage": "",
     "plkPartner": true,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1694214165"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1694214165",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6470000-302012026000001",
@@ -5026,7 +5443,8 @@
     "phone": "054-920-1111",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1025017360"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1025017360",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6440000-302012025000001",
@@ -5037,7 +5455,8 @@
     "holes": 9,
     "phone": "",
     "homepage": "",
-    "plkPartner": false
+    "plkPartner": false,
+    "courseType": "대중제"
   },
   {
     "id": "KR-6430000-302012024000002",
@@ -5049,7 +5468,8 @@
     "phone": "043-750-4000",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/751199763"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/751199763",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6440000-302012024000001",
@@ -5061,7 +5481,8 @@
     "phone": "041-856-7100",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25772502"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25772502",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6130000-302012023000001",
@@ -5073,7 +5494,8 @@
     "phone": "1800-9399",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25771017"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25771017",
+    "courseType": "대중제"
   },
   {
     "id": "KR-5875000-CDFH2302012023000001",
@@ -5096,7 +5518,8 @@
     "phone": "054-380-9200",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1021996500"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1021996500",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6470000-302012022000001",
@@ -5108,7 +5531,8 @@
     "phone": "054-970-3700",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/753509897"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/753509897",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6280000-302012021000002",
@@ -5131,7 +5555,8 @@
     "phone": "054-970-9700",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1221252939"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1221252939",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6540000-302012020000001",
@@ -5153,7 +5578,8 @@
     "holes": 9,
     "phone": "041-934-0100",
     "homepage": "",
-    "plkPartner": false
+    "plkPartner": false,
+    "courseType": "대중제"
   },
   {
     "id": "KR-5845000-CDFH2302012019000001",
@@ -5175,7 +5601,8 @@
     "holes": 18,
     "phone": "",
     "homepage": "",
-    "plkPartner": false
+    "plkPartner": false,
+    "courseType": "대중제"
   },
   {
     "id": "KR-5570000-CDFH2302012019000001",
@@ -5187,7 +5614,8 @@
     "phone": "1566-0162",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1965155405"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1965155405",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6470000-302012019000004",
@@ -5198,7 +5626,8 @@
     "holes": 9,
     "phone": "054-950-5300",
     "homepage": "",
-    "plkPartner": false
+    "plkPartner": false,
+    "courseType": "대중제"
   },
   {
     "id": "KR-6540000-302012018000003",
@@ -5210,7 +5639,8 @@
     "phone": "063-547-1553",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/17112641"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/17112641",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6130000-302012018000001",
@@ -5222,7 +5652,8 @@
     "phone": "061-382-7200",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/850061315"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/850061315",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6430000-302012017000002",
@@ -5234,7 +5665,8 @@
     "phone": "043-841-6000",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1128341865"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1128341865",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6480000-302012017000002",
@@ -5246,7 +5678,8 @@
     "phone": "055-350-3300",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/27288686"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/27288686",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6530000-302012017000001",
@@ -5258,7 +5691,8 @@
     "phone": "033-732-8800",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/847909772"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/847909772",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6130000-302012016000001",
@@ -5281,7 +5715,8 @@
     "phone": "1644-8053",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/973735618"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/973735618",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6540000-302012015000001",
@@ -5293,7 +5728,8 @@
     "phone": "063-548-3650",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/27300538"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/27300538",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6130000-302012015000001",
@@ -5305,7 +5741,8 @@
     "phone": "061-322-0000",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/10719846"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/10719846",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6130000-302012014000003",
@@ -5317,7 +5754,8 @@
     "phone": "061-852-2200",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/19087297"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/19087297",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6470000-302012014000003",
@@ -5329,7 +5767,8 @@
     "phone": "054-955-7575",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/27339611"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/27339611",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6430000-302012014000001",
@@ -5352,7 +5791,8 @@
     "phone": "033-378-7514",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/26953431"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/26953431",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6470000-302012014000002",
@@ -5364,7 +5804,8 @@
     "phone": "054-3336-7200",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25070367"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25070367",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6470000-302012013000001",
@@ -5376,7 +5817,8 @@
     "phone": "054-821-9191",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1803760542"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1803760542",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6430000-302012012000005",
@@ -5399,7 +5841,8 @@
     "phone": "055-958-3300",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/17598332"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/17598332",
+    "courseType": "대중제"
   },
   {
     "id": "KR-5700000-CDFH2302012012000001",
@@ -5411,7 +5854,8 @@
     "phone": "031-887-5300",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/18203517"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/18203517",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6530000-302012011000037",
@@ -5423,7 +5867,8 @@
     "phone": "",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/18203649"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/18203649",
+    "courseType": "비회원제"
   },
   {
     "id": "KR-6440000-302012011000002",
@@ -5435,7 +5880,8 @@
     "phone": "041-350-0900",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/13050902"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/13050902",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6270000-302012011000001",
@@ -5446,7 +5892,8 @@
     "holes": 9,
     "phone": "",
     "homepage": "",
-    "plkPartner": false
+    "plkPartner": false,
+    "courseType": "대중제"
   },
   {
     "id": "KR-6480000-302012011000004",
@@ -5457,7 +5904,8 @@
     "holes": 18,
     "phone": "",
     "homepage": "",
-    "plkPartner": false
+    "plkPartner": false,
+    "courseType": "대중제"
   },
   {
     "id": "KR-6130000-302012011000006",
@@ -5469,7 +5917,8 @@
     "phone": "061-337-5700",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8253265"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8253265",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6130000-302012011000003",
@@ -5481,7 +5930,8 @@
     "phone": "061-817-0707",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25772506"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25772506",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6440000-302012011000001",
@@ -5493,7 +5943,8 @@
     "phone": "041-939-3700",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1707298397"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1707298397",
+    "courseType": "대중제"
   },
   {
     "id": "KR-4681000-CDFH2302012011000002",
@@ -5516,7 +5967,8 @@
     "phone": "063-263-3555",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1316098919"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1316098919",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6540000-302012010000003",
@@ -5528,7 +5980,8 @@
     "phone": "063-546-0281",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/10570543"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/10570543",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6470000-302012010000006",
@@ -5540,7 +5993,8 @@
     "phone": "054-843-0000",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1817446760"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1817446760",
+    "courseType": "회원제"
   },
   {
     "id": "KR-6440000-302012010000004",
@@ -5552,7 +6006,8 @@
     "phone": "041-736-2580",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/11984379"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/11984379",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6130000-302012010000003",
@@ -5564,7 +6019,8 @@
     "phone": "061-363-9700",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8016960"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8016960",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6480000-302012010000004",
@@ -5576,7 +6032,8 @@
     "phone": "1666-0072",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/7983453"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/7983453",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6530000-302012010000005",
@@ -5588,7 +6045,8 @@
     "phone": "033-769-8280",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25772536"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25772536",
+    "courseType": "비회원제"
   },
   {
     "id": "KR-6130000-302012010000005",
@@ -5600,7 +6058,8 @@
     "phone": "062-672-7400",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/18215605"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/18215605",
+    "courseType": "대중제"
   },
   {
     "id": "KR-3990000-CDFH2302012009000001",
@@ -5612,7 +6071,8 @@
     "phone": "031-529-6060",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/21324356"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/21324356",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6280000-302012009000003",
@@ -5624,7 +6084,8 @@
     "phone": "032-833-0500",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25070237"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25070237",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6430000-302012009000004",
@@ -5636,7 +6097,8 @@
     "phone": "043-210-1900",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/12411550"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/12411550",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6470000-302012009000003",
@@ -5648,7 +6110,8 @@
     "phone": "054-380-0000",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/9837446"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/9837446",
+    "courseType": "대중제"
   },
   {
     "id": "KR-4060000-CDFH2302012009000001",
@@ -5660,7 +6123,8 @@
     "phone": "031-950-7700",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/13140502"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/13140502",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6470000-302012009000002",
@@ -5672,7 +6136,8 @@
     "phone": "054-760-0700",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/9889021"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/9889021",
+    "courseType": "대중제"
   },
   {
     "id": "KR-5530000-CDFH2302012009000001",
@@ -5684,7 +6149,8 @@
     "phone": "031-831-0900",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/7856068"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/7856068",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6260000-302012009000001",
@@ -5696,7 +6162,8 @@
     "phone": "051-712-3900",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1650963235"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1650963235",
+    "courseType": "대중제"
   },
   {
     "id": "KR-4070000-CDFH2302012008000003",
@@ -5708,7 +6175,8 @@
     "phone": "031-645-6100",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/10302684"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/10302684",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6260000-302012008000003",
@@ -5720,7 +6188,8 @@
     "phone": "051-941-7791",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/11218347"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/11218347",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6480000-302012008000008",
@@ -5743,7 +6212,8 @@
     "phone": "031-369-8921",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25070560"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25070560",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6500000-302012008000028",
@@ -5755,7 +6225,8 @@
     "phone": "064-754-5678",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25036497"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25036497",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6470000-302012008000067",
@@ -5767,7 +6238,8 @@
     "phone": "054-956-7575",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/678868000"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/678868000",
+    "courseType": "대중제"
   },
   {
     "id": "KR-4060000-CDFH2302012008000001",
@@ -5779,7 +6251,8 @@
     "phone": "031-8071-0808",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25772546"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25772546",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6470000-302012008000043",
@@ -5791,7 +6264,8 @@
     "phone": "054-740-0800",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8466965"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8466965",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6470000-302012008000041",
@@ -5803,7 +6277,8 @@
     "phone": "054-746-7900",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8104189"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8104189",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6430000-302012008000002",
@@ -5815,7 +6290,8 @@
     "phone": "043-229-1000",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25070339"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25070339",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6470000-302012008000037",
@@ -5838,7 +6314,8 @@
     "phone": "054-777-3333",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/7947659"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/7947659",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6530000-302012007000024",
@@ -5850,7 +6327,8 @@
     "phone": "033-344-5308",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8975270"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8975270",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6530000-302012007000018",
@@ -5862,7 +6340,8 @@
     "phone": "033-633-0003",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/7848954"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/7848954",
+    "courseType": "대중제"
   },
   {
     "id": "KR-6480000-302012007000001",
@@ -5885,7 +6364,8 @@
     "phone": "042-865-3000",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25679220"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25679220",
+    "courseType": "대중제"
   },
   {
     "id": "KR-4771000-CDFH2302012003000001",
@@ -5896,7 +6376,8 @@
     "holes": 6,
     "phone": "063-652-4828",
     "homepage": "",
-    "plkPartner": false
+    "plkPartner": false,
+    "courseType": "대중제"
   },
   {
     "id": "KR-5530000-CDFH2302011996000001",
@@ -5908,7 +6389,8 @@
     "phone": "031-352-7150",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/9778512"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/9778512",
+    "courseType": "대중제"
   },
   {
     "id": "KR-3940000-CDFH2302011991000001",
@@ -5920,7 +6402,8 @@
     "phone": "02-359-0123",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1888587060"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1888587060",
+    "courseType": "대중제"
   },
   {
     "id": "KR-3940000-CDFH2302011990000001",
@@ -5932,7 +6415,8 @@
     "phone": "031-962-0101",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/7826755"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/7826755",
+    "courseType": "대중제"
   },
   {
     "id": "KK-25772512",
@@ -5944,7 +6428,8 @@
     "phone": "063-652-0009",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25772512"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25772512",
+    "courseType": "대중제"
   },
   {
     "id": "KK-1985588162",
@@ -5956,7 +6441,8 @@
     "phone": "062-616-5870",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1985588162"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1985588162",
+    "courseType": "대중제"
   },
   {
     "id": "KK-207859089",
@@ -5968,7 +6454,8 @@
     "phone": "055-940-7979",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/207859089"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/207859089",
+    "courseType": "대중제"
   },
   {
     "id": "KK-1046050715",
@@ -5992,7 +6479,8 @@
     "phone": "",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/14884732"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/14884732",
+    "courseType": "체력단련장"
   },
   {
     "id": "KK-1761257963",
@@ -6052,7 +6540,8 @@
     "phone": "054-781-0000",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/879072287"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/879072287",
+    "courseType": "대중제"
   },
   {
     "id": "KK-2022751419",
@@ -6064,7 +6553,8 @@
     "phone": "",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/2022751419"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/2022751419",
+    "courseType": "체력단련장"
   },
   {
     "id": "KK-26103198",
@@ -6100,7 +6590,8 @@
     "phone": "032-933-1010",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1209524682"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1209524682",
+    "courseType": "대중제"
   },
   {
     "id": "KK-17217119",
@@ -6136,7 +6627,8 @@
     "phone": "032-560-1700",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25574283"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25574283",
+    "courseType": "대중제"
   },
   {
     "id": "KK-1974252037",
@@ -6160,7 +6652,8 @@
     "phone": "061-380-8800",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/12845976"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/12845976",
+    "courseType": "대중제"
   },
   {
     "id": "KK-711710126",
@@ -6172,7 +6665,8 @@
     "phone": "031-669-2922",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/711710126"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/711710126",
+    "courseType": "체력단련장"
   },
   {
     "id": "KK-17785502",
@@ -6196,7 +6690,8 @@
     "phone": "042-550-6843",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8182042"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8182042",
+    "courseType": "체력단련장"
   },
   {
     "id": "KK-1823730136",
@@ -6208,7 +6703,8 @@
     "phone": "043-214-4016",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1823730136"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1823730136",
+    "courseType": "체력단련장"
   },
   {
     "id": "KK-1030669336",
@@ -6232,7 +6728,8 @@
     "phone": "062-940-4972",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25772477"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25772477",
+    "courseType": "체력단련장"
   },
   {
     "id": "KK-467082241",
@@ -6256,7 +6753,8 @@
     "phone": "033-747-4139",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/901077498"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/901077498",
+    "courseType": "체력단련장"
   },
   {
     "id": "KK-25772510",
@@ -6268,7 +6766,8 @@
     "phone": "051-973-3085",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25772510"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25772510",
+    "courseType": "체력단련장"
   },
   {
     "id": "KK-533668998",
@@ -6280,7 +6779,8 @@
     "phone": "",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/533668998"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/533668998",
+    "courseType": "체력단련장"
   },
   {
     "id": "KK-20031590",
@@ -6292,7 +6792,8 @@
     "phone": "043-745-1702",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/20031590"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/20031590",
+    "courseType": "체력단련장"
   },
   {
     "id": "KK-11345710",
@@ -6316,7 +6817,8 @@
     "phone": "061-350-2532",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25052746"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25052746",
+    "courseType": "체력단련장"
   },
   {
     "id": "KK-24613421",
@@ -6328,7 +6830,8 @@
     "phone": "031-683-4664",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/24613421"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/24613421",
+    "courseType": "체력단련장"
   },
   {
     "id": "KK-8258599",
@@ -6340,7 +6843,8 @@
     "phone": "031-293-5510",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8258599"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8258599",
+    "courseType": "체력단련장"
   },
   {
     "id": "KK-1495667096",
@@ -6352,7 +6856,8 @@
     "phone": "041-732-2302",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1495667096"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1495667096",
+    "courseType": "체력단련장"
   },
   {
     "id": "KK-25148054",
@@ -6364,7 +6869,8 @@
     "phone": "041-730-6802",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25148054"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25148054",
+    "courseType": "체력단련장"
   },
   {
     "id": "KK-27357194",
@@ -6376,7 +6882,8 @@
     "phone": "055-585-0760",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/27357194"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/27357194",
+    "courseType": "체력단련장"
   },
   {
     "id": "KK-22254135",
@@ -6388,7 +6895,8 @@
     "phone": "055-570-2888",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/22254135"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/22254135",
+    "courseType": "대중제"
   },
   {
     "id": "KK-13123143",
@@ -6412,7 +6920,8 @@
     "phone": "055-549-4371",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25619274"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25619274",
+    "courseType": "체력단련장"
   },
   {
     "id": "KK-419737770",
@@ -6436,7 +6945,8 @@
     "phone": "054-299-2601",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1761484147"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1761484147",
+    "courseType": "체력단련장"
   },
   {
     "id": "KK-18203593",
@@ -6460,7 +6970,8 @@
     "phone": "063-239-2997",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/11470613"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/11470613",
+    "courseType": "대중제"
   },
   {
     "id": "KK-268893427",
@@ -6472,7 +6983,8 @@
     "phone": "042-868-6500",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/268893427"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/268893427",
+    "courseType": "체력단련장"
   },
   {
     "id": "KK-8227831",
@@ -6496,7 +7008,8 @@
     "phone": "031-229-9300",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8196722"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8196722",
+    "courseType": "체력단련장"
   },
   {
     "id": "KK-14974377",
@@ -6508,7 +7021,8 @@
     "phone": "031-8011-9036",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/14974377"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/14974377",
+    "courseType": "체력단련장"
   },
   {
     "id": "KK-282902080",
@@ -6520,7 +7034,8 @@
     "phone": "031-632-3700",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/282902080"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/282902080",
+    "courseType": "체력단련장"
   },
   {
     "id": "KK-734914182",
@@ -6532,7 +7047,8 @@
     "phone": "031-887-8444",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/734914182"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/734914182",
+    "courseType": "체력단련장"
   },
   {
     "id": "KK-25969548",
@@ -6544,7 +7060,8 @@
     "phone": "",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25969548"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25969548",
+    "courseType": "체력단련장"
   },
   {
     "id": "KK-17408895",
@@ -6568,7 +7085,8 @@
     "phone": "031-331-7230",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/8432799"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/8432799",
+    "courseType": "체력단련장"
   },
   {
     "id": "KK-24483652",
@@ -6580,7 +7098,8 @@
     "phone": "041-689-4082",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/24483652"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/24483652",
+    "courseType": "체력단련장"
   },
   {
     "id": "KK-18385289",
@@ -6592,7 +7111,8 @@
     "phone": "043-642-9474",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/18385289"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/18385289",
+    "courseType": "대중제"
   },
   {
     "id": "KK-25772511",
@@ -6604,7 +7124,8 @@
     "phone": "033-645-8252",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25772511"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25772511",
+    "courseType": "체력단련장"
   },
   {
     "id": "KK-1096289054",
@@ -6616,7 +7137,8 @@
     "phone": "033-539-6764",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1096289054"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1096289054",
+    "courseType": "체력단련장"
   },
   {
     "id": "KK-18203447",
@@ -6628,7 +7150,8 @@
     "phone": "",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/18203447"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/18203447",
+    "courseType": "체력단련장"
   },
   {
     "id": "KK-16751219",
@@ -6676,7 +7199,8 @@
     "phone": "031-220-4585",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/14714127"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/14714127",
+    "courseType": "체력단련장"
   },
   {
     "id": "KK-9106613",
@@ -6700,7 +7224,8 @@
     "phone": "031-888-3128",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/535021021"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/535021021",
+    "courseType": "체력단련장"
   },
   {
     "id": "KK-25772489",
@@ -6712,7 +7237,8 @@
     "phone": "031-720-4081",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25772489"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25772489",
+    "courseType": "체력단련장"
   },
   {
     "id": "KK-1965577218",
@@ -6736,7 +7262,8 @@
     "phone": "063-711-5555",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/25070355"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/25070355",
+    "courseType": "대중제"
   },
   {
     "id": "KK-10001405",
@@ -6748,7 +7275,8 @@
     "phone": "043-533-6666",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/10001405"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/10001405",
+    "courseType": "회원제"
   },
   {
     "id": "KK-229961815",
@@ -6760,7 +7288,8 @@
     "phone": "1811-0770",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/229961815"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/229961815",
+    "courseType": "대중제"
   },
   {
     "id": "KK-1699973887",
@@ -6772,7 +7301,8 @@
     "phone": "043-298-4825",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1699973887"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1699973887",
+    "courseType": "체력단련장"
   },
   {
     "id": "KK-1516867273",
@@ -6784,7 +7314,8 @@
     "phone": "041-536-7320",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/1516867273"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/1516867273",
+    "courseType": "체력단련장"
   },
   {
     "id": "KK-8445360",
@@ -6832,6 +7363,7 @@
     "phone": "",
     "homepage": "",
     "plkPartner": false,
-    "kakaoPlaceUrl": "https://place.map.kakao.com/331012413"
+    "kakaoPlaceUrl": "https://place.map.kakao.com/331012413",
+    "courseType": "체력단련장"
   }
 ]

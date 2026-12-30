@@ -14,8 +14,8 @@ const base = readJson<GolfCourse[]>('data/golf-courses.json');
 const corrections: Corrections = { ...EMPTY_CORRECTIONS, ...readJson<Partial<Corrections>>('data/corrections.json') };
 
 // PLK 제휴 정보(plkPartner·partnerNote)는 넘기지 않는다.
-const courses = applyCorrections(base, corrections).map(({ id, name, address, lat, lng, holes, phone, homepage, kakaoPlaceUrl }) =>
-  ({ id, name, address, lat, lng, holes, phone, homepage, kakaoPlaceUrl: kakaoPlaceUrl ?? '' }));
+const courses = applyCorrections(base, corrections).map(({ id, name, address, lat, lng, holes, courseType, phone, homepage, kakaoPlaceUrl }) =>
+  ({ id, name, address, lat, lng, holes, courseType: courseType ?? '', phone, homepage, kakaoPlaceUrl: kakaoPlaceUrl ?? '' }));
 
 const today = new Date().toISOString().slice(0, 10);
 const count = (test: (course: (typeof courses)[number]) => boolean) => courses.filter(test).length;
@@ -33,6 +33,7 @@ plk-golfmap 프로젝트(골프장 지도)에서 정리한 데이터를 PLK 제�
 | address | string | 도로명 주소(없으면 지번) |
 | lat, lng | number | 위도·경도 (WGS84, 카카오맵·구글맵 좌표와 같음) |
 | holes | number \\| null | 홀 수. 확인하지 못한 곳은 null (${count((c) => c.holes != null)}곳 있음) |
+| courseType | string | 운영 형태: 회원제, 대중제, 비회원제, 혼합(회원제와 대중제 코스가 함께 있음), 체력단련장(군·경 시설). 확인하지 못한 곳은 "" (${count((c) => !c.courseType)}곳) |
 | phone | string | 대표 전화. 없으면 "" (${count((c) => !c.phone)}곳) |
 | homepage | string | 홈페이지 URL. 없으면 "" |
 | kakaoPlaceUrl | string | 카카오맵 장소 페이지. 없으면 "" (${count((c) => !c.kakaoPlaceUrl)}곳) |
