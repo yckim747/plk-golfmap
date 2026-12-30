@@ -11,6 +11,7 @@ import { distanceKm, isGolfCourse, matchPlace, nameSimilarity, normalizeName, ty
 import { mergeCourse, toPublicCourse, validateCourses, type BuildCourse } from './lib/merge';
 import { applyPlkList, describePlkResult, parsePlkList, PLK_LIST_FILE } from './lib/plk';
 import { applyHoles, describeHolesResult, HOLES_FILE, parseHoles } from './lib/holes';
+import { GUIDE_CSV } from './lib/guide';
 import { applyCourseTypes, COURSE_TYPES_FILE, describeCourseTypes, parseCourseTypes } from './lib/courseTypes';
 import type { ReviewData, ReviewItem } from '../lib/review';
 
@@ -33,7 +34,7 @@ function pickByName(name: string, places: KakaoPlace[]): KakaoPlace | null {
 function findInputFile(): string {
   if (process.argv[2]) return path.resolve(root, process.argv[2]);
   const candidates = existsSync(sourceDir) ? readdirSync(sourceDir)
-    .filter((file) => file.toLowerCase().endsWith('.csv') && !file.includes('template') && file !== 'overrides.csv' && file !== path.basename(PLK_LIST_FILE) && file !== path.basename(HOLES_FILE) && file !== path.basename(COURSE_TYPES_FILE))
+    .filter((file) => file.toLowerCase().endsWith('.csv') && !file.includes('template') && file !== 'overrides.csv' && file !== path.basename(PLK_LIST_FILE) && file !== path.basename(HOLES_FILE) && file !== path.basename(COURSE_TYPES_FILE) && !GUIDE_CSV.test(file))
     .map((file) => path.join(sourceDir, file))
     .sort((a, b) => statSync(b).mtimeMs - statSync(a).mtimeMs) : [];
   if (!candidates.length) throw new Error('data/source/에 골프장 CSV가 없습니다. 운영팀 골프장 마스터 CSV를 그대로 넣거나 템플릿(plk-golf-courses.template.csv) 형식으로 작성하세요.');
