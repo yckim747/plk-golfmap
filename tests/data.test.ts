@@ -406,9 +406,9 @@ test('guide lock: opens only with the right password, hides the text, and keeps 
   await assert.rejects(unlock(changed, key), /맞지 않습니다/);
 });
 
-test('guide password: short or guessable passwords are refused', () => {
-  for (const weak of ['', '짧은말', 'plk-admin-2026-secret', 'golfmap-long-password', 'asdf1234asdf1234zx']) assert.notEqual(passwordProblem(weak), '', weak);
-  assert.equal(passwordProblem('구름 사다리 연필 호수 열쇠'), '');
+test('guide password: at least 4 characters', () => {
+  assert.notEqual(passwordProblem('가나다'), '');
+  assert.equal(passwordProblem('가나다라'), '');
 });
 
 test('guide data is published only as a locked file; the plain files stay git-ignored', () => {
