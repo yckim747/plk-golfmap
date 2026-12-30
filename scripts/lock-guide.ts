@@ -7,15 +7,14 @@ import { deriveKey, lock, LOCK_FILE, passwordProblem, unlock, type LockedGuide }
 const target = `public/${LOCK_FILE}`;
 function ask(label: string): Promise<string> {
   const { stdin, stdout } = process;
-  if (!stdin.isTTY) throw new Error('터미널에서 직접 실행해 주세요. 비밀번호를 명령이나 파일로 넘기지 않습니다.');
   stdout.write(label);
-  stdin.setRawMode(true); stdin.setEncoding('utf8'); stdin.resume();
+  stdin.resume();
   return new Promise((resolve) => {
     let value = '';
     const onData = (chunk: string) => {
       for (const char of chunk) {
         if (char === '\u0003') { stdin.setRawMode(false); stdout.write('\n그만두었습니다. 바뀐 파일은 없습니다.\n'); process.exit(1); }
-        if (char === '\r' || char === '\n') { stdin.off('data', onData); stdin.setRawMode(false); stdin.pause(); stdout.write('\n'); resolve(value); return; }
+        if (char === '\r' || char === '\n') { stdin.off('data', onData); stdin.pause(); stdout.write('\n'); resolve(value); return; }
         if (char === '\u007f' || char === '\b') { if (value) { value = [...value].slice(0, -1).join(''); stdout.write('\b \b'); } }
         else if (char >= ' ') { value += char; stdout.write('•'); }
       }
@@ -25,6 +24,9 @@ function ask(label: string): Promise<string> {
 }
 
 async function main() {
+  if (!process.stdin.isTTY) throw new Error('터미널에서 직접 실행해 주세요. 비밀번호를 명령이나 파일로 넘기지 않습니다.');
+  // 안내를 띄우기 전부터 끝날 때까지 입력한 글자가 화면에 그대로 찍히지 않게 한다.
+  process.stdin.setRawMode(true); process.stdin.setEncoding('utf8');
   const text = JSON.stringify(parseGuide(readFileSync('data/source/guide.json', 'utf8')));
   console.log('\n관리자 비밀번호를 정합니다. 입력한 글자는 •로만 보입니다.\n- 14자 이상, 서로 다른 글자 8개 이상\n- PLK, golf, 골프, password, 1234, qwer는 쓸 수 없음\n- 그만두려면 Control+C\n');
   let password = '';
@@ -43,4 +45,4 @@ async function main() {
   console.log(`${target}을 만들었습니다. 같은 비밀번호로 열리는 것을 확인했습니다.`);
   if (previous && previous.salt !== locked.salt) console.log('비밀번호가 바뀌었습니다. 기억해 둔 기기에서도 새 비밀번호를 한 번 입력해야 합니다.');
 }
-main().catch((error: Error) => { console.error(error.message); process.exit(1); });
+main().catch((error: Error) => { console.error(error.message); process.exitCode = 1; }).finally(() => { if (process.stdin.isTTY) process.stdin.setRawMode(false); process.stdin.pause(); });
