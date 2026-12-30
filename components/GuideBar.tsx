@@ -2,16 +2,18 @@
 import { LockKeyhole } from 'lucide-react';
 import { codeOf, GUIDE_USAGES, monthLabel, USAGE_LABELS, usageOf, type Guide, type GuideCounts, type GuideEntry, type GuideFilter, type GuideUsage } from '@/lib/guide';
 import type { GolfCourse } from '@/lib/types';
-import { FilterRow, MultiChips } from './GolfCourseFilter';
+import { choice } from '@/lib/choice';
+import { ConditionChip, FilterRow, MultiChips, type Tell } from './GolfCourseFilter';
 import './guide.css';
 
 export const USAGE_LOOK: Record<GuideUsage, 'partner' | 'payback' | 'unlisted'> = { 제휴: 'partner', '페이백 전용': 'payback', '앱 미노출': 'unlisted' };
 
 // 지도 위쪽의 관리자 보기 스위치와 PLK 이용 방식 버튼. 비밀번호로 연 브라우저에서만 그려진다.
 // 지역·구분(회원제, 대중제)은 누구나 쓰는 기본 필터에 있으므로 여기에는 PLK 이용 방식만 둔다.
-export default function GuideBar({ guide, on, onToggle, onLock, filter, onFilter, counts }: { guide: Guide; on: boolean; onToggle: () => void; onLock: () => void; filter: GuideFilter; onFilter: (filter: GuideFilter) => void; counts: GuideCounts }) {
-  const partnerOnly = filter.usages.length === 1 && filter.usages[0] === '제휴';
-  const areas = [...new Set(Object.values(guide.courses).filter((entry) => usageOf(entry) === '제휴').map((entry) => entry.area))].filter((area) => counts.area[area] || filter.area === area);
+export default function GuideBar({ guide, on, onToggle, onLock, filter, onFilter, counts, tell }: { guide: Guide; on: boolean; onToggle: () => void; onLock: () => void; filter: GuideFilter; onFilter: (filter: GuideFilter) => void; counts: GuideCounts; tell: Tell }) {
+  const partnerOnly = filter.usages.only.length === 1 && filter.usages.only[0] === '제휴';
+  const area = filter.area.only[0] ?? (filter.area.not.length ? `-${filter.area.not[0]}` : '');
+  const areas = [...new Set(Object.values(guide.courses).filter((entry) => usageOf(entry) === '제휴').map((entry) => entry.area))].filter((name) => counts.area[name] || area.endsWith(name));
   return <section className="guide-bar" aria-label="관리자 보기">
     <div className="guide-head">
       <button role="switch" aria-checked={on} className="guide-switch" onClick={onToggle}><i/>관리자 보기</button>
@@ -19,14 +21,15 @@ export default function GuideBar({ guide, on, onToggle, onLock, filter, onFilter
       <button className="guide-lock" onClick={onLock}><LockKeyhole size={16}/>잠그기</button>
     </div>
     {on && <FilterRow label="이용 방식">
-      <MultiChips all="전체" options={GUIDE_USAGES} values={filter.usages} onChange={(usages) => onFilter({ ...filter, usages, area: null })} counts={counts.usage} content={(usage) => <><i className={`dot ${USAGE_LOOK[usage]}`}/>{USAGE_LABELS[usage]}</>}/>
+      <MultiChips all="전체" options={GUIDE_USAGES} value={filter.usages} onChange={(usages) => onFilter({ ...filter, usages, area: choice() })} tell={tell} counts={counts.usage} labelOf={(usage) => USAGE_LABELS[usage]} content={(usage) => <><i className={`dot ${USAGE_LOOK[usage]}`}/>{USAGE_LABELS[usage]}</>}/>
     </FilterRow>}
     {on && <FilterRow label="세부 조건">
-      <button aria-pressed={filter.code} className={`chip${filter.code ? ' active' : ''}`} onClick={() => onFilter({ ...filter, code: !filter.code })}>영문 표기<span className="count">{counts.code}</span></button>
-      <button aria-pressed={filter.special} className={`chip${filter.special ? ' active' : ''}`} onClick={() => onFilter({ ...filter, special: !filter.special })}><b className="guide-special">특별이용</b><span className="count">{counts.special}</span></button>
-      {partnerOnly && <select className={`chip${filter.area ? ' active' : ''}`} aria-label="제휴 세부 지역" value={filter.area ?? ''} onChange={(event) => onFilter({ ...filter, area: event.target.value || null })}>
+      <ConditionChip label="영문 표기" state={filter.code} onState={(code) => onFilter({ ...filter, code })} tell={tell} count={counts.code}/>
+      <ConditionChip label="특별이용" state={filter.special} onState={(special) => onFilter({ ...filter, special })} tell={tell} count={counts.special}><b className="guide-special">특별이용</b></ConditionChip>
+      {partnerOnly && <select className={`chip${filter.area.only.length ? ' active' : filter.area.not.length ? ' excluded' : ''}`} aria-label="제휴 세부 지역" value={area} onChange={({ target: { value } }) => onFilter({ ...filter, area: !value ? choice() : value.startsWith('-') ? choice([], [value.slice(1)]) : choice([value]) })}>
         <option value="">세부 지역</option>
-        {areas.map((area) => <option key={area} value={area}>{area} ({counts.area[area] ?? 0})</option>)}
+        <optgroup label="이 지역만 보기">{areas.map((name) => <option key={name} value={name}>{name} ({counts.area[name] ?? 0})</option>)}</optgroup>
+        <optgroup label="이 지역 빼고 보기">{areas.map((name) => <option key={name} value={`-${name}`}>{name} 빼고</option>)}</optgroup>
       </select>}
     </FilterRow>}
   </section>;

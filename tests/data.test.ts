@@ -10,10 +10,11 @@ import { applyCourseTypes, parseCourseTypes } from '../scripts/lib/courseTypes';
 import { COURSE_TYPES, TYPE_FILTERS, type GolfCourse } from '../lib/types';
 import { clusterPlaces, findExisting, isNationalCourse, nameVariants, tmToWgs84, toMasterRow } from '../scripts/lib/national';
 import { cleanAddress, cleanLotAddress } from '../scripts/lib/address';
-import { describeParsed, parseSearchQuery } from '../lib/searchQuery';
+import { choice, matchesChoice, matchesState, nextState, setChoice } from '../lib/choice';
+import { describeParsed, parseSearchQuery, remainingText } from '../lib/searchQuery';
 import { applyCorrections, applyEdit, validateEdit } from '../lib/corrections';
 import { buildViewSearch, readViewParams } from '../lib/share';
-import { codeOf, countGuide, EMPTY_GUIDE_FILTER, GUIDE_USAGES, matchesGuide, parseGuide } from '../lib/guide';
+import { codeOf, countGuide, EMPTY_GUIDE_FILTER, GUIDE_USAGES, matchesGuide, parseGuide, releaseUsages } from '../lib/guide';
 import { diffGuides, parseGuideCsv } from '../scripts/lib/guide';
 import { deriveKey, lock, passwordProblem, toKeys, unlock, type LockedGuide } from '../lib/guideLock';
 
@@ -289,18 +290,25 @@ test('national: public licensing names and addresses are normalized for matching
 
 // ── 검색 문장 해석(음성·직접 입력) ──────────────────────────────
 test('search query: region, PLK, nearby and filler words are understood', () => {
-  assert.deepEqual(parseSearchQuery('강원도 PLK 골프장 찾아줘'), { keywords: [], regions: ['강원'], types: [], plk: true, nearby: false });
-  assert.deepEqual(parseSearchQuery('피엘케이의 골프장'), { keywords: [], regions: [], types: [], plk: true, nearby: false });
-  assert.deepEqual(parseSearchQuery('가까운 골프장 보여줘'), { keywords: [], regions: [], types: [], plk: false, nearby: true });
-  assert.deepEqual(parseSearchQuery('내 주변 제휴 골프장'), { keywords: [], regions: [], types: [], plk: true, nearby: true });
-  assert.deepEqual(parseSearchQuery('용인에 있는 골프장'), { keywords: ['용인'], regions: [], types: [], plk: false, nearby: false });
-  assert.deepEqual(parseSearchQuery('남서울'), { keywords: ['남서울'], regions: [], types: [], plk: false, nearby: false });
-  assert.deepEqual(parseSearchQuery('경상남도 레이크힐스'), { keywords: ['레이크힐스'], regions: ['경상'], types: [], plk: false, nearby: false });
-  assert.deepEqual(parseSearchQuery('강원 대중제 골프장'), { keywords: [], regions: ['강원'], types: ['대중제'], plk: false, nearby: false });
-  assert.equal(parseSearchQuery('제주에 있는 퍼블릭').types[0], '대중제');
-  assert.equal(parseSearchQuery('비회원제').types[0], '비회원제');
-  assert.deepEqual(parseSearchQuery('강원 제주 회원제 대중제'), { keywords: [], regions: ['강원', '제주'], types: ['회원제', '대중제'], plk: false, nearby: false });
+  assert.deepEqual(parseSearchQuery('강원도 PLK 골프장 찾아줘'), { keywords: [], notKeywords: [], regions: choice(['강원']), types: choice([]), plk: 'plk', nearby: false });
+  assert.deepEqual(parseSearchQuery('피엘케이의 골프장'), { keywords: [], notKeywords: [], regions: choice([]), types: choice([]), plk: 'plk', nearby: false });
+  assert.deepEqual(parseSearchQuery('가까운 골프장 보여줘'), { keywords: [], notKeywords: [], regions: choice([]), types: choice([]), plk: null, nearby: true });
+  assert.deepEqual(parseSearchQuery('내 주변 제휴 골프장'), { keywords: [], notKeywords: [], regions: choice([]), types: choice([]), plk: 'plk', nearby: true });
+  assert.deepEqual(parseSearchQuery('용인에 있는 골프장'), { keywords: ['용인'], notKeywords: [], regions: choice([]), types: choice([]), plk: null, nearby: false });
+  assert.deepEqual(parseSearchQuery('남서울'), { keywords: ['남서울'], notKeywords: [], regions: choice([]), types: choice([]), plk: null, nearby: false });
+  assert.deepEqual(parseSearchQuery('경상남도 레이크힐스'), { keywords: ['레이크힐스'], notKeywords: [], regions: choice(['경상']), types: choice([]), plk: null, nearby: false });
+  assert.deepEqual(parseSearchQuery('강원 대중제 골프장'), { keywords: [], notKeywords: [], regions: choice(['강원']), types: choice(['대중제']), plk: null, nearby: false });
+  assert.equal(parseSearchQuery('제주에 있는 퍼블릭').types.only[0], '대중제');
+  assert.equal(parseSearchQuery('비회원제').types.only[0], '비회원제');
+  assert.deepEqual(parseSearchQuery('강원 제주 회원제 대중제'), { keywords: [], notKeywords: [], regions: choice(['강원', '제주']), types: choice(['회원제', '대중제']), plk: null, nearby: false });
   assert.equal(describeParsed(parseSearchQuery('충청 PLK 골프장 근처')), '충청 · PLK · 가까운 순');
+  // 빼기: 바로 앞의 조건에 걸린다
+  const without = parseSearchQuery('제주 빼고 대중제 골프장');
+  assert.deepEqual([without.regions, without.types, without.keywords], [choice([], ['제주']), choice(['대중제']), []]);
+  assert.equal(parseSearchQuery('PLK 골프장 빼고 보여줘').plk, 'non');
+  assert.deepEqual([parseSearchQuery('경기도 용인빼고').notKeywords, parseSearchQuery('경기도 용인빼고').keywords], [['용인'], []]);
+  assert.equal(remainingText(parseSearchQuery('경기도 여주 용인 빼고')), '여주 용인 빼고');
+  assert.equal(describeParsed(without), '제주 빼고 · 대중제');
 });
 
 // ── 운영팀 수정(corrections) · 공유 링크 ─────────────────────────
@@ -325,14 +333,15 @@ test('corrections: edits, PLK changes, exclusions and re-added courses are appli
 });
 
 test('share links: view conditions round-trip through the URL', () => {
-  const search = buildViewSearch({ q: '용인', regions: ['강원', '제주'], types: ['회원제', '대중제'], plk: true, sort: 'distance', course: 'A-104', view: 'list', fav: true });
-  assert.deepEqual(readViewParams(search), { q: '용인', regions: ['강원', '제주'], types: ['회원제', '대중제'], plk: true, sort: 'distance', course: 'A-104', view: 'list', fav: true });
-  assert.equal(buildViewSearch({ q: '', regions: [], types: [], plk: false, sort: 'default', course: null, view: 'map', fav: false }), '');
-  assert.deepEqual(readViewParams('?region=강원&type=대중제,없는구분'), { regions: ['강원'], types: ['대중제'] });
+  const search = buildViewSearch({ q: '용인', regions: choice(['강원', '제주']), types: choice(['회원제'], ['혼합']), plk: 'only', sort: 'distance', course: 'A-104', view: 'list', fav: 'only' });
+  assert.deepEqual(readViewParams(search), { q: '용인', regions: choice(['강원', '제주']), types: choice(['회원제'], ['혼합']), plk: 'only', sort: 'distance', course: 'A-104', view: 'list', fav: 'only' });
+  assert.equal(buildViewSearch({ q: '', regions: choice(), types: choice(), plk: null, sort: 'default', course: null, view: 'map', fav: null }), '');
+  assert.deepEqual(readViewParams('?region=강원&type=대중제,없는구분'), { regions: choice(['강원']), types: choice(['대중제']) });
+  assert.deepEqual(readViewParams('?type=-체력단련장,-없는구분&plk=0&fav=0'), { types: choice([], ['체력단련장']), plk: 'not', fav: 'not' });
   assert.deepEqual(readViewParams('?region=없는권역&type=없는구분&kind=아무거나'), {});
   // 예전에 공유한 링크도 PLK 필터로 열린다.
-  assert.deepEqual(readViewParams('?kind=제휴'), { plk: true });
-  assert.deepEqual(readViewParams('?kind=이용협약'), { plk: true });
+  assert.deepEqual(readViewParams('?kind=제휴'), { plk: 'only' });
+  assert.deepEqual(readViewParams('?kind=이용협약'), { plk: 'only' });
 });
 
 // ── PLK 이용 가능 목록 ─────────────────────────────────────────
@@ -403,18 +412,36 @@ test('guide CSV: rows become admin entries; bad or duplicate rows are rejected',
   assert.throws(() => parseGuide('{"month":"2026-12","courses":{"T-1":{"name":"가"}}}'), /T-1/);
 });
 
-test('guide filter: one usage per course, several usages can be combined, and 영문 표기·특별이용·area narrow the result', () => {
+test('choice: a button cycles only → not → off, and unknown values survive exclusion', () => {
+  assert.deepEqual([nextState(null), nextState('only'), nextState('not')], ['only', 'not', null]);
+  const picked = setChoice(setChoice(choice<string>(), '가', 'only'), '나', 'not');
+  assert.deepEqual(picked, choice(['가'], ['나']));
+  assert.deepEqual(setChoice(picked, '가', 'not'), choice([], ['나', '가']));
+  assert.deepEqual(setChoice(picked, '나', null), choice(['가']));
+  assert.deepEqual(['가', '나', undefined].map((value) => matchesChoice(choice([], ['나']), value)), [true, false, true]);
+  assert.deepEqual(['가', '나', undefined].map((value) => matchesChoice(choice(['가', '나'], ['나']), value)), [true, false, false]);
+  assert.deepEqual([matchesState(null, false), matchesState('only', false), matchesState('not', false), matchesState('not', true)], [true, false, true, false]);
+});
+
+test('guide filter: one usage per course; usages, 영문 표기, 특별이용 and area can each be shown or left out', () => {
   const { courses } = guideCsv('T-1,,가,제휴,제주,회원제,Y,Y,Z-101,,', 'T-2,,나,페이백 전용,제주,회원제,,Y,나,,', 'T-3,,다,제휴,경북,대중제,,N,표시 안 함,,', 'T-4,,라,제휴,경북,대중제,,Y,Z-102,,');
   const ids = (filter: object) => Object.keys(courses).filter((id) => matchesGuide(courses[id], { ...EMPTY_GUIDE_FILTER, ...filter }));
-  assert.deepEqual(GUIDE_USAGES.map((usage) => ids({ usages: [usage] })), [['T-1', 'T-4'], ['T-2'], ['T-3']]);
-  assert.deepEqual(ids({ usages: ['페이백 전용', '앱 미노출'] }), ['T-2', 'T-3']);
-  assert.deepEqual(ids({ code: true }), ['T-1', 'T-4']);
+  assert.deepEqual(GUIDE_USAGES.map((usage) => ids({ usages: choice([usage]) })), [['T-1', 'T-4'], ['T-2'], ['T-3']]);
+  assert.deepEqual(ids({ usages: choice(['페이백 전용', '앱 미노출']) }), ['T-2', 'T-3']);
+  assert.deepEqual(ids({ usages: choice([], ['페이백 전용']) }), ['T-1', 'T-3', 'T-4']);
+  assert.deepEqual(ids({ code: 'only' }), ['T-1', 'T-4']);
   assert.deepEqual(['T-1', 'T-2', 'T-3', 'T-4'].map((id) => codeOf(courses[id])), ['Z-101', '', '', 'Z-102']);
-  assert.deepEqual(ids({ usages: ['제휴'], area: '경북' }), ['T-4']);
-  assert.deepEqual(ids({ code: true, special: true }), ['T-1']);
+  assert.deepEqual(ids({ usages: choice(['제휴']), area: choice(['경북']) }), ['T-4']);
+  assert.deepEqual(ids({ usages: choice(['제휴']), area: choice([], ['경북']) }), ['T-1']);
+  assert.deepEqual(ids({ code: 'only', special: 'only' }), ['T-1']);
+  assert.deepEqual(ids({ special: 'not' }), ['T-2', 'T-3', 'T-4']);
+  assert.deepEqual(ids({ code: 'only', special: 'not' }), ['T-4']);
+  // 안내 문서에 없는 골프장: 보기에는 들지 않고, 빼기에는 남는다
   assert.equal(matchesGuide(undefined, EMPTY_GUIDE_FILTER), true);
-  assert.equal(matchesGuide(undefined, { ...EMPTY_GUIDE_FILTER, code: true }), false);
-  const counts = countGuide(Object.values(courses), { usages: ['제휴'], code: true, special: false, area: null });
+  assert.equal(matchesGuide(undefined, { ...EMPTY_GUIDE_FILTER, code: 'only' }), false);
+  assert.equal(matchesGuide(undefined, { ...EMPTY_GUIDE_FILTER, special: 'not', usages: choice([], ['제휴']) }), true);
+  assert.deepEqual(releaseUsages({ usages: choice(['제휴'], ['앱 미노출']), code: 'only', special: null, area: choice(['경북']) }), { usages: choice([], ['앱 미노출']), code: 'only', special: null, area: choice() });
+  const counts = countGuide(Object.values(courses), { ...EMPTY_GUIDE_FILTER, usages: choice(['제휴']), code: 'only' });
   assert.deepEqual(counts, { usage: { 제휴: 2, '페이백 전용': 0, '앱 미노출': 0 }, code: 2, special: 1, area: { 제주: 1, 경북: 1 } });
 });
 

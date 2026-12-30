@@ -5,7 +5,7 @@
   /* 색은 PLKmini 공통 기준(plk-mini/kit/mini.css)과 같다 */
   --bg:#F6F7F9;--surface:#fff;--surface-2:#F6F7F9;--ink:#292929;--sub:#515B7C;--muted:#6B7390;--line:#E3E7EF;--line-strong:#C5CCDA;
   --brand:#04599E;--brand-strong:#04599E;--brand-soft:#EFF4FF;--brand-ink:#04599E;
-  --accent:#4475F6;--accent-soft:#EFF4FF;--accent-ink:#04599E;
+  --no:#B3052E;--accent:#4475F6;--accent-soft:#EFF4FF;--accent-ink:#04599E;
   --shadow-sm:0 1px 2px rgba(16,24,40,.06);
   --shadow-md:0 4px 16px rgba(16,24,40,.08),0 1px 3px rgba(16,24,40,.06);
   --shadow-lg:0 24px 48px -12px rgba(16,24,40,.22);
@@ -73,9 +73,16 @@ button,.primary-button,.tag,.map-legend{white-space:nowrap}
 .chips{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 32px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 32px),transparent)}
 .chips::-webkit-scrollbar{display:none}
 .chip{flex:none;height:44px;padding:0 16px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:15px;font-weight:500;color:var(--sub);transition:all .15s}
-.chip .dot{margin-right:6px}
+button.chip{display:inline-flex;align-items:center;justify-content:center}
+.chip-text{display:inline-flex;align-items:center;gap:6px}
 .chip .count{margin-left:5px;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
 .chip.active .count{color:#fff}
+/* 빼기: 빨강 테두리와 −, 가운데 줄로 표시한다(색만으로 구분하지 않는다) */
+button.chip.excluded{gap:4px}
+.chip.excluded,.chip.excluded:hover{background:#fff;border-color:var(--no);color:var(--no)}
+.excluded .chip-text{text-decoration:line-through}
+.chip.excluded .count,.segmented .excluded .count{color:var(--no)}
+.segmented button.active.excluded{color:var(--no);box-shadow:inset 0 0 0 1px var(--no)}
 /* 필터 줄: 왼쪽 이름표 + 오른쪽 버튼 */
 .filter-top{display:flex;gap:8px;align-items:center}
 .filter-top .segmented{flex:1;min-width:0}
@@ -263,11 +270,10 @@ button,.primary-button,.tag,.map-legend{white-space:nowrap}
 .course-item .fav-toggle:hover{background:var(--surface-2);color:var(--muted)}
 .fav-toggle.active,.fav-toggle.active:hover{color:var(--accent)}
 .fav-toggle.active svg{fill:var(--accent)}
-.chip.fav-chip{display:inline-flex;align-items:center;gap:4px}
-.chip.fav-chip span{font-size:14px;color:var(--muted)}
+.chip.fav-chip .chip-text{gap:4px}
 .chip.fav-chip.active{background:var(--brand-soft);border-color:var(--accent);color:var(--brand)}
 .chip.fav-chip.active svg{fill:var(--accent);color:var(--accent)}
-.chip.fav-chip.active span{color:var(--brand)}
+.chip.fav-chip.active .count{color:var(--brand)}
 .sheet-tools{display:flex;gap:2px}
 /* 지도 영역 · 목록 메타 */
 .list-meta>span:first-child{flex-wrap:wrap;row-gap:4px}

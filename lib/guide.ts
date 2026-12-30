@@ -1,5 +1,7 @@
 // 관리자 보기: PLK 이용가능 골프장 안내(대외비)의 구분값.
 // 이 저장소와 사이트는 공개다. 골프장별 값은 여기에 넣지 않고, 비밀번호로 잠근 파일(lib/guideLock.ts)로만 올린다.
+import { choice, isChosen, matchesChoice, matchesState, type Choice, type ChoiceState } from './choice';
+
 export const GUIDE_KINDS = ['제휴', '페이백 전용'] as const;
 export const MEMBER_TYPES = ['회원제', '대중제'] as const;
 export type GuideKind = (typeof GUIDE_KINDS)[number];
@@ -40,27 +42,27 @@ export function parseGuide(text: string): Guide {
 export const codeOf = (entry: GuideEntry | undefined): string => entry?.alias && /^[A-Za-z]/.test(entry.alias) && !/[가-힣]/.test(entry.alias) ? entry.alias : '';
 
 // ── 골라 보기 ──────────────────────────────────────────────
-// 이용 방식은 여러 개를 함께 고를 수 있다(빈 목록 = 전체). 영문 표기와 특별이용은 이용 방식과 별개로 켜는 조건이다.
+// 이용 방식은 여러 개를 함께 보거나 뺄 수 있다. 영문 표기와 특별이용은 이용 방식과 별개인 조건이고, 이것도 보기와 빼기가 있다.
 // 문서의 세부 지역(경기 동부 등)은 제휴에만 있는 구분이라, 제휴만 골랐을 때 좁히는 조건으로 쓴다.
-export interface GuideFilter { usages: GuideUsage[]; code: boolean; special: boolean; area: string | null }
-export const EMPTY_GUIDE_FILTER: GuideFilter = { usages: [], code: false, special: false, area: null };
-export const isGuideFiltered = (filter: GuideFilter) => filter.usages.length > 0 || filter.code || filter.special || !!filter.area;
+export interface GuideFilter { usages: Choice<GuideUsage>; code: ChoiceState; special: ChoiceState; area: Choice<string> }
+export const EMPTY_GUIDE_FILTER: GuideFilter = { usages: choice(), code: null, special: null, area: choice() };
+export const isGuideFiltered = (filter: GuideFilter) => isChosen(filter.usages) || !!filter.code || !!filter.special || isChosen(filter.area);
+// 전체·PLK를 누르면 이용 방식의 보기 선택만 풀린다. 빼기는 남는다("PLK에서 페이백 빼고").
+export const releaseUsages = (filter: GuideFilter): GuideFilter => ({ ...filter, usages: choice([], filter.usages.not), area: choice() });
 
-export function matchesGuide(entry: GuideEntry | undefined, filter: GuideFilter): boolean {
-  if (!isGuideFiltered(filter)) return true;
-  if (!entry) return false;
-  return (!filter.usages.length || filter.usages.includes(usageOf(entry))) && (!filter.code || !!codeOf(entry)) && (!filter.special || !!entry.special) && (!filter.area || entry.area === filter.area);
-}
+// 안내 문서에 없는 골프장(entry 없음)은 보기 조건에는 들지 않고, 빼기 조건에는 남는다.
+export const matchesGuide = (entry: GuideEntry | undefined, filter: GuideFilter): boolean =>
+  matchesChoice(filter.usages, entry && usageOf(entry)) && matchesState(filter.code, !!codeOf(entry)) && matchesState(filter.special, !!entry?.special) && matchesChoice(filter.area, entry?.area);
 
 // 버튼마다 "이 값에 몇 곳인지": 자기 줄의 선택은 빼고 나머지 조건만 적용해 센다. 이용 방식을 바꾸면 세부 지역은 풀리므로 빼고 센다.
 export interface GuideCounts { usage: Record<GuideUsage, number>; code: number; special: number; area: Record<string, number> }
 export function countGuide(entries: GuideEntry[], filter: GuideFilter): GuideCounts {
   const counts: GuideCounts = { usage: { 제휴: 0, '페이백 전용': 0, '앱 미노출': 0 }, code: 0, special: 0, area: {} };
   for (const entry of entries) {
-    if (matchesGuide(entry, { ...filter, usages: [], area: null })) counts.usage[usageOf(entry)] += 1;
-    if (codeOf(entry) && matchesGuide(entry, { ...filter, code: false })) counts.code += 1;
-    if (entry.special && matchesGuide(entry, { ...filter, special: false })) counts.special += 1;
-    if (matchesGuide(entry, { ...filter, area: null })) counts.area[entry.area] = (counts.area[entry.area] ?? 0) + 1;
+    if (matchesGuide(entry, { ...filter, usages: choice(), area: choice() })) counts.usage[usageOf(entry)] += 1;
+    if (codeOf(entry) && matchesGuide(entry, { ...filter, code: null })) counts.code += 1;
+    if (entry.special && matchesGuide(entry, { ...filter, special: null })) counts.special += 1;
+    if (matchesGuide(entry, { ...filter, area: choice() })) counts.area[entry.area] = (counts.area[entry.area] ?? 0) + 1;
   }
   return counts;
 }

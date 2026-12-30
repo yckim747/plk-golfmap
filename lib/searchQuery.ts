@@ -1,7 +1,8 @@
+import { choice, isChosen, setChoice, type Choice } from './choice';
 import type { Region } from './region';
 import type { CourseType } from './types';
 
-export interface ParsedQuery { keywords: string[]; regions: Region[]; types: CourseType[]; plk: boolean; nearby: boolean }
+export interface ParsedQuery { keywords: string[]; notKeywords: string[]; regions: Choice<Region>; types: Choice<CourseType>; plk: 'plk' | 'non' | null; nearby: boolean }
 
 // 권역 단어(시·도 단위). 시·군 이름(용인, 부산 등)은 주소 검색어로 남긴다.
 const REGION_WORDS: [Region, string[]][] = [
@@ -22,6 +23,8 @@ const TYPE_WORDS: [CourseType, string[]][] = [
   ['혼합', ['혼합']],
   ['체력단련장', ['체력단련장', '군골프장']],
 ];
+// 바로 앞의 조건을 빼는 말: "제주 빼고 대중제"
+const NOT_WORDS = ['빼고', '빼줘', '제외', '제외하고', '제외한', '말고'];
 const NEARBY_WORDS = ['가까운', '가까이', '근처', '주변', '근방', '인근', '내위치', '여기'];
 // 검색 의미가 없는 말(음성 검색에서 자주 붙는 표현)
 const STOP_WORDS = new Set(['골프장', '골프', '골프장들', '찾아줘', '찾아', '찾기', '찾고', '싶어', '보여줘', '보여', '알려줘', '알려', '검색', '검색해줘', '해줘', '있는', '있나', '어디', '어디야', '곳', '좀', '내', '나', '목록', '리스트', '모두', '전부', '다']);
@@ -34,28 +37,36 @@ function normalizeToken(token: string): string {
   return stripped.length >= 2 ? stripped : lower;
 }
 
-// "강원도 PLK 골프장 찾아줘" → { regions: [강원], plk: true, keywords: [] }
+// "강원도 PLK 골프장 찾아줘" → { regions: 강원 보기, plk: 'plk', keywords: [] }
 // "가까운 골프장" → nearby, "용인에 있는 골프장" → keywords: [용인]
 export function parseSearchQuery(text: string): ParsedQuery {
-  const result: ParsedQuery = { keywords: [], regions: [], types: [], plk: false, nearby: false };
+  const result: ParsedQuery = { keywords: [], notKeywords: [], regions: choice(), types: choice(), plk: null, nearby: false };
   const compact = text.replace(/\s+/g, '');
   if (NEARBY_WORDS.some((word) => compact.includes(word))) result.nearby = true;
-  for (const raw of text.split(/\s+/).filter(Boolean)) {
+  let exclude: (() => void) | null = null; // 바로 앞 조건을 빼기로 바꾸는 일
+  // "제주빼고"처럼 붙여 쓴 말도 나눈다.
+  for (const raw of text.replace(/(\S)(빼고|제외하고|말고)(?=\s|$)/g, '$1 $2').split(/\s+/).filter(Boolean)) {
+    if (NOT_WORDS.includes(raw.replace(/[.,!?~]/g, ''))) { exclude?.(); exclude = null; continue; }
     const token = normalizeToken(raw);
     if (STOP_WORDS.has(token) || STOP_WORDS.has(raw.toLowerCase())) continue;
     if (NEARBY_WORDS.some((word) => token === word || token.startsWith(word))) continue;
     // 조사를 떼기 전 단어로도 확인한다("경상남도"의 '도'는 조사가 아니다).
     const forms = [raw.toLowerCase().replace(/[.,!?~]/g, ''), token];
     const region = REGION_WORDS.find(([, words]) => forms.some((form) => words.includes(form)))?.[0];
-    if (region) { if (!result.regions.includes(region)) result.regions.push(region); continue; }
+    if (region) { result.regions = setChoice(result.regions, region, 'only'); exclude = () => { result.regions = setChoice(result.regions, region, 'not'); }; continue; }
     const type = TYPE_WORDS.find(([, words]) => forms.some((form) => words.includes(form)))?.[0];
-    if (type) { if (!result.types.includes(type)) result.types.push(type); continue; }
-    if (forms.some((form) => PLK_WORDS.includes(form))) { result.plk = true; continue; }
+    if (type) { result.types = setChoice(result.types, type, 'only'); exclude = () => { result.types = setChoice(result.types, type, 'not'); }; continue; }
+    if (forms.some((form) => PLK_WORDS.includes(form))) { result.plk = 'plk'; exclude = () => { result.plk = 'non'; }; continue; }
     result.keywords.push(token);
+    exclude = () => { result.keywords.pop(); result.notKeywords.push(token); };
   }
   return result;
 }
 
+export const hasConditions = (parsed: ParsedQuery) => isChosen(parsed.regions) || isChosen(parsed.types) || !!parsed.plk;
+// 버튼으로 옮긴 조건을 빼고 검색창에 남길 글
+export const remainingText = (parsed: ParsedQuery) => [...parsed.keywords, ...parsed.notKeywords.map((keyword) => `${keyword} 빼고`)].join(' ');
 export function describeParsed(parsed: ParsedQuery): string {
-  return [...parsed.regions, ...parsed.types, parsed.plk ? 'PLK' : null, parsed.nearby ? '가까운 순' : null, ...parsed.keywords.map((keyword) => `'${keyword}'`)].filter(Boolean).join(' · ');
+  const without = (value: string) => `${value} 빼고`;
+  return [...parsed.regions.only, ...parsed.regions.not.map(without), ...parsed.types.only, ...parsed.types.not.map(without), parsed.plk === 'plk' ? 'PLK' : parsed.plk ? without('PLK') : null, parsed.nearby ? '가까운 순' : null, ...parsed.keywords.map((keyword) => `'${keyword}'`), ...parsed.notKeywords.map((keyword) => without(`'${keyword}'`))].filter(Boolean).join(' · ');
 }

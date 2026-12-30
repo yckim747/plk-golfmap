@@ -1,27 +1,31 @@
 // 공유 링크: 주소에 조건을 담아 원하는 화면으로 바로 연다(게시판·배너·카카오톡 공유용).
 // 예) …/golfmap/?region=강원&type=대중제&plk=1, …/golfmap/?course=A-104, …/golfmap/?q=용인&sort=near
+import { choice, isChosen, type Choice, type ChoiceState } from './choice';
 import type { Region } from './region';
 import { REGIONS } from './region';
 import { COURSE_TYPES, type CourseType } from './types';
 
-export interface ViewParams { q: string; regions: Region[]; types: CourseType[]; plk: boolean; sort: 'default' | 'distance'; course: string | null; view: 'map' | 'list'; fav: boolean }
+export interface ViewParams { q: string; regions: Choice<Region>; types: Choice<CourseType>; plk: ChoiceState; sort: 'default' | 'distance'; course: string | null; view: 'map' | 'list'; fav: ChoiceState }
 // 예전 공유 링크(?kind=제휴, ?kind=이용협약)도 PLK 필터로 연다.
 const OLD_PLK_KINDS = ['제휴', '이용협약'];
 
-// 여러 개를 고르면 쉼표로 잇는다(?type=회원제,대중제). 모르는 값은 버린다.
-const pickKnown = <T extends string>(text: string | null, known: readonly T[]): T[] => known.filter((value) => (text ?? '').split(',').includes(value));
+// 여러 개를 고르면 쉼표로 잇고, 빼는 값 앞에는 -를 붙인다(?type=회원제,대중제 / ?type=-체력단련장). 모르는 값은 버린다.
+const readChoice = <T extends string>(text: string | null, known: readonly T[]): Choice<T> => { const parts = (text ?? '').split(','); return choice(known.filter((value) => parts.includes(value)), known.filter((value) => parts.includes(`-${value}`) && !parts.includes(value))); };
+const writeChoice = (value: Choice<string>) => [...value.only, ...value.not.map((item) => `-${item}`)].join(',');
+// 켜고 끄는 조건: 1은 보기, 0은 빼기
+const readState = (text: string | null): ChoiceState => text === '1' ? 'only' : text === '0' ? 'not' : null;
 
 export function readViewParams(search: string): Partial<ViewParams> {
   const params = new URLSearchParams(search);
   const result: Partial<ViewParams> = {};
   const q = params.get('q'); if (q) result.q = q;
-  const regions = pickKnown(params.get('region'), REGIONS); if (regions.length) result.regions = regions;
-  const types = pickKnown(params.get('type'), COURSE_TYPES); if (types.length) result.types = types;
-  if (params.get('plk') === '1' || OLD_PLK_KINDS.includes(params.get('kind') ?? '')) result.plk = true;
+  const regions = readChoice(params.get('region'), REGIONS); if (isChosen(regions)) result.regions = regions;
+  const types = readChoice(params.get('type'), COURSE_TYPES); if (isChosen(types)) result.types = types;
+  const plk = readState(params.get('plk')) ?? (OLD_PLK_KINDS.includes(params.get('kind') ?? '') ? 'only' : null); if (plk) result.plk = plk;
   if (params.get('sort') === 'near') result.sort = 'distance';
   const course = params.get('course'); if (course) result.course = course;
   if (params.get('view') === 'list') result.view = 'list';
-  if (params.get('fav') === '1') result.fav = true;
+  const fav = readState(params.get('fav')); if (fav) result.fav = fav;
   return result;
 }
 
@@ -29,13 +33,13 @@ export function readViewParams(search: string): Partial<ViewParams> {
 export function buildViewSearch(view: Partial<ViewParams>): string {
   const params = new URLSearchParams();
   if (view.q) params.set('q', view.q);
-  if (view.regions?.length) params.set('region', view.regions.join(','));
-  if (view.types?.length) params.set('type', view.types.join(','));
-  if (view.plk) params.set('plk', '1');
+  if (view.regions && isChosen(view.regions)) params.set('region', writeChoice(view.regions));
+  if (view.types && isChosen(view.types)) params.set('type', writeChoice(view.types));
+  if (view.plk) params.set('plk', view.plk === 'only' ? '1' : '0');
   if (view.sort === 'distance') params.set('sort', 'near');
   if (view.course) params.set('course', view.course);
   if (view.view === 'list') params.set('view', 'list');
-  if (view.fav) params.set('fav', '1');
+  if (view.fav) params.set('fav', view.fav === 'only' ? '1' : '0');
   const text = params.toString();
   return text ? `?${text}` : '';
 }
