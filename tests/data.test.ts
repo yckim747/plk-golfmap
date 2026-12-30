@@ -15,7 +15,7 @@ import { applyCorrections, applyEdit, validateEdit } from '../lib/corrections';
 import { buildViewSearch, readViewParams } from '../lib/share';
 import { countGuide, EMPTY_GUIDE_FILTER, matchesGuide, parseGuide } from '../lib/guide';
 import { diffGuides, parseGuideCsv } from '../scripts/lib/guide';
-import { deriveKey, lock, passwordProblem, unlock, type LockedGuide } from '../lib/guideLock';
+import { deriveKey, lock, passwordProblem, toKeys, unlock, type LockedGuide } from '../lib/guideLock';
 
 const HEADER = 'plk_code,name,address,phone,homepage,holes,partner,partner_note';
 
@@ -426,6 +426,14 @@ test('guide lock: opens only with the right password, hides the text, and keeps 
   const changed = await lock('다음 달', '새 비밀번호', first, 1000);
   assert.notEqual(changed.salt, first.salt);
   await assert.rejects(unlock(changed, key), /맞지 않습니다/);
+});
+
+test('guide password: the same keys open it whether the keyboard was in Korean or English', async () => {
+  assert.equal(toKeys('비밀번호'), 'qlalfqjsgh');
+  assert.equal(toKeys('값ㅃㅘ닭 aB1!'), 'rkqtQhkekfr aB1!');
+  assert.equal(toKeys('가'.normalize('NFD')), 'rk');
+  const locked = await lock('자료', '사과나무12', undefined, 1000);
+  assert.equal(await unlock(locked, await deriveKey('tkrhkskan12', locked.salt, 1000)), '자료');
 });
 
 test('guide password: at least 4 characters', () => {

@@ -28,7 +28,7 @@ async function main() {
   // 안내를 띄우기 전부터 끝날 때까지 입력한 글자가 화면에 그대로 찍히지 않게 한다.
   process.stdin.setRawMode(true); process.stdin.setEncoding('utf8');
   const text = JSON.stringify(parseGuide(readFileSync('data/source/guide.json', 'utf8')));
-  console.log('\n관리자 비밀번호를 정합니다. 입력한 글자는 •로만 보입니다.\n- 4자 이상\n- 그만두려면 Control+C\n');
+  console.log('\n관리자 비밀번호를 정합니다. 입력한 글자는 •로만 보입니다.\n- 4자 이상, 한/영 상태는 상관없음(대문자와 소문자는 구분)\n- 그만두려면 Control+C\n');
   let password = '';
   for (;;) {
     password = await ask('비밀번호: ');
