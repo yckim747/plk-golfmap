@@ -1,7 +1,7 @@
 import type { Region } from './region';
 import type { CourseType } from './types';
 
-export interface ParsedQuery { keywords: string[]; region: Region | null; type: CourseType | null; plk: boolean; nearby: boolean }
+export interface ParsedQuery { keywords: string[]; regions: Region[]; types: CourseType[]; plk: boolean; nearby: boolean }
 
 // 권역 단어(시·도 단위). 시·군 이름(용인, 부산 등)은 주소 검색어로 남긴다.
 const REGION_WORDS: [Region, string[]][] = [
@@ -34,10 +34,10 @@ function normalizeToken(token: string): string {
   return stripped.length >= 2 ? stripped : lower;
 }
 
-// "강원도 PLK 골프장 찾아줘" → { region: 강원, plk: true, keywords: [] }
+// "강원도 PLK 골프장 찾아줘" → { regions: [강원], plk: true, keywords: [] }
 // "가까운 골프장" → nearby, "용인에 있는 골프장" → keywords: [용인]
 export function parseSearchQuery(text: string): ParsedQuery {
-  const result: ParsedQuery = { keywords: [], region: null, type: null, plk: false, nearby: false };
+  const result: ParsedQuery = { keywords: [], regions: [], types: [], plk: false, nearby: false };
   const compact = text.replace(/\s+/g, '');
   if (NEARBY_WORDS.some((word) => compact.includes(word))) result.nearby = true;
   for (const raw of text.split(/\s+/).filter(Boolean)) {
@@ -47,9 +47,9 @@ export function parseSearchQuery(text: string): ParsedQuery {
     // 조사를 떼기 전 단어로도 확인한다("경상남도"의 '도'는 조사가 아니다).
     const forms = [raw.toLowerCase().replace(/[.,!?~]/g, ''), token];
     const region = REGION_WORDS.find(([, words]) => forms.some((form) => words.includes(form)))?.[0];
-    if (region && !result.region) { result.region = region; continue; }
+    if (region) { if (!result.regions.includes(region)) result.regions.push(region); continue; }
     const type = TYPE_WORDS.find(([, words]) => forms.some((form) => words.includes(form)))?.[0];
-    if (type && !result.type) { result.type = type; continue; }
+    if (type) { if (!result.types.includes(type)) result.types.push(type); continue; }
     if (forms.some((form) => PLK_WORDS.includes(form))) { result.plk = true; continue; }
     result.keywords.push(token);
   }
@@ -57,5 +57,5 @@ export function parseSearchQuery(text: string): ParsedQuery {
 }
 
 export function describeParsed(parsed: ParsedQuery): string {
-  return [parsed.region, parsed.type, parsed.plk ? 'PLK' : null, parsed.nearby ? '가까운 순' : null, ...parsed.keywords.map((keyword) => `'${keyword}'`)].filter(Boolean).join(' · ');
+  return [...parsed.regions, ...parsed.types, parsed.plk ? 'PLK' : null, parsed.nearby ? '가까운 순' : null, ...parsed.keywords.map((keyword) => `'${keyword}'`)].filter(Boolean).join(' · ');
 }

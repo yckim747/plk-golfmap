@@ -16,6 +16,15 @@
 .guide-bar select.chip{cursor:pointer}
 .guide-special{padding:1px 4px;border-radius:3px;background:var(--guide-special);color:var(--ink);font-weight:inherit}
 .course-summary strong>.guide-special{display:inline}
+.guide-code{display:inline-block;margin-left:6px;padding:1px 6px;border-radius:4px;background:var(--surface-2);box-shadow:inset 0 0 0 1px var(--line-strong);color:var(--ink);font-size:14px;font-weight:600;line-height:1.35;letter-spacing:0;white-space:nowrap}
+/* 이름이 길면 이름만 줄이고 영문 표기는 항상 보이게 한다 */
+.course-summary strong.with-code{display:flex;align-items:center}
+.course-summary strong.with-code>span:first-child{min-width:0;overflow:hidden;text-overflow:ellipsis}
+.course-summary strong.with-code>.guide-code{flex:none}
+.course-dialog h2 .guide-code{margin-left:8px;font-size:17px;vertical-align:3px}
+.pin-label.with-code{display:flex;align-items:center;max-width:none}
+.pin-label.with-code span{max-width:136px;overflow:hidden;text-overflow:ellipsis}
+.pin-label .guide-code{flex:none;margin-left:5px;padding:0 4px;font-size:12px}
 .tag.guide-tag.unlisted{background:var(--guide-hidden);color:#fff}
 .tag.guide-tag.payback{background:#fff;color:var(--brand);box-shadow:inset 0 0 0 1px var(--brand)}
 .course-icon.payback{background:#fff;color:var(--brand);box-shadow:inset 0 0 0 2px var(--brand)}

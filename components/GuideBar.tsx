@@ -1,8 +1,8 @@
 'use client';
 import { LockKeyhole } from 'lucide-react';
-import { GUIDE_USAGES, monthLabel, pickUsage, USAGE_LABELS, usageOf, type Guide, type GuideCounts, type GuideEntry, type GuideFilter, type GuideUsage } from '@/lib/guide';
+import { codeOf, GUIDE_USAGES, monthLabel, USAGE_LABELS, usageOf, type Guide, type GuideCounts, type GuideEntry, type GuideFilter, type GuideUsage } from '@/lib/guide';
 import type { GolfCourse } from '@/lib/types';
-import { FilterRow } from './GolfCourseFilter';
+import { FilterRow, MultiChips } from './GolfCourseFilter';
 import './guide.css';
 
 export const USAGE_LOOK: Record<GuideUsage, 'partner' | 'payback' | 'unlisted'> = { 제휴: 'partner', '페이백 전용': 'payback', '앱 미노출': 'unlisted' };
@@ -10,6 +10,7 @@ export const USAGE_LOOK: Record<GuideUsage, 'partner' | 'payback' | 'unlisted'> 
 // 지도 위쪽의 관리자 보기 스위치와 PLK 이용 방식 버튼. 비밀번호로 연 브라우저에서만 그려진다.
 // 지역·구분(회원제, 대중제)은 누구나 쓰는 기본 필터에 있으므로 여기에는 PLK 이용 방식만 둔다.
 export default function GuideBar({ guide, on, onToggle, onLock, filter, onFilter, counts }: { guide: Guide; on: boolean; onToggle: () => void; onLock: () => void; filter: GuideFilter; onFilter: (filter: GuideFilter) => void; counts: GuideCounts }) {
+  const partnerOnly = filter.usages.length === 1 && filter.usages[0] === '제휴';
   const areas = [...new Set(Object.values(guide.courses).filter((entry) => usageOf(entry) === '제휴').map((entry) => entry.area))].filter((area) => counts.area[area] || filter.area === area);
   return <section className="guide-bar" aria-label="관리자 보기">
     <div className="guide-head">
@@ -18,15 +19,15 @@ export default function GuideBar({ guide, on, onToggle, onLock, filter, onFilter
       <button className="guide-lock" onClick={onLock}><LockKeyhole size={16}/>잠그기</button>
     </div>
     {on && <FilterRow label="이용 방식">
-      <button aria-pressed={!filter.usage} className={`chip${filter.usage ? '' : ' active'}`} onClick={() => onFilter(pickUsage(null))}>전체</button>
-      {GUIDE_USAGES.map((usage) => <button key={usage} aria-pressed={filter.usage === usage} className={`chip${filter.usage === usage ? ' active' : ''}`} onClick={() => onFilter(pickUsage(usage))}><i className={`dot ${USAGE_LOOK[usage]}`}/>{USAGE_LABELS[usage]}<span className="count">{counts.usage[usage]}</span></button>)}
+      <MultiChips all="전체" options={GUIDE_USAGES} values={filter.usages} onChange={(usages) => onFilter({ ...filter, usages, area: null })} counts={counts.usage} content={(usage) => <><i className={`dot ${USAGE_LOOK[usage]}`}/>{USAGE_LABELS[usage]}</>}/>
     </FilterRow>}
-    {on && filter.usage === '제휴' && <FilterRow label="제휴 세부">
-      <select className={`chip${filter.area ? ' active' : ''}`} aria-label="제휴 세부 지역" value={filter.area ?? ''} onChange={(event) => onFilter({ ...filter, area: event.target.value || null })}>
-        <option value="">세부 지역 전체</option>
-        {areas.map((area) => <option key={area} value={area}>{area} ({counts.area[area] ?? 0})</option>)}
-      </select>
+    {on && <FilterRow label="세부 조건">
+      <button aria-pressed={filter.code} className={`chip${filter.code ? ' active' : ''}`} onClick={() => onFilter({ ...filter, code: !filter.code })}>영문 표기<span className="count">{counts.code}</span></button>
       <button aria-pressed={filter.special} className={`chip${filter.special ? ' active' : ''}`} onClick={() => onFilter({ ...filter, special: !filter.special })}><b className="guide-special">특별이용</b><span className="count">{counts.special}</span></button>
+      {partnerOnly && <select className={`chip${filter.area ? ' active' : ''}`} aria-label="제휴 세부 지역" value={filter.area ?? ''} onChange={(event) => onFilter({ ...filter, area: event.target.value || null })}>
+        <option value="">세부 지역</option>
+        {areas.map((area) => <option key={area} value={area}>{area} ({counts.area[area] ?? 0})</option>)}
+      </select>}
     </FilterRow>}
   </section>;
 }
@@ -35,6 +36,12 @@ export default function GuideBar({ guide, on, onToggle, onLock, filter, onFilter
 export const guideNameClass = (entry: GuideEntry | undefined) => entry?.special ? 'guide-special' : '';
 // 색만으로 구분하지 않도록 같은 내용을 글자로도 적는다.
 export const guideSummary = (entry: GuideEntry) => [entry.special ? '특별이용' : '', entry.area].filter(Boolean).join(' · ');
+
+// 외부용 문서의 영문 표기: 이름 옆에 붙인다.
+export function GuideCode({ entry }: { entry: GuideEntry | undefined }) {
+  const code = codeOf(entry);
+  return code ? <span className="guide-code" title="외부용 문서의 영문 표기">{code}</span> : null;
+}
 
 export function GuideDetail({ guide, entry, course }: { guide: Guide; entry: GuideEntry | undefined; course: GolfCourse }) {
   const month = monthLabel(guide.month);

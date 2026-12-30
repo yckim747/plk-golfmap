@@ -3,7 +3,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { Map as MapIcon, LoaderCircle, LocateFixed, Plus, Minus, Maximize2, Ruler } from 'lucide-react';
 import type { GolfCourse } from '@/lib/types';
 import { distanceKm, formatDistance, type MyLocation } from '@/lib/geo';
-import { USAGE_LABELS, type Guide } from '@/lib/guide';
+import { codeOf, USAGE_LABELS, type Guide } from '@/lib/guide';
 import { guideKind, markerImageUrl, markerKind } from './GolfCourseMarker';
 import { guideNameClass } from './GuideBar';
 let sdkPromise: Promise<void> | null = null;
@@ -104,11 +104,17 @@ export default function KakaoMap({ courses, selected, onSelect, myLocation, loca
       const text = shortName(course.name);
       const content = document.createElement('div');
       content.className = `pin-label ${kindOf(course)} ${guideNameClass(guide?.courses[course.id])}`;
-      content.textContent = text;
+      const code = codeOf(guide?.courses[course.id]);
+      if (code) { // 관리자 보기: 이름 옆에 외부용 영문 표기를 붙인다(이름이 길어도 표기는 잘리지 않게)
+        const name = document.createElement('span');
+        const mark = document.createElement('b');
+        name.textContent = text; mark.textContent = code; mark.className = 'guide-code';
+        content.classList.add('with-code'); content.append(name, mark);
+      } else content.textContent = text;
       content.title = course.name;
       content.addEventListener('click', () => pick(course));
       const position = new kakao.maps.LatLng(course.lat, course.lng);
-      return { course, position, width: Math.min(labelWidth(text), LABEL_MAX_WIDTH), overlay: new kakao.maps.CustomOverlay({ position, content, yAnchor: 0, zIndex: 1, clickable: true }), shown: false };
+      return { course, position, width: Math.min(labelWidth(text), LABEL_MAX_WIDTH) + (code ? labelWidth(code) + 4 : 0), overlay: new kakao.maps.CustomOverlay({ position, content, yAnchor: 0, zIndex: 1, clickable: true }), shown: false };
     });
     const layout = () => {
       const visible = current.getLevel() <= LABEL_MAX_LEVEL;

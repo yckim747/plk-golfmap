@@ -5,7 +5,7 @@ import type { GolfCourse } from '@/lib/types';
 import { regionOf } from '@/lib/region';
 import { formatDistance } from '@/lib/geo';
 import type { Guide } from '@/lib/guide';
-import { GuideDetail } from './GuideBar';
+import { GuideCode, GuideDetail } from './GuideBar';
 export default function GolfCourseSheet({ course, onClose, distance, favorite, onToggleFavorite, onShare, guide }: { course: GolfCourse | null; onClose: () => void; distance?: number; favorite: boolean; onToggleFavorite: (course: GolfCourse) => void; onShare: (course: GolfCourse) => void; guide?: Guide | null }) {
   const dialog = useRef<HTMLDialogElement>(null);
   useEffect(() => { if (course) dialog.current?.showModal(); else dialog.current?.close(); }, [course]);
@@ -16,7 +16,7 @@ export default function GolfCourseSheet({ course, onClose, distance, favorite, o
       <button className="icon-button" onClick={() => onShare(course)} aria-label="이 골프장 링크 공유" title="링크 공유"><Share2 size={20}/></button>
       <button className="icon-button" onClick={onClose} aria-label="골프장 상세 닫기"><X size={22}/></button>
     </div></div>
-    <h2 id="course-title">{course.name}</h2>
+    <h2 id="course-title">{course.name}{guide && <GuideCode entry={guide.courses[course.id]}/>}</h2>
     <p className="sheet-address"><MapPin size={15}/><span>{course.address}{distance !== undefined && <b className="distance"> · 내 위치에서 {formatDistance(distance)}</b>}</span></p>
     <dl className="info-grid"><div><dt>권역</dt><dd>{regionOf(course.address)}</dd></div><div><dt>홀</dt><dd>{course.holes ? `${course.holes}홀` : '–'}</dd></div><div><dt>구분</dt><dd>{course.courseType ?? '–'}</dd></div></dl>
     {course.partnerNote && <p className="partner-note"><Gift size={16}/>{course.partnerNote}</p>}
