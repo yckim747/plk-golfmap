@@ -1,6 +1,7 @@
 import type { Region } from './region';
+import type { CourseType } from './types';
 
-export interface ParsedQuery { keywords: string[]; region: Region | null; plk: boolean; nearby: boolean }
+export interface ParsedQuery { keywords: string[]; region: Region | null; type: CourseType | null; plk: boolean; nearby: boolean }
 
 // 권역 단어(시·도 단위). 시·군 이름(용인, 부산 등)은 주소 검색어로 남긴다.
 const REGION_WORDS: [Region, string[]][] = [
@@ -13,6 +14,14 @@ const REGION_WORDS: [Region, string[]][] = [
 ];
 // PLK로 이용할 수 있는 골프장만 찾는 말
 const PLK_WORDS = ['plk', '피엘케이', 'plk제휴', '제휴', '이용협약', '협약', '파트너'];
+// 구분(운영 형태)을 찾는 말
+const TYPE_WORDS: [CourseType, string[]][] = [
+  ['회원제', ['회원제']],
+  ['대중제', ['대중제', '퍼블릭', '대중골프장']],
+  ['비회원제', ['비회원제']],
+  ['혼합', ['혼합']],
+  ['체력단련장', ['체력단련장', '군골프장']],
+];
 const NEARBY_WORDS = ['가까운', '가까이', '근처', '주변', '근방', '인근', '내위치', '여기'];
 // 검색 의미가 없는 말(음성 검색에서 자주 붙는 표현)
 const STOP_WORDS = new Set(['골프장', '골프', '골프장들', '찾아줘', '찾아', '찾기', '찾고', '싶어', '보여줘', '보여', '알려줘', '알려', '검색', '검색해줘', '해줘', '있는', '있나', '어디', '어디야', '곳', '좀', '내', '나', '목록', '리스트', '모두', '전부', '다']);
@@ -28,7 +37,7 @@ function normalizeToken(token: string): string {
 // "강원도 PLK 골프장 찾아줘" → { region: 강원, plk: true, keywords: [] }
 // "가까운 골프장" → nearby, "용인에 있는 골프장" → keywords: [용인]
 export function parseSearchQuery(text: string): ParsedQuery {
-  const result: ParsedQuery = { keywords: [], region: null, plk: false, nearby: false };
+  const result: ParsedQuery = { keywords: [], region: null, type: null, plk: false, nearby: false };
   const compact = text.replace(/\s+/g, '');
   if (NEARBY_WORDS.some((word) => compact.includes(word))) result.nearby = true;
   for (const raw of text.split(/\s+/).filter(Boolean)) {
@@ -39,6 +48,8 @@ export function parseSearchQuery(text: string): ParsedQuery {
     const forms = [raw.toLowerCase().replace(/[.,!?~]/g, ''), token];
     const region = REGION_WORDS.find(([, words]) => forms.some((form) => words.includes(form)))?.[0];
     if (region && !result.region) { result.region = region; continue; }
+    const type = TYPE_WORDS.find(([, words]) => forms.some((form) => words.includes(form)))?.[0];
+    if (type && !result.type) { result.type = type; continue; }
     if (forms.some((form) => PLK_WORDS.includes(form))) { result.plk = true; continue; }
     result.keywords.push(token);
   }
@@ -46,5 +57,5 @@ export function parseSearchQuery(text: string): ParsedQuery {
 }
 
 export function describeParsed(parsed: ParsedQuery): string {
-  return [parsed.region, parsed.plk ? 'PLK' : null, parsed.nearby ? '가까운 순' : null, ...parsed.keywords.map((keyword) => `'${keyword}'`)].filter(Boolean).join(' · ');
+  return [parsed.region, parsed.type, parsed.plk ? 'PLK' : null, parsed.nearby ? '가까운 순' : null, ...parsed.keywords.map((keyword) => `'${keyword}'`)].filter(Boolean).join(' · ');
 }

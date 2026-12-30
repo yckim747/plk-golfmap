@@ -4,8 +4,13 @@ export const GUIDE_KINDS = ['제휴', '페이백 전용'] as const;
 export const MEMBER_TYPES = ['회원제', '대중제'] as const;
 export type GuideKind = (typeof GUIDE_KINDS)[number];
 export type MemberType = (typeof MEMBER_TYPES)[number];
-export type GuideFlag = 'special' | 'hidden';
-export const FLAG_LABELS: Record<GuideFlag, string> = { special: '특별이용', hidden: '앱 미노출' };
+
+// PLK 이용 방식: 골프장마다 하나만 해당한다. 제휴 + 페이백 전용 = PLK, 앱 미노출은 이용할 수는 있지만 PLK 앱에 없으므로 PLK에서 뺀다.
+export const GUIDE_USAGES = ['제휴', '페이백 전용', '앱 미노출'] as const;
+export type GuideUsage = (typeof GUIDE_USAGES)[number];
+export const USAGE_LABELS: Record<GuideUsage, string> = { 제휴: '제휴(대기예약 가능)', '페이백 전용': '페이백 전용', '앱 미노출': 'PLK앱 미노출' };
+export const USAGE_TAGS: Record<GuideUsage, string> = { 제휴: '제휴', '페이백 전용': '페이백', '앱 미노출': '앱 미노출' }; // 목록처럼 좁은 자리
+export const usageOf = (entry: Pick<GuideEntry, 'kind' | 'hidden'>): GuideUsage => entry.hidden ? '앱 미노출' : entry.kind;
 
 export interface GuideEntry {
   name: string; // 안내 문서에 적힌 이름
@@ -32,27 +37,26 @@ export function parseGuide(text: string): Guide {
 }
 
 // ── 골라 보기 ──────────────────────────────────────────────
-// area는 "제휴|경기 동부"처럼 구분과 함께 적는다(같은 지역 이름이 양쪽에 있을 수 있다).
-export interface GuideFilter { kind: GuideKind | null; member: MemberType | null; flag: GuideFlag | null; area: string | null }
-export const EMPTY_GUIDE_FILTER: GuideFilter = { kind: null, member: null, flag: null, area: null };
-export const areaKey = (entry: GuideEntry) => `${entry.kind}|${entry.area}`;
+// 특별이용과 문서의 세부 지역(경기 동부 등)은 제휴 골프장에만 있는 구분이라, 제휴를 고른 뒤에 좁히는 조건으로 쓴다.
+export interface GuideFilter { usage: GuideUsage | null; special: boolean; area: string | null }
+export const EMPTY_GUIDE_FILTER: GuideFilter = { usage: null, special: false, area: null };
+export const pickUsage = (usage: GuideUsage | null): GuideFilter => ({ ...EMPTY_GUIDE_FILTER, usage });
 export const isGuideFiltered = (filter: GuideFilter) => Object.values(filter).some(Boolean);
 
 export function matchesGuide(entry: GuideEntry | undefined, filter: GuideFilter): boolean {
   if (!isGuideFiltered(filter)) return true;
   if (!entry) return false;
-  return (!filter.kind || entry.kind === filter.kind) && (!filter.member || entry.member === filter.member) && (!filter.flag || !!entry[filter.flag]) && (!filter.area || areaKey(entry) === filter.area);
+  return (!filter.usage || usageOf(entry) === filter.usage) && (!filter.special || !!entry.special) && (!filter.area || entry.area === filter.area);
 }
 
-// 버튼마다 "이것을 누르면 몇 곳인지": 같은 묶음의 선택은 빼고 나머지 조건만 적용해 센다.
-export interface GuideCounts { kind: Record<GuideKind, number>; member: Record<MemberType, number>; flag: Record<GuideFlag, number>; area: Record<string, number> }
+// 버튼마다 "이것을 누르면 몇 곳인지". 이용 방식을 바꾸면 세부 조건은 풀리므로 세부 조건 없이 센다.
+export interface GuideCounts { usage: Record<GuideUsage, number>; special: number; area: Record<string, number> }
 export function countGuide(entries: GuideEntry[], filter: GuideFilter): GuideCounts {
-  const counts: GuideCounts = { kind: { 제휴: 0, '페이백 전용': 0 }, member: { 회원제: 0, 대중제: 0 }, flag: { special: 0, hidden: 0 }, area: {} };
+  const counts: GuideCounts = { usage: { 제휴: 0, '페이백 전용': 0, '앱 미노출': 0 }, special: 0, area: {} };
   for (const entry of entries) {
-    if (matchesGuide(entry, { ...filter, kind: null, area: null })) counts.kind[entry.kind] += 1;
-    if (matchesGuide(entry, { ...filter, member: null })) counts.member[entry.member] += 1;
-    if (matchesGuide(entry, { ...filter, flag: null })) { if (entry.special) counts.flag.special += 1; if (entry.hidden) counts.flag.hidden += 1; }
-    if (matchesGuide(entry, { ...filter, area: null })) counts.area[areaKey(entry)] = (counts.area[areaKey(entry)] ?? 0) + 1;
+    counts.usage[usageOf(entry)] += 1;
+    if (entry.special && matchesGuide(entry, { ...filter, special: false })) counts.special += 1;
+    if (matchesGuide(entry, { ...filter, area: null })) counts.area[entry.area] = (counts.area[entry.area] ?? 0) + 1;
   }
   return counts;
 }

@@ -3873,7 +3873,7 @@
     "holes": 18,
     "phone": "031-539-5900",
     "homepage": "http://www.ildonglakes.co.kr/",
-    "plkPartner": true,
+    "plkPartner": false,
     "kakaoPlaceUrl": "https://place.map.kakao.com/8556752",
     "courseType": "회원제"
   },
@@ -4197,7 +4197,7 @@
     "holes": 27,
     "phone": "031-330-1412",
     "homepage": "http://www.jisangolf.com/",
-    "plkPartner": true,
+    "plkPartner": false,
     "kakaoPlaceUrl": "https://place.map.kakao.com/17151845",
     "courseType": "혼합"
   },
@@ -4650,7 +4650,7 @@
     "holes": 36,
     "phone": "1877-6001",
     "homepage": "https://www.taekwangcc.co.kr/",
-    "plkPartner": true,
+    "plkPartner": false,
     "kakaoPlaceUrl": "https://place.map.kakao.com/25070441",
     "courseType": "혼합"
   },
@@ -5365,7 +5365,7 @@
     "holes": 27,
     "phone": "070-8121-0100",
     "homepage": "http://www.whistlingrockcc.com/",
-    "plkPartner": true,
+    "plkPartner": false,
     "kakaoPlaceUrl": "https://place.map.kakao.com/14731408",
     "courseType": "회원제"
   },

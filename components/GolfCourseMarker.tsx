@@ -1,13 +1,13 @@
-import type { GuideEntry } from '@/lib/guide';
+import { usageOf, type GuideEntry } from '@/lib/guide';
 import type { GolfCourse } from '@/lib/types';
-export type MarkerKind = 'partner' | 'regular' | 'payback'; // payback은 관리자 보기에서만 쓴다
-export const MARKER_COLORS: Record<MarkerKind, string> = { partner: '#04599E', regular: '#ffffff', payback: '#ffffff' };
+export type MarkerKind = 'partner' | 'regular' | 'payback' | 'unlisted'; // payback, unlisted는 관리자 보기에서만 쓴다
+export const MARKER_COLORS: Record<MarkerKind, string> = { partner: '#04599E', regular: '#ffffff', payback: '#ffffff', unlisted: '#0B7A53' };
 export const markerKind = (course: GolfCourse): MarkerKind => course.plkPartner ? 'partner' : 'regular';
-// 관리자 보기: 제휴는 채운 남색, 페이백 전용은 남색 테두리, 안내 문서에 없는 곳은 회색 테두리
-export const guideKind = (entry: GuideEntry | undefined): MarkerKind => !entry ? 'regular' : entry.kind === '제휴' ? 'partner' : 'payback';
+// 관리자 보기: 제휴는 채운 남색, 페이백 전용은 남색 테두리, 앱 미노출은 녹색, 안내 문서에 없는 곳은 회색 테두리
+export const guideKind = (entry: GuideEntry | undefined): MarkerKind => entry ? ({ 제휴: 'partner', '페이백 전용': 'payback', '앱 미노출': 'unlisted' } as const)[usageOf(entry)] : 'regular';
 // SVG 핀은 Kakao MarkerClusterer와 함께 쓸 수 있다. 모든 핀에 골프 깃발을 넣고 구분은 색으로만 한다
 // (PLK 이용 가능 남색 · 그 외 흰색). 'P'는 퍼블릭으로 오해될 수 있어 쓰지 않는다.
-const FLAG_INK: Record<MarkerKind, string> = { partner: '#ffffff', regular: '#292929', payback: '#04599E' };
+const FLAG_INK: Record<MarkerKind, string> = { partner: '#ffffff', regular: '#292929', payback: '#04599E', unlisted: '#ffffff' };
 export function markerImageUrl(kind: MarkerKind) {
   const fill = MARKER_COLORS[kind];
   const stroke = kind === 'regular' ? '#9aa3b2' : kind === 'payback' ? '#04599E' : '#ffffff';

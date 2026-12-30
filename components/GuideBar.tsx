@@ -1,40 +1,45 @@
 'use client';
 import { LockKeyhole } from 'lucide-react';
-import { FLAG_LABELS, GUIDE_KINDS, isGuideFiltered, MEMBER_TYPES, monthLabel, type Guide, type GuideCounts, type GuideEntry, type GuideFilter, type GuideFlag } from '@/lib/guide';
+import { GUIDE_USAGES, monthLabel, pickUsage, USAGE_LABELS, usageOf, type Guide, type GuideCounts, type GuideEntry, type GuideFilter, type GuideUsage } from '@/lib/guide';
+import type { GolfCourse } from '@/lib/types';
+import { FilterRow } from './GolfCourseFilter';
 import './guide.css';
 
-// 지도 위쪽의 관리자 보기 스위치와 골라 보기 버튼. 비밀번호로 연 브라우저에서만 그려진다.
+export const USAGE_LOOK: Record<GuideUsage, 'partner' | 'payback' | 'unlisted'> = { 제휴: 'partner', '페이백 전용': 'payback', '앱 미노출': 'unlisted' };
+
+// 지도 위쪽의 관리자 보기 스위치와 PLK 이용 방식 버튼. 비밀번호로 연 브라우저에서만 그려진다.
+// 지역·구분(회원제, 대중제)은 누구나 쓰는 기본 필터에 있으므로 여기에는 PLK 이용 방식만 둔다.
 export default function GuideBar({ guide, on, onToggle, onLock, filter, onFilter, counts }: { guide: Guide; on: boolean; onToggle: () => void; onLock: () => void; filter: GuideFilter; onFilter: (filter: GuideFilter) => void; counts: GuideCounts }) {
-  const pick = <K extends keyof GuideFilter>(key: K, value: GuideFilter[K], extra: Partial<GuideFilter> = {}) => onFilter({ ...filter, ...extra, [key]: filter[key] === value ? null : value });
-  const chip = (label: string, count: number, active: boolean, onClick: () => void, look = '') => <button key={label} className={`chip guide-chip${active ? ' active' : ''}`} aria-pressed={active} onClick={onClick}><b className={look}>{label}</b><span>{count}</span></button>;
-  const areas = [...new Set(Object.values(guide.courses).map((entry) => `${entry.kind}|${entry.area}`))];
+  const areas = [...new Set(Object.values(guide.courses).filter((entry) => usageOf(entry) === '제휴').map((entry) => entry.area))].filter((area) => counts.area[area] || filter.area === area);
   return <section className="guide-bar" aria-label="관리자 보기">
     <div className="guide-head">
       <button role="switch" aria-checked={on} className="guide-switch" onClick={onToggle}><i/>관리자 보기</button>
       <small>{monthLabel(guide.month)} · 대외비</small>
-      {on && isGuideFiltered(filter) && <button className="guide-clear" onClick={() => onFilter({ kind: null, member: null, flag: null, area: null })}>선택 해제</button>}
       <button className="guide-lock" onClick={onLock}><LockKeyhole size={16}/>잠그기</button>
     </div>
-    {on && <div className="chips guide-chips" role="group" aria-label="관리자 구분">
-      {GUIDE_KINDS.map((kind) => chip(kind, counts.kind[kind], filter.kind === kind, () => pick('kind', kind, { area: null })))}
-      {MEMBER_TYPES.map((member) => chip(member, counts.member[member], filter.member === member, () => pick('member', member), member === '회원제' ? 'guide-member' : ''))}
-      {(Object.keys(FLAG_LABELS) as GuideFlag[]).map((flag) => chip(FLAG_LABELS[flag], counts.flag[flag], filter.flag === flag, () => pick('flag', flag), `guide-${flag}`))}
-      <select className={`chip${filter.area ? ' active' : ''}`} aria-label="문서의 지역 구분" value={filter.area ?? ''} onChange={(event) => onFilter({ ...filter, area: event.target.value || null })}>
-        <option value="">문서 지역 전체</option>
-        {GUIDE_KINDS.filter((kind) => !filter.kind || filter.kind === kind).map((kind) => <optgroup key={kind} label={kind}>{areas.filter((area) => area.startsWith(`${kind}|`)).map((area) => <option key={area} value={area}>{area.split('|')[1]} ({counts.area[area] ?? 0})</option>)}</optgroup>)}
+    {on && <FilterRow label="이용 방식">
+      <button aria-pressed={!filter.usage} className={`chip${filter.usage ? '' : ' active'}`} onClick={() => onFilter(pickUsage(null))}>전체</button>
+      {GUIDE_USAGES.map((usage) => <button key={usage} aria-pressed={filter.usage === usage} className={`chip${filter.usage === usage ? ' active' : ''}`} onClick={() => onFilter(pickUsage(usage))}><i className={`dot ${USAGE_LOOK[usage]}`}/>{USAGE_LABELS[usage]}<span className="count">{counts.usage[usage]}</span></button>)}
+    </FilterRow>}
+    {on && filter.usage === '제휴' && <FilterRow label="제휴 세부">
+      <select className={`chip${filter.area ? ' active' : ''}`} aria-label="제휴 세부 지역" value={filter.area ?? ''} onChange={(event) => onFilter({ ...filter, area: event.target.value || null })}>
+        <option value="">세부 지역 전체</option>
+        {areas.map((area) => <option key={area} value={area}>{area} ({counts.area[area] ?? 0})</option>)}
       </select>
-    </div>}
+      <button aria-pressed={filter.special} className={`chip${filter.special ? ' active' : ''}`} onClick={() => onFilter({ ...filter, special: !filter.special })}><b className="guide-special">특별이용</b><span className="count">{counts.special}</span></button>
+    </FilterRow>}
   </section>;
 }
 
-// 문서의 색 표시를 이름에 입힌다: 회원제 빨강, 특별이용 노랑 형광, 앱 미노출 하늘색 형광
-export const guideNameClass = (entry: GuideEntry | undefined) => entry ? [entry.member === '회원제' ? 'guide-member' : '', entry.special ? 'guide-special' : '', entry.hidden ? 'guide-hidden' : ''].filter(Boolean).join(' ') : '';
+// 특별이용은 안내 문서처럼 이름에 노랑 형광을 입힌다. 이용 방식은 핀과 표시(제휴, 페이백, 앱 미노출)로 구분한다.
+export const guideNameClass = (entry: GuideEntry | undefined) => entry?.special ? 'guide-special' : '';
 // 색만으로 구분하지 않도록 같은 내용을 글자로도 적는다.
-export const guideSummary = (entry: GuideEntry) => [entry.member, entry.special ? FLAG_LABELS.special : '', entry.hidden ? FLAG_LABELS.hidden : '', entry.area].filter(Boolean).join(' · ');
+export const guideSummary = (entry: GuideEntry) => [entry.special ? '특별이용' : '', entry.area].filter(Boolean).join(' · ');
 
-export function GuideDetail({ guide, entry }: { guide: Guide; entry: GuideEntry | undefined }) {
-  const rows: [string, string][] = entry ? [['구분', entry.kind], ['운영', entry.member], ['문서 지역', entry.area], ['문서 이름', entry.name], ['특별이용', entry.special ? '예' : '아니요'], ['PLK 앱 노출', entry.hidden ? '안 함(이용은 가능)' : '함'], ['외부용 표기', entry.alias ?? '이름 그대로'], ...(entry.note ? [['확인할 점', entry.note] as [string, string]] : [])] : [];
-  return <section className="guide-detail" aria-label="관리자 정보"><h3>관리자 정보 <small>{monthLabel(guide.month)} · 대외비</small></h3>
-    {entry ? <dl>{rows.map(([label, value]) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl> : <p>{monthLabel(guide.month)} 안내 문서에 없는 골프장입니다.</p>}
+export function GuideDetail({ guide, entry, course }: { guide: Guide; entry: GuideEntry | undefined; course: GolfCourse }) {
+  const month = monthLabel(guide.month);
+  const rows: [string, string][] = entry ? [['이용 방식', entry.hidden ? `${USAGE_LABELS['앱 미노출']} · 이용은 가능(문서 구분: ${entry.kind})` : USAGE_LABELS[usageOf(entry)]], ['세부 지역', entry.area], ['특별이용', entry.special ? '예' : '아니요'], ['문서 이름', entry.name], ['외부용 표기', entry.alias ?? '이름 그대로'], ...(entry.member !== course.courseType ? [['문서의 구분', `${entry.member}(지도와 다름)`] as [string, string]] : []), ...(entry.note ? [['확인할 점', entry.note] as [string, string]] : [])] : [];
+  return <section className="guide-detail" aria-label="관리자 정보"><h3>관리자 정보 <small>{month} · 대외비</small></h3>
+    {entry ? <dl>{rows.map(([label, value]) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl> : <p>{course.plkPartner ? `지도에는 PLK로 표시되지만 ${month} 안내 문서에 없습니다. 확인이 필요합니다.` : `${month} 안내 문서에 없는 골프장입니다.`}</p>}
   </section>;
 }

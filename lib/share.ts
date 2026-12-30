@@ -1,9 +1,10 @@
 // 공유 링크: 주소에 조건을 담아 원하는 화면으로 바로 연다(게시판·배너·카카오톡 공유용).
-// 예) …/golfmap/?region=강원&plk=1, …/golfmap/?course=A-104, …/golfmap/?q=용인&sort=near
+// 예) …/golfmap/?region=강원&type=대중제&plk=1, …/golfmap/?course=A-104, …/golfmap/?q=용인&sort=near
 import type { Region } from './region';
 import { REGIONS } from './region';
+import { COURSE_TYPES, type CourseType } from './types';
 
-export interface ViewParams { q: string; region: Region | 'all'; plk: boolean; sort: 'default' | 'distance'; course: string | null; view: 'map' | 'list'; fav: boolean }
+export interface ViewParams { q: string; region: Region | 'all'; type: CourseType | 'all'; plk: boolean; sort: 'default' | 'distance'; course: string | null; view: 'map' | 'list'; fav: boolean }
 // 예전 공유 링크(?kind=제휴, ?kind=이용협약)도 PLK 필터로 연다.
 const OLD_PLK_KINDS = ['제휴', '이용협약'];
 
@@ -12,6 +13,7 @@ export function readViewParams(search: string): Partial<ViewParams> {
   const result: Partial<ViewParams> = {};
   const q = params.get('q'); if (q) result.q = q;
   const region = params.get('region'); if (region && (REGIONS as readonly string[]).includes(region)) result.region = region as Region;
+  const type = params.get('type'); if (type && (COURSE_TYPES as readonly string[]).includes(type)) result.type = type as CourseType;
   if (params.get('plk') === '1' || OLD_PLK_KINDS.includes(params.get('kind') ?? '')) result.plk = true;
   if (params.get('sort') === 'near') result.sort = 'distance';
   const course = params.get('course'); if (course) result.course = course;
@@ -25,6 +27,7 @@ export function buildViewSearch(view: Partial<ViewParams>): string {
   const params = new URLSearchParams();
   if (view.q) params.set('q', view.q);
   if (view.region && view.region !== 'all') params.set('region', view.region);
+  if (view.type && view.type !== 'all') params.set('type', view.type);
   if (view.plk) params.set('plk', '1');
   if (view.sort === 'distance') params.set('sort', 'near');
   if (view.course) params.set('course', view.course);
