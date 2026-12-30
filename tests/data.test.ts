@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { decodeCsv, parseCourseFile, parseOverrides, parsePlkCourses, type PlkCourseRow } from '../scripts/lib/csv';
 import { matchPlace, nameSimilarity, normalizeName, type KakaoPlace } from '../scripts/lib/match';
 import { mergeCourse, normalizeHomepage, toPublicCourse, validateCourses } from '../scripts/lib/merge';
@@ -12,10 +12,9 @@ import { cleanAddress, cleanLotAddress } from '../scripts/lib/address';
 import { describeParsed, parseSearchQuery } from '../lib/searchQuery';
 import { applyCorrections, validateEdit } from '../lib/corrections';
 import { buildViewSearch, readViewParams } from '../lib/share';
-import { countGuide, EMPTY_GUIDE_FILTER, fetchGuide, matchesGuide, parseGuide, type Guide } from '../lib/guide';
+import { countGuide, EMPTY_GUIDE_FILTER, matchesGuide, parseGuide } from '../lib/guide';
 import { diffGuides, parseGuideCsv } from '../scripts/lib/guide';
-import nextConfig from '../next.config';
-import { PHASE_DEVELOPMENT_SERVER, PHASE_PRODUCTION_BUILD } from 'next/constants';
+import { deriveKey, lock, passwordProblem, unlock, type LockedGuide } from '../lib/guideLock';
 
 const HEADER = 'plk_code,name,address,phone,homepage,holes,partner,partner_note';
 
@@ -391,29 +390,36 @@ test('guide diff: monthly additions, removals and changes are listed', () => {
   assert.deepEqual(diffGuides(before, after), { added: ['다 (제휴, 제주, 대중제, 특별이용)'], removed: ['가 (제휴, 제주, 회원제)'], changed: ['나: 제휴, 제주, 회원제 → 페이백 전용, 제주, 회원제'] });
 });
 
-test('guide access: read only from a private repository, with clear errors', async () => {
-  const guide: Guide = { month: '2026-12', courses: {} };
-  const server = (isPrivate: boolean, status = 200) => { const calls: string[] = []; const request = (async (url: string, init: RequestInit) => { calls.push(url); assert.equal((init.headers as Record<string, string>).Authorization, 'Bearer t'); return url.endsWith('/contents/guide.json') ? new Response(JSON.stringify(guide), { status }) : Response.json({ private: isPrivate }, { status: status === 401 ? 401 : 200 }); }) as unknown as typeof fetch; return { calls, request }; };
-  const ok = server(true);
-  assert.deepEqual(await fetchGuide({ repo: 'a/b', token: 't' }, ok.request), guide);
-  const open = server(false);
-  await assert.rejects(fetchGuide({ repo: 'a/b', token: 't' }, open.request), /공개 상태/);
-  assert.equal(open.calls.length, 1); // 공개 저장소면 자료를 요청하지도 않는다
-  await assert.rejects(fetchGuide({ repo: 'a/b', token: 't' }, server(true, 401).request), /만료/);
-  await assert.rejects(fetchGuide({ repo: 'a/b', token: 't' }, server(true, 404).request), /찾지 못했어요/);
-  await assert.rejects(fetchGuide({ repo: 'https://github.com/a/b', token: 't' }, ok.request), /계정\/저장소/);
+test('guide lock: opens only with the right password, hides the text, and keeps remembered devices working across months', async () => {
+  const [text, password] = ['{"이름":"가나"}', '시험용 비밀번호 열네 글자'];
+  const first = await lock(text, password, undefined, 1000);
+  const key = await deriveKey(password.normalize('NFD'), first.salt, first.iterations); // 맥·윈도우의 한글 입력 차이를 맞춘다
+  assert.equal(await unlock(first, key), text);
+  assert.ok(!Buffer.from(first.data, 'base64').toString('utf8').includes('가나'));
+  await assert.rejects(unlock(first, await deriveKey('다른 비밀번호', first.salt, first.iterations)), /맞지 않습니다/);
+  await assert.rejects(unlock({ ...first, data: `AAAA${first.data.slice(4)}` }, key), /맞지 않습니다/);
+  const next = await lock('다음 달', password, first, 1000);
+  assert.equal(await unlock(next, key), '다음 달');
+  assert.notEqual(next.iv, first.iv);
+  const changed = await lock('다음 달', '새 비밀번호', first, 1000);
+  assert.notEqual(changed.salt, first.salt);
+  await assert.rejects(unlock(changed, key), /맞지 않습니다/);
 });
 
-test('guide data never reaches the published site: the local preview route exists only under dev:admin and the files are git-ignored', () => {
-  const before = process.env.npm_lifecycle_event;
-  try {
-    process.env.npm_lifecycle_event = 'dev:admin';
-    assert.ok(nextConfig(PHASE_DEVELOPMENT_SERVER).pageExtensions!.includes('local.ts'));
-    assert.ok(!nextConfig(PHASE_PRODUCTION_BUILD).pageExtensions!.includes('local.ts'));
-    process.env.npm_lifecycle_event = 'dev';
-    assert.ok(!nextConfig(PHASE_DEVELOPMENT_SERVER).pageExtensions!.includes('local.ts'));
-  } finally { if (before === undefined) delete process.env.npm_lifecycle_event; else process.env.npm_lifecycle_event = before; }
+test('guide password: short or guessable passwords are refused', () => {
+  for (const weak of ['', '짧은말', 'plk-admin-2026-secret', 'golfmap-long-password', 'aaaaaaaaaaaaaaaaaa', 'asdf1234asdf1234zx']) assert.notEqual(passwordProblem(weak), '', weak);
+  assert.equal(passwordProblem('구름 사다리 연필 호수 열쇠'), '');
+});
+
+test('guide data is published only as a locked file; the plain files stay git-ignored', () => {
   const ignore = readFileSync('.gitignore', 'utf8').split(/\r?\n/);
   assert.ok(ignore.includes('data/source/*'));
   assert.ok(!ignore.some((line) => /^!.*guide/.test(line)));
+  if (!existsSync('public')) return;
+  assert.deepEqual(readdirSync('public').filter((file) => /guide/i.test(file) && file !== 'guide.lock.json'), []);
+  if (!existsSync('public/guide.lock.json')) return;
+  const locked = JSON.parse(readFileSync('public/guide.lock.json', 'utf8')) as LockedGuide;
+  assert.deepEqual(Object.keys(locked).sort(), ['data', 'iterations', 'iv', 'salt', 'v']);
+  assert.ok(locked.iterations >= 1_000_000);
+  assert.doesNotMatch(Buffer.from(locked.data, 'base64').toString('utf8'), /courses|month|제휴/);
 });

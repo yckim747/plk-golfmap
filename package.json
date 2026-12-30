@@ -4,7 +4,6 @@
   "private": true,
   "scripts": {
     "dev": "next dev --hostname 0.0.0.0",
-    "dev:admin": "next dev --hostname localhost --port 3000",
     "build": "next build",
     "typecheck": "tsc --noEmit",
     "test": "tsx --test tests/*.test.ts",
@@ -12,6 +11,7 @@
     "data:plk": "tsx scripts/apply-plk.ts",
     "data:holes": "tsx scripts/apply-holes.ts",
     "data:guide": "tsx scripts/build-guide.ts",
+    "guide:lock": "tsx scripts/build-guide.ts && tsx scripts/lock-guide.ts",
     "build:web": "next build",
     "preview:web": "tsx scripts/preview-web.ts",
     "data:fetch": "tsx scripts/fetch-national.ts",

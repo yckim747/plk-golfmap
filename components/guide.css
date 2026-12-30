@@ -38,3 +38,17 @@
 .guide-detail p{margin:0;font-size:15px;color:var(--sub)}
 /* 모바일: 색 표시 뜻은 바로 위 골라 보기 버튼에 있으므로 범례에서는 핀 모양만 설명한다 */
 @media (max-width:899px){.map-legend.guide-legend>span:nth-child(n+4){display:none}}
+.guide-head .guide-lock{display:flex;align-items:center;gap:5px;height:44px;margin-left:auto;font-size:15px;font-weight:600;color:var(--sub)}
+.guide-clear+.guide-lock{margin-left:0!important}
+.guide-login{width:min(400px,calc(100vw - 32px));margin:auto;padding:20px;border:1px solid var(--line);border-radius:20px;background:var(--surface);color:var(--ink);box-shadow:var(--shadow-lg)}
+.guide-login::backdrop{background:rgba(41,49,70,.32)}
+.guide-login-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.guide-login h2{margin:0;font-size:22px;font-weight:700}
+.guide-login label{display:block;font-size:16px;font-weight:600;color:var(--sub)}
+.guide-login input[type="password"]{width:100%;height:52px;margin-top:8px;padding:0 14px;border:1px solid var(--line-strong);border-radius:12px;background:#fff;font-size:17px;outline:none}
+.guide-login input[type="password"]:focus{border-color:var(--brand);box-shadow:var(--ring)}
+.guide-login input[aria-invalid="true"]{border-color:var(--guide-member)}
+.guide-login p{min-height:24px;margin:8px 0 0;font-size:15px;line-height:1.6;color:var(--guide-member)}
+.guide-login .guide-remember{display:flex;align-items:center;gap:10px;min-height:44px;margin-bottom:8px;font-weight:500;color:var(--ink);cursor:pointer}
+.guide-login .guide-remember input{width:22px;height:22px;accent-color:var(--brand)}
+.guide-login .primary-button:disabled{background:var(--line-strong);cursor:default}

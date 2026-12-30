@@ -1,5 +1,5 @@
 // 관리자 보기: PLK 이용가능 골프장 안내(대외비)의 구분값.
-// 이 저장소와 사이트는 공개다. 골프장별 값은 여기에 넣지 않고 비공개 저장소의 guide.json에만 둔다.
+// 이 저장소와 사이트는 공개다. 골프장별 값은 여기에 넣지 않고, 비밀번호로 잠근 파일(lib/guideLock.ts)로만 올린다.
 export const GUIDE_KINDS = ['제휴', '페이백 전용'] as const;
 export const MEMBER_TYPES = ['회원제', '대중제'] as const;
 export type GuideKind = (typeof GUIDE_KINDS)[number];
@@ -19,7 +19,6 @@ export interface GuideEntry {
 }
 export interface Guide { month: string; courses: Record<string, GuideEntry> } // month: YYYY-MM, courses: 지도 골프장 ID → 구분값
 
-export const GUIDE_PATH = 'guide.json';
 export const monthLabel = (month: string) => `${Number(month.slice(0, 4))}년 ${Number(month.slice(5))}월`;
 
 export function parseGuide(text: string): Guide {
@@ -56,25 +55,4 @@ export function countGuide(entries: GuideEntry[], filter: GuideFilter): GuideCou
     if (matchesGuide(entry, { ...filter, area: null })) counts.area[areaKey(entry)] = (counts.area[areaKey(entry)] ?? 0) + 1;
   }
   return counts;
-}
-
-// ── 비공개 저장소에서 읽기 ─────────────────────────────────────
-export interface GuideAccess { repo: string; token: string }
-export class GuideAccessError extends Error { constructor(message: string, public denied: boolean) { super(message); } }
-
-export async function fetchGuide({ repo, token }: GuideAccess, request: typeof fetch = fetch): Promise<Guide> {
-  if (!/^[\w.-]+\/[\w.-]+$/.test(repo)) throw new GuideAccessError('저장소는 "계정/저장소" 형식으로 적어 주세요.', true);
-  const headers = { Authorization: `Bearer ${token}`, 'X-GitHub-Api-Version': '2022-11-28' };
-  const get = async (path: string, accept: string) => {
-    let response: Response;
-    try { response = await request(`https://api.github.com/repos/${repo}${path}`, { headers: { ...headers, Accept: accept }, cache: 'no-store' }); }
-    catch { throw new GuideAccessError('GitHub에 연결하지 못했어요. 네트워크를 확인해 주세요.', false); }
-    if (response.ok) return response;
-    const messages: Record<number, string> = { 401: '토큰이 올바르지 않거나 만료되었어요.', 403: '토큰 권한이 부족해요. 비공개 저장소의 Contents 읽기 권한이 필요해요.', 404: `비공개 저장소나 ${GUIDE_PATH} 파일을 찾지 못했어요. 저장소 이름과 토큰 권한을 확인해 주세요.` };
-    throw new GuideAccessError(messages[response.status] ?? `GitHub 오류 ${response.status}`, response.status in messages);
-  };
-  // 저장소가 실수로 공개로 바뀌면 쓰지 않고 알린다.
-  const info = await (await get('', 'application/vnd.github+json')).json() as { private?: boolean };
-  if (info.private !== true) throw new GuideAccessError('이 저장소는 공개 상태예요. 대외비 자료는 비공개 저장소에만 둘 수 있어요.', true);
-  return parseGuide(await (await get(`/contents/${GUIDE_PATH}`, 'application/vnd.github.raw+json')).text());
 }

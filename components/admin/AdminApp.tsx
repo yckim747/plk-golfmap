@@ -8,7 +8,6 @@ import type { GolfCourse } from '@/lib/types';
 import { markerKind } from '../GolfCourseMarker';
 import BrandTitle from '../BrandTitle';
 import AdminLocationMap from './AdminLocationMap';
-import GuideConnect from './GuideConnect';
 import { checkAccess, deployStatus, loadCorrections, saveCorrections, type GitHubConfig } from './github';
 import { coursesCsv, downloadText, reviewCsv, today } from './files';
 
@@ -40,7 +39,6 @@ export default function AdminApp() {
   const [access, setAccess] = useState<{ fullName: string; canWrite: boolean } | null>(null);
   const [connecting, setConnecting] = useState(false);
   const [showConnect, setShowConnect] = useState(false);
-  const [showGuide, setShowGuide] = useState(false);
   const [loaded, setLoaded] = useState<Corrections>(EMPTY_CORRECTIONS);
   const [sha, setSha] = useState<string | null>(null);
   const [draft, setDraft] = useState<Corrections>(EMPTY_CORRECTIONS);
@@ -215,7 +213,7 @@ export default function AdminApp() {
         <button className="ghost" onClick={() => fileInput.current?.click()}><FileUp size={15}/>불러오기</button>
         <input ref={fileInput} type="file" accept="application/json,.json" hidden onChange={(event) => { const file = event.target.files?.[0]; if (file) void importFile(file); event.target.value = ''; }}/>
         <button className="ghost" onClick={() => setShowConnect((value) => !value)}><KeyRound size={15}/>GitHub</button>
-        <button className="ghost" aria-expanded={showGuide} onClick={() => setShowGuide((value) => !value)}><LockKeyhole size={15}/>관리자 보기</button>
+        <a className="ghost" href={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/golf-map/#admin`}><LockKeyhole size={15}/>관리자 보기</a>
         <button className="primary" disabled={!changeCount || saving} onClick={save}>{saving ? <LoaderCircle className="spin" size={15}/> : <Save size={15}/>}저장</button>
       </div>
     </header>
@@ -233,8 +231,6 @@ export default function AdminApp() {
         <div className="row"><button className="primary" type="submit" disabled={connecting}>{connecting ? <LoaderCircle className="spin" size={15}/> : <KeyRound size={15}/>}연결</button>{access && <button type="button" className="ghost" onClick={() => { storage.set(TOKEN_KEY, null); setAccess(null); setConfig({ ...config, token: '' }); setMessage({ tone: 'info', text: '연결을 해제하고 토큰을 지웠어요.' }); }}>연결 해제</button>}</div>
       </form>
     </section>}
-
-    {showGuide && <GuideConnect/>}
 
     <div className="admin-body">
       {/* 왼쪽: 골프장 / 검수 목록 */}

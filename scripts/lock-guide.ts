@@ -1,0 +1,45 @@
+// 관리자 자료(data/source/guide.json, git 제외)를 비밀번호로 잠가 public/guide.lock.json을 만든다.
+// 사용: npm run guide:lock (비밀번호는 화면에 보이지 않고 어디에도 저장하지 않는다)
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { parseGuide } from '../lib/guide';
+import { deriveKey, lock, LOCK_FILE, passwordProblem, unlock, type LockedGuide } from '../lib/guideLock';
+
+const target = `public/${LOCK_FILE}`;
+function ask(label: string): Promise<string> {
+  const { stdin, stdout } = process;
+  if (!stdin.isTTY) throw new Error('터미널에서 직접 실행해 주세요. 비밀번호를 명령이나 파일로 넘기지 않습니다.');
+  stdout.write(label);
+  stdin.setRawMode(true); stdin.setEncoding('utf8'); stdin.resume();
+  return new Promise((resolve) => {
+    let value = '';
+    const onData = (chunk: string) => {
+      for (const char of chunk) {
+        if (char === '\u0003') { stdin.setRawMode(false); stdout.write('\n그만두었습니다. 바뀐 파일은 없습니다.\n'); process.exit(1); }
+        if (char === '\r' || char === '\n') { stdin.off('data', onData); stdin.setRawMode(false); stdin.pause(); stdout.write('\n'); resolve(value); return; }
+        if (char === '\u007f' || char === '\b') value = [...value].slice(0, -1).join('');
+        else if (char >= ' ') value += char;
+      }
+    };
+    stdin.on('data', onData);
+  });
+}
+
+async function main() {
+  const text = JSON.stringify(parseGuide(readFileSync('data/source/guide.json', 'utf8')));
+  let password = '';
+  for (;;) {
+    password = await ask('관리자 비밀번호(14자 이상, 화면에 보이지 않습니다): ');
+    const problem = passwordProblem(password);
+    if (problem) { console.log(problem); continue; }
+    if (await ask('한 번 더 입력: ') === password) break;
+    console.log('두 비밀번호가 다릅니다. 다시 입력해 주세요.');
+  }
+  const previous = existsSync(target) ? JSON.parse(readFileSync(target, 'utf8')) as LockedGuide : undefined;
+  const locked = await lock(text, password, previous);
+  if (await unlock(locked, await deriveKey(password, locked.salt, locked.iterations)) !== text) throw new Error('잠근 파일을 다시 열어 보니 내용이 다릅니다.');
+  mkdirSync('public', { recursive: true });
+  writeFileSync(target, JSON.stringify(locked) + '\n');
+  console.log(`${target}을 만들었습니다. 같은 비밀번호로 열리는 것을 확인했습니다.`);
+  if (previous && previous.salt !== locked.salt) console.log('비밀번호가 바뀌었습니다. 기억해 둔 기기에서도 새 비밀번호를 한 번 입력해야 합니다.');
+}
+main().catch((error: Error) => { console.error(error.message); process.exit(1); });

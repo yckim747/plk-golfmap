@@ -1,9 +1,10 @@
 'use client';
+import { LockKeyhole } from 'lucide-react';
 import { FLAG_LABELS, GUIDE_KINDS, isGuideFiltered, MEMBER_TYPES, monthLabel, type Guide, type GuideCounts, type GuideEntry, type GuideFilter, type GuideFlag } from '@/lib/guide';
 import './guide.css';
 
-// 지도 위쪽의 관리자 보기 스위치와 골라 보기 버튼. 연결된 기기에서만 그려진다.
-export default function GuideBar({ guide, on, onToggle, filter, onFilter, counts }: { guide: Guide; on: boolean; onToggle: () => void; filter: GuideFilter; onFilter: (filter: GuideFilter) => void; counts: GuideCounts }) {
+// 지도 위쪽의 관리자 보기 스위치와 골라 보기 버튼. 비밀번호로 연 브라우저에서만 그려진다.
+export default function GuideBar({ guide, on, onToggle, onLock, filter, onFilter, counts }: { guide: Guide; on: boolean; onToggle: () => void; onLock: () => void; filter: GuideFilter; onFilter: (filter: GuideFilter) => void; counts: GuideCounts }) {
   const pick = <K extends keyof GuideFilter>(key: K, value: GuideFilter[K], extra: Partial<GuideFilter> = {}) => onFilter({ ...filter, ...extra, [key]: filter[key] === value ? null : value });
   const chip = (label: string, count: number, active: boolean, onClick: () => void, look = '') => <button key={label} className={`chip guide-chip${active ? ' active' : ''}`} aria-pressed={active} onClick={onClick}><b className={look}>{label}</b><span>{count}</span></button>;
   const areas = [...new Set(Object.values(guide.courses).map((entry) => `${entry.kind}|${entry.area}`))];
@@ -12,6 +13,7 @@ export default function GuideBar({ guide, on, onToggle, filter, onFilter, counts
       <button role="switch" aria-checked={on} className="guide-switch" onClick={onToggle}><i/>관리자 보기</button>
       <small>{monthLabel(guide.month)} · 대외비</small>
       {on && isGuideFiltered(filter) && <button className="guide-clear" onClick={() => onFilter({ kind: null, member: null, flag: null, area: null })}>선택 해제</button>}
+      <button className="guide-lock" onClick={onLock}><LockKeyhole size={16}/>잠그기</button>
     </div>
     {on && <div className="chips guide-chips" role="group" aria-label="관리자 구분">
       {GUIDE_KINDS.map((kind) => chip(kind, counts.kind[kind], filter.kind === kind, () => pick('kind', kind, { area: null })))}
