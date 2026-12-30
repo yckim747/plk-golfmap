@@ -1,5 +1,5 @@
 // 관리자 자료(data/source/guide.json, git 제외)를 비밀번호로 잠가 public/guide.lock.json을 만든다.
-// 사용: npm run guide:lock (비밀번호는 화면에 보이지 않고 어디에도 저장하지 않는다)
+// 사용: npm run guide:lock (비밀번호는 화면에 •로만 보이고 어디에도 저장하지 않는다)
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { parseGuide } from '../lib/guide';
 import { deriveKey, lock, LOCK_FILE, passwordProblem, unlock, type LockedGuide } from '../lib/guideLock';
@@ -16,8 +16,8 @@ function ask(label: string): Promise<string> {
       for (const char of chunk) {
         if (char === '\u0003') { stdin.setRawMode(false); stdout.write('\n그만두었습니다. 바뀐 파일은 없습니다.\n'); process.exit(1); }
         if (char === '\r' || char === '\n') { stdin.off('data', onData); stdin.setRawMode(false); stdin.pause(); stdout.write('\n'); resolve(value); return; }
-        if (char === '\u007f' || char === '\b') value = [...value].slice(0, -1).join('');
-        else if (char >= ' ') value += char;
+        if (char === '\u007f' || char === '\b') { if (value) { value = [...value].slice(0, -1).join(''); stdout.write('\b \b'); } }
+        else if (char >= ' ') { value += char; stdout.write('•'); }
       }
     };
     stdin.on('data', onData);
@@ -26,13 +26,14 @@ function ask(label: string): Promise<string> {
 
 async function main() {
   const text = JSON.stringify(parseGuide(readFileSync('data/source/guide.json', 'utf8')));
+  console.log('\n관리자 비밀번호를 정합니다. 입력한 글자는 •로만 보입니다.\n- 14자 이상, 서로 다른 글자 8개 이상\n- PLK, golf, 골프, password, 1234, qwer는 쓸 수 없음\n- 그만두려면 Control+C\n');
   let password = '';
   for (;;) {
-    password = await ask('관리자 비밀번호(14자 이상, 화면에 보이지 않습니다): ');
+    password = await ask('비밀번호: ');
     const problem = passwordProblem(password);
-    if (problem) { console.log(problem); continue; }
-    if (await ask('한 번 더 입력: ') === password) break;
-    console.log('두 비밀번호가 다릅니다. 다시 입력해 주세요.');
+    if (problem) { console.log(`  → ${problem}\n`); continue; }
+    if (await ask('한 번 더: ') === password) break;
+    console.log('  → 두 비밀번호가 다릅니다. 처음부터 다시 입력해 주세요.\n');
   }
   const previous = existsSync(target) ? JSON.parse(readFileSync(target, 'utf8')) as LockedGuide : undefined;
   const locked = await lock(text, password, previous);
