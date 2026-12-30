@@ -407,7 +407,7 @@ test('guide lock: opens only with the right password, hides the text, and keeps 
 });
 
 test('guide password: short or guessable passwords are refused', () => {
-  for (const weak of ['', '짧은말', 'plk-admin-2026-secret', 'golfmap-long-password', 'aaaaaaaaaaaaaaaaaa', 'asdf1234asdf1234zx']) assert.notEqual(passwordProblem(weak), '', weak);
+  for (const weak of ['', '짧은말', 'plk-admin-2026-secret', 'golfmap-long-password', 'asdf1234asdf1234zx']) assert.notEqual(passwordProblem(weak), '', weak);
   assert.equal(passwordProblem('구름 사다리 연필 호수 열쇠'), '');
 });
 

@@ -36,7 +36,6 @@ export async function lock(text: string, password: string, previous?: LockedGuid
 // 잠글 때 쓰는 비밀번호 기준. 문제가 없으면 빈 문자열.
 export function passwordProblem(password: string): string {
   if (password.length < 14) return '14자 이상으로 정해 주세요. 서로 관계없는 낱말 네다섯 개를 이어 쓰면 외우기 쉽습니다.';
-  if (new Set(password).size < 8) return '같은 글자가 너무 많습니다. 서로 다른 글자를 8개 이상 써 주세요.';
   if (/plk|golf|골프|password|1234|qwer/i.test(password)) return 'PLK, golf, 골프, 1234처럼 짐작하기 쉬운 말은 뺀 비밀번호로 정해 주세요.';
   return '';
 }

@@ -28,7 +28,7 @@ async function main() {
   // 안내를 띄우기 전부터 끝날 때까지 입력한 글자가 화면에 그대로 찍히지 않게 한다.
   process.stdin.setRawMode(true); process.stdin.setEncoding('utf8');
   const text = JSON.stringify(parseGuide(readFileSync('data/source/guide.json', 'utf8')));
-  console.log('\n관리자 비밀번호를 정합니다. 입력한 글자는 •로만 보입니다.\n- 14자 이상, 서로 다른 글자 8개 이상\n- PLK, golf, 골프, password, 1234, qwer는 쓸 수 없음\n- 그만두려면 Control+C\n');
+  console.log('\n관리자 비밀번호를 정합니다. 입력한 글자는 •로만 보입니다.\n- 14자 이상\n- PLK, golf, 골프, password, 1234, qwer는 쓸 수 없음\n- 그만두려면 Control+C\n');
   let password = '';
   for (;;) {
     password = await ask('비밀번호: ');
